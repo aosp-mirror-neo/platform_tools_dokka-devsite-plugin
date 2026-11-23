@@ -99,6 +99,7 @@ WARN: Couldn't resolve link: [LoadType.REFRESH] in file:///$SRC_DIR/src/testData
 WARN: Couldn't resolve link: [LoadType.REFRESH] in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:46:53 (sample/main)
 WARN: Couldn't resolve link: [LoadType.REFRESH] in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:46:53 (sample/main)
 WARN: Couldn't resolve link: [LoadType.REFRESH] in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:46:53 (sample/main)
+WARN: Couldn't resolve link: [LoadType] in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:154:81 (sample/main)
 WARN: Couldn't resolve link: [PagingConfig.prefetchDistance] in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:105:56 (sample/main)
 WARN: Couldn't resolve link: [PagingDataAdapter.refresh] in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:28:4 (sample/main)
 WARN: Couldn't resolve link: [PagingDataAdapter.refresh] in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:28:4 (sample/main)
@@ -150,54 +151,23 @@ WARN: Unknown annotation `@JvmStatic` in file:///$SRC_DIR/src/testData/androidx/
 WARN: Unknown annotation `@JvmStatic` in file:///$SRC_DIR/src/testData/androidx/paging/source/PagingData.kt:62:9
 WARN: Unknown annotation `@SuppressLint("RestrictedApi")` in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:67:5
 WARN: Unknown annotation value `ExperimentalPagingApi::class` in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:54:12
-WARN: `Flow` is unresolved in androidx.paging.excluded.compose/LazyPagingItems//#/PointingToDeclaration/
 WARN: `Flow` is unresolved in androidx.paging/Pager//#/PointingToDeclaration/
-WARN: `Flow` is unresolved in androidx.paging/PagingData//#/PointingToDeclaration/
 WARN: `Flow` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:208:22
-WARN: `Flow` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:55:17
-WARN: `Flow` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:55:17
 WARN: `Flow` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:66:16
-WARN: `Flow` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/PagingData.kt:29:18
-WARN: `Flow` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/PagingData.kt:29:18
 WARN: `ItemSnapshotList` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:130:9
 WARN: `LazyItemScope` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:233:5
 WARN: `LazyItemScope` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:261:5
 WARN: `LazyListScope` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:231:22
 WARN: `LazyListScope` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:259:22
 WARN: `LoadState` is unresolved in androidx.paging/CombinedLoadStates//#/PointingToDeclaration/
-WARN: `LoadState` is unresolved in androidx.paging/CombinedLoadStates//#/PointingToDeclaration/
-WARN: `LoadState` is unresolved in androidx.paging/CombinedLoadStates//#/PointingToDeclaration/
-WARN: `LoadState` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:33:16
 WARN: `LoadState` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:33:16
 WARN: `LoadState` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:44:16
-WARN: `LoadState` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:44:16
 WARN: `LoadState` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:55:16
-WARN: `LoadState` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:55:16
-WARN: `LoadState` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:97:26
-WARN: `LoadStates` is unresolved in androidx.paging.excluded.compose///#/PointingToDeclaration/
 WARN: `LoadStates` is unresolved in androidx.paging/CombinedLoadStates//#/PointingToDeclaration/
-WARN: `LoadStates` is unresolved in androidx.paging/CombinedLoadStates//#/PointingToDeclaration/
-WARN: `LoadStates` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:194:13
-WARN: `LoadStates` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:59:16
 WARN: `LoadStates` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:59:16
 WARN: `LoadStates` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:65:16
-WARN: `LoadStates` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:65:16
-WARN: `LoadType` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/CombinedLoadStates.kt:97:26
-WARN: `Main` is unresolved in androidx.paging.excluded.compose/LazyPagingItems//#/PointingToDeclaration/
-WARN: `Main` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:63:17
-WARN: `MutableState` is unresolved in androidx.paging.excluded.compose/LazyPagingItems//#/PointingToDeclaration/
-WARN: `MutableState` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:65:18
-WARN: `NotLoading` is unresolved in androidx.paging.excluded.compose///#/PointingToDeclaration/
-WARN: `NotLoading` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/excluded/LazyPagingItems.kt:193:13
 WARN: `PagingConfig` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:47:5
 WARN: `PagingConfig` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:56:9
 WARN: `PagingSource` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:50:5
 WARN: `PagingSource` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:58:9
 WARN: `RemoteMediator` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/Pager.kt:49:5
-WARN: `T` is unresolved in androidx.paging/PagingData.Companion//#/PointingToDeclaration/
-WARN: `T` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/PagingData.kt:43:22
-WARN: `UiReceiver` is unresolved in androidx.paging/PagingData.Companion//#/PointingToDeclaration/
-WARN: `UiReceiver` is unresolved in androidx.paging/PagingData//#/PointingToDeclaration/
-WARN: `UiReceiver` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/PagingData.kt:30:18
-WARN: `UiReceiver` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/PagingData.kt:30:18
-WARN: `UiReceiver` is unresolved in file:///$SRC_DIR/src/testData/androidx/paging/source/PagingData.kt:34:22

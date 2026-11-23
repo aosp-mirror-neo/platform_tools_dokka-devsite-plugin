@@ -645,8 +645,8 @@ internal class ClasslikeDocumentableConverterTest(private val displayLanguage: L
         val signatureJ = pageExternalJ.data.content.data.description.data.primarySignature
         assertThat(signatureK.data.implements.map { it.data.type.data.name })
             .isEqualTo(listOf("Lazy"))
-        // kotlin.Lazy is unresolved due to https://github.com/Kotlin/dokka/issues/4516
-        assertThat(signatureJ.data.implements.map { it.data.type.data.name }).isEmpty()
+        assertThat(signatureJ.data.implements.map { it.data.type.data.name })
+            .isEqualTo(listOf("Lazy"))
     }
 
     // This test also validates that only direct superclasses / interfaces are included because

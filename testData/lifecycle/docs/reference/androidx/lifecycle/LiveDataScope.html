@@ -75,7 +75,7 @@
             <td><code>abstract @<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-disposable-handle/index.html">DisposableHandle</a></code></td>
             <td>
               <div><code><a href="/reference/androidx/lifecycle/LiveDataScope.html#emitSource(androidx.lifecycle.LiveData)">emitSource</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/lifecycle/LiveData.html">LiveData</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> T&gt;&nbsp;source)</code></div>
-              <p>Add the given <code><a href="/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> as a source, similar to <code><a href="/reference/androidx/lifecycle/MediatorLiveData.html#addSource(androidx.lifecycle.LiveData&lt;S&gt;,androidx.lifecycle.Observer&lt;? super S&gt;)">MediatorLiveData.addSource</a></code>.</p>
+              <p>Add the given <code><a href="/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> as a source, similar to <code><a href="/reference/androidx/lifecycle/MediatorLiveData.html#addSource(androidx.lifecycle.LiveData,androidx.lifecycle.Observer)">MediatorLiveData.addSource</a></code>.</p>
             </td>
           </tr>
           <tr>
@@ -147,7 +147,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">abstract&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-disposable-handle/index.html">DisposableHandle</a>&nbsp;<a href="/reference/androidx/lifecycle/LiveDataScope.html#emitSource(androidx.lifecycle.LiveData)">emitSource</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/lifecycle/LiveData.html">LiveData</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> T&gt;&nbsp;source)</pre>
-        <p>Add the given <code><a href="/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> as a source, similar to <code><a href="/reference/androidx/lifecycle/MediatorLiveData.html#addSource(androidx.lifecycle.LiveData&lt;S&gt;,androidx.lifecycle.Observer&lt;? super S&gt;)">MediatorLiveData.addSource</a></code>. Calling this method will remove any source that was yielded before via <code><a href="/reference/androidx/lifecycle/LiveDataScope.html#emitSource(androidx.lifecycle.LiveData)">emitSource</a></code>.</p>
+        <p>Add the given <code><a href="/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> as a source, similar to <code><a href="/reference/androidx/lifecycle/MediatorLiveData.html#addSource(androidx.lifecycle.LiveData,androidx.lifecycle.Observer)">MediatorLiveData.addSource</a></code>. Calling this method will remove any source that was yielded before via <code><a href="/reference/androidx/lifecycle/LiveDataScope.html#emitSource(androidx.lifecycle.LiveData)">emitSource</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -186,11 +186,11 @@
                 <td></td>
               </tr>
               <tr>
-                <td><code><a href="/reference/androidx/lifecycle/MediatorLiveData.html#addSource(androidx.lifecycle.LiveData&lt;S&gt;,androidx.lifecycle.Observer&lt;? super S&gt;)">addSource</a></code></td>
+                <td><code><a href="/reference/androidx/lifecycle/MediatorLiveData.html#addSource(androidx.lifecycle.LiveData,androidx.lifecycle.Observer)">addSource</a></code></td>
                 <td></td>
               </tr>
               <tr>
-                <td><code><a href="/reference/androidx/lifecycle/MediatorLiveData.html#removeSource(androidx.lifecycle.LiveData&lt;S&gt;)">removeSource</a></code></td>
+                <td><code><a href="/reference/androidx/lifecycle/MediatorLiveData.html#removeSource(androidx.lifecycle.LiveData)">removeSource</a></code></td>
                 <td></td>
               </tr>
             </tbody>

@@ -153,7 +153,7 @@
           <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/annotation/InspectableProperty.FlagEntry.html#mask()">mask</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <aside class="caution"><strong>This property is deprecated.</strong><br>Replaced by the {@code androidx.resourceinpsection} package.</aside>
           <p>A mask that the property will be bitwise anded with before comparing to the target.</p>
-          <p>If set to 0 (the default), the value of <code><a href="/reference/kotlin/androidx/annotation/InspectableProperty.FlagEntry.html#(kotlin.String,kotlin.Int,kotlin.Int)">target</a></code> will be used as a mask. Zero was chosen as the default since bitwise and with zero is always zero.</p>
+          <p>If set to 0 (the default), the value of <code><a href="/reference/kotlin/androidx/annotation/InspectableProperty.FlagEntry.html#FlagEntry(kotlin.String,kotlin.Int,kotlin.Int)">target</a></code> will be used as a mask. Zero was chosen as the default since bitwise and with zero is always zero.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -224,7 +224,7 @@
           <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/annotation/InspectableProperty.FlagEntry.html#target()">target</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <aside class="caution"><strong>This property is deprecated.</strong><br>Replaced by the {@code androidx.resourceinpsection} package.</aside>
           <p>A target value that the property's value must equal after masking.</p>
-          <p>If a mask is not supplied (i.e., <code><a href="/reference/kotlin/androidx/annotation/InspectableProperty.FlagEntry.html#(kotlin.String,kotlin.Int,kotlin.Int)">mask</a></code> is 0), the target will be reused as the mask. This handles the common case where no flags mutually exclude each other.</p>
+          <p>If a mask is not supplied (i.e., <code><a href="/reference/kotlin/androidx/annotation/InspectableProperty.FlagEntry.html#FlagEntry(kotlin.String,kotlin.Int,kotlin.Int)">mask</a></code> is 0), the target will be reused as the mask. This handles the common case where no flags mutually exclude each other.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>

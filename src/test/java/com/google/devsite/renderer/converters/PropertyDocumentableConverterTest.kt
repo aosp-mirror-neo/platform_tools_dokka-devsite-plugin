@@ -454,16 +454,16 @@ internal class PropertyDocumentableConverterTest(displayLanguage: Language) :
         val moduleJ =
             """
             |private int getterDep = 0;
-            |@Deprecated public int getGetterDep() { return getterDep; }
+            |@java.lang.Deprecated public int getGetterDep() { return getterDep; }
             |public void setGetterDep(int value) { getterDep = value; }
             |
             |private int setterDep = 0;
             |public int getSetterDep() { return setterDep; }
-            |@Deprecated public void setSetterDep(int value) { setterDep = value; }
+            |@java.lang.Deprecated public void setSetterDep(int value) { setterDep = value; }
             |
             |private int bothDep = 0;
-            |@Deprecated public int getBothDep() { return bothDep; }
-            |@Deprecated public void setBothDep(int value) { bothDep = value; }
+            |@java.lang.Deprecated public int getBothDep() { return bothDep; }
+            |@java.lang.Deprecated public void setBothDep(int value) { bothDep = value; }
             """
                 .render(java = true)
 

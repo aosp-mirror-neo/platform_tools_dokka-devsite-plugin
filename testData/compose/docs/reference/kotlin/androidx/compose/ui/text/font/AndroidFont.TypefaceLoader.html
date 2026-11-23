@@ -45,13 +45,13 @@
     <p>Examples of new types of fonts that <code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.TypefaceLoader.html">TypefaceLoader</a></code> can add:</p>
     <ul>
       <li>
-        <p><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html">FontLoadingStrategy.Blocking</a></code> that loads Typeface from a local resource not supported by an existing font</p>
+        <p><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking()">FontLoadingStrategy.Blocking</a></code> <code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html">Font</a></code> that loads Typeface from a local resource not supported by an existing font</p>
       </li>
       <li>
-        <p><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html">FontLoadingStrategy.OptionalLocal</a></code> that &quot;loads&quot; a platform Typeface only available on some devices.</p>
+        <p><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">FontLoadingStrategy.OptionalLocal</a></code> <code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html">Font</a></code> that &quot;loads&quot; a platform Typeface only available on some devices.</p>
       </li>
       <li>
-        <p><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html">FontLoadingStrategy.Async</a></code> that loads a font from a backend via a network request.</p>
+        <p><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">FontLoadingStrategy.Async</a></code> <code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html">Font</a></code> that loads a font from a backend via a network request.</p>
       </li>
     </ul>
     <p>During resolution from <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.Resolver.html">FontFamily.Resolver</a></code>, an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html">AndroidFont</a></code> subclass will be queried for an appropriate loader.</p>

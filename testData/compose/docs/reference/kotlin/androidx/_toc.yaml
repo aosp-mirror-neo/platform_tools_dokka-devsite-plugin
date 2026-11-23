@@ -3524,19 +3524,6 @@ toc:
 - title: "androidx.compose.ui.platform.coreshims"
   path: "/reference/kotlin/androidx/compose/ui/platform/coreshims/package-summary.html"
 
-  section:
-  - title: "Classes"
-
-    section:
-    - title: "AutofillIdCompat"
-      path: "/reference/kotlin/androidx/compose/ui/platform/coreshims/AutofillIdCompat.html"
-    - title: "ContentCaptureSessionCompat"
-      path: "/reference/kotlin/androidx/compose/ui/platform/coreshims/ContentCaptureSessionCompat.html"
-    - title: "ViewCompatShims"
-      path: "/reference/kotlin/androidx/compose/ui/platform/coreshims/ViewCompatShims.html"
-    - title: "ViewStructureCompat"
-      path: "/reference/kotlin/androidx/compose/ui/platform/coreshims/ViewStructureCompat.html"
-
 - title: "androidx.compose.ui.res"
   path: "/reference/kotlin/androidx/compose/ui/res/package-summary.html"
 

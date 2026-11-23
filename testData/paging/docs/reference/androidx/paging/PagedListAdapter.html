@@ -70,7 +70,7 @@
     <p>PagedListAdapter listens to PagedList loading callbacks as pages are loaded, and uses DiffUtil on a background thread to compute fine grained updates as new PagedLists are received.</p>
     <p>Handles both the internal paging of the list as more data is loaded, and updates in the form of new PagedLists.</p>
     <p>A complete usage pattern with Room would look like this:</p>
-    <pre class="prettyprint">@Dao<br>interface UserDao {<br>    @Query(&quot;SELECT * FROM user ORDER BY lastName ASC&quot;)<br>    public abstract DataSource.Factory&lt;Integer, User&gt; usersByLastName();<br>}<br><br>class MyViewModel extends ViewModel {<br>    public final LiveData&lt;PagedList&lt;User&gt;&gt; usersList;<br>    public MyViewModel(UserDao userDao) {<br>        usersList = new LivePagedListBuilder&amp;lt;&gt;(<br>        userDao.usersByLastName(), /* page size */20).build();<br>    }<br>}<br><br>class MyActivity extends AppCompatActivity {<br>    @Override<br>    public void onCreate(Bundle savedState) {<br>        super.onCreate(savedState);<br>        MyViewModel viewModel = new ViewModelProvider(this).get(MyViewModel.class);<br>        RecyclerView recyclerView = findViewById(R.id.user_list);<br>        UserAdapter&amp;lt;User&gt; adapter = new UserAdapter();<br>        viewModel.usersList.observe(this, pagedList -&gt; adapter.submitList(pagedList));<br>        recyclerView.setAdapter(adapter);<br>    }<br>}<br><br>class UserAdapter extends PagedListAdapter&lt;User, UserViewHolder&gt; {<br>    public UserAdapter() {<br>        super(DIFF_CALLBACK);<br>    }<br>    @Override<br>    public void onBindViewHolder(UserViewHolder holder, int position) {<br>        User user = getItem(position);<br>        if (user != null) {<br>            holder.bindTo(user);<br>        } else {<br>            // Null defines a placeholder item - PagedListAdapter will automatically invalidate<br>            // this row when the actual object is loaded from the database<br>            holder.clear();<br>        }<br>    }<br>    public static final DiffUtil.ItemCallback&amp;lt;User&gt; DIFF_CALLBACK =<br>            new DiffUtil.ItemCallback&lt;User&gt;() {<br>        @Override<br>        public boolean areItemsTheSame(@NonNull User oldUser, @NonNull User newUser) {<br>            // User properties may have changed if reloaded from the DB, but ID is fixed<br>            return oldUser.getId() == newUser.getId();<br>        }<br>        @Override<br>        public boolean areContentsTheSame(@NonNull User oldUser, @NonNull User newUser) {<br>            // NOTE: if you use equals, your object must properly override Object#equals()<br>            // Incorrectly returning false here will result in too many animations.<br>            return oldUser.equals(newUser);<br>        }<br>    }<br>}</pre>
+    <pre class="prettyprint">@Dao<br>interface UserDao {<br>    @Query(&quot;SELECT * FROM user ORDER BY lastName ASC&quot;)<br>    public abstract DataSource.Factory&lt;Integer, User&gt; usersByLastName();<br>}<br><br>class MyViewModel extends ViewModel {<br>    public final LiveData&lt;PagedList&lt;User&gt;&gt; usersList;<br>    public MyViewModel(UserDao userDao) {<br>        usersList = new LivePagedListBuilder&amp;lt;&gt;(<br>        userDao.usersByLastName(), /* page size */ 20).build();<br>    }<br>}<br><br>class MyActivity extends AppCompatActivity {<br>    @Override<br>    public void onCreate(Bundle savedState) {<br>        super.onCreate(savedState);<br>        MyViewModel viewModel = new ViewModelProvider(this).get(MyViewModel.class);<br>        RecyclerView recyclerView = findViewById(R.id.user_list);<br>        UserAdapter&amp;lt;User&gt; adapter = new UserAdapter();<br>        viewModel.usersList.observe(this, pagedList -&gt; adapter.submitList(pagedList));<br>        recyclerView.setAdapter(adapter);<br>    }<br>}<br><br>class UserAdapter extends PagedListAdapter&lt;User, UserViewHolder&gt; {<br>    public UserAdapter() {<br>        super(DIFF_CALLBACK);<br>    }<br>    @Override<br>    public void onBindViewHolder(UserViewHolder holder, int position) {<br>        User user = getItem(position);<br>        if (user != null) {<br>            holder.bindTo(user);<br>        } else {<br>            // Null defines a placeholder item - PagedListAdapter will automatically invalidate<br>            // this row when the actual object is loaded from the database<br>            holder.clear();<br>        }<br>    }<br>    public static final DiffUtil.ItemCallback&amp;lt;User&gt; DIFF_CALLBACK =<br>            new DiffUtil.ItemCallback&lt;User&gt;() {<br>        @Override<br>        public boolean areItemsTheSame(@NonNull User oldUser, @NonNull User newUser) {<br>            // User properties may have changed if reloaded from the DB, but ID is fixed<br>            return oldUser.getId() == newUser.getId();<br>        }<br>        @Override<br>        public boolean areContentsTheSame(@NonNull User oldUser, @NonNull User newUser) {<br>            // NOTE: if you use equals, your object must properly override Object#equals()<br>            // Incorrectly returning false here will result in too many animations.<br>            return oldUser.equals(newUser);<br>        }<br>    }<br>}</pre>
     <p>Advanced users that wish for more control over adapter behavior, or to provide a specific base class should refer to <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html">AsyncPagedListDiffer</a></code>, which provides the mapping from paging events to adapter-friendly callbacks.</p>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -282,35 +282,35 @@
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#bindViewHolder-VH-int-">bindViewHolder</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;holder,&nbsp;int&nbsp;position)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#bindViewHolder-VH-kotlin.Int-">bindViewHolder</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;holder,&nbsp;int&nbsp;position)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final @<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#createViewHolder-android.view.ViewGroup-int-">createViewHolder</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/android/view/ViewGroup.html">ViewGroup</a>&nbsp;parent,&nbsp;int&nbsp;viewType)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#createViewHolder-android.view.ViewGroup-kotlin.Int-">createViewHolder</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/android/view/ViewGroup.html">ViewGroup</a>&nbsp;parent,&nbsp;int&nbsp;viewType)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>int</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#findRelativeAdapterPositionIn-androidx.recyclerview.widget.RecyclerView.Adapter&amp;lt;? extends androidx.recyclerview.widget.RecyclerView.ViewHolder&amp;gt;-androidx.recyclerview.widget.RecyclerView.ViewHolder-int-">findRelativeAdapterPositionIn</a></del></span>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html">RecyclerView.Adapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.ViewHolder.html">RecyclerView.ViewHolder</a>&gt;&nbsp;adapter,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.ViewHolder.html">RecyclerView.ViewHolder</a>&nbsp;viewHolder,<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;localPosition<br>)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#findRelativeAdapterPositionIn-androidx.recyclerview.widget.RecyclerView.Adapter-androidx.recyclerview.widget.RecyclerView.ViewHolder-kotlin.Int-">findRelativeAdapterPositionIn</a></del></span>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html">RecyclerView.Adapter</a>&lt;<a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.ViewHolder.html">RecyclerView.ViewHolder</a>&gt;&nbsp;adapter,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.ViewHolder.html">RecyclerView.ViewHolder</a>&nbsp;viewHolder,<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;localPosition<br>)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>long</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#getItemId-int-">getItemId</a></del></span>(int&nbsp;position)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#getItemId-kotlin.Int-">getItemId</a></del></span>(int&nbsp;position)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>int</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#getItemViewType-int-">getItemViewType</a></del></span>(int&nbsp;position)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#getItemViewType-kotlin.Int-">getItemViewType</a></del></span>(int&nbsp;position)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
@@ -338,63 +338,63 @@
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemChanged-int-">notifyItemChanged</a></del></span>(int&nbsp;position)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemChanged-kotlin.Int-">notifyItemChanged</a></del></span>(int&nbsp;position)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemChanged-int-java.lang.Object-">notifyItemChanged</a></del></span>(int&nbsp;position,&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&nbsp;payload)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemChanged-kotlin.Int-kotlin.Any-">notifyItemChanged</a></del></span>(int&nbsp;position,&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&nbsp;payload)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemInserted-int-">notifyItemInserted</a></del></span>(int&nbsp;position)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemInserted-kotlin.Int-">notifyItemInserted</a></del></span>(int&nbsp;position)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemMoved-int-int-">notifyItemMoved</a></del></span>(int&nbsp;fromPosition,&nbsp;int&nbsp;toPosition)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemMoved-kotlin.Int-kotlin.Int-">notifyItemMoved</a></del></span>(int&nbsp;fromPosition,&nbsp;int&nbsp;toPosition)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeChanged-int-int-">notifyItemRangeChanged</a></del></span>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeChanged-kotlin.Int-kotlin.Int-">notifyItemRangeChanged</a></del></span>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeChanged-int-int-java.lang.Object-">notifyItemRangeChanged</a></del></span>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount,&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&nbsp;payload)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeChanged-kotlin.Int-kotlin.Int-kotlin.Any-">notifyItemRangeChanged</a></del></span>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount,&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&nbsp;payload)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeInserted-int-int-">notifyItemRangeInserted</a></del></span>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeInserted-kotlin.Int-kotlin.Int-">notifyItemRangeInserted</a></del></span>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeRemoved-int-int-">notifyItemRangeRemoved</a></del></span>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeRemoved-kotlin.Int-kotlin.Int-">notifyItemRangeRemoved</a></del></span>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRemoved-int-">notifyItemRemoved</a></del></span>(int&nbsp;position)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRemoved-kotlin.Int-">notifyItemRemoved</a></del></span>(int&nbsp;position)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
@@ -408,21 +408,21 @@
                     <tr>
                       <td><code>abstract void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onBindViewHolder-VH-int-">onBindViewHolder</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;p0,&nbsp;int&nbsp;p1)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onBindViewHolder-VH-kotlin.Int-">onBindViewHolder</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;p0,&nbsp;int&nbsp;p1)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onBindViewHolder-VH-int-java.util.List&amp;lt;java.lang.Object&amp;gt;-">onBindViewHolder</a></del></span>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;holder,<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;position,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/util/List.html">List</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&gt;&nbsp;payloads<br>)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onBindViewHolder-VH-kotlin.Int-kotlin.collections.MutableList-">onBindViewHolder</a></del></span>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;holder,<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;position,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/util/List.html">List</a>&lt;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&gt;&nbsp;payloads<br>)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
                     <tr>
                       <td><code>abstract @<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onCreateViewHolder-android.view.ViewGroup-int-">onCreateViewHolder</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/android/view/ViewGroup.html">ViewGroup</a>&nbsp;p0,&nbsp;int&nbsp;p1)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onCreateViewHolder-android.view.ViewGroup-kotlin.Int-">onCreateViewHolder</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/android/view/ViewGroup.html">ViewGroup</a>&nbsp;p0,&nbsp;int&nbsp;p1)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
@@ -471,7 +471,7 @@
                     <tr>
                       <td><code>void</code></td>
                       <td>
-                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#setHasStableIds-boolean-">setHasStableIds</a></del></span>(boolean&nbsp;hasStableIds)</code></div>
+                        <div><code><span><del><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#setHasStableIds-kotlin.Boolean-">setHasStableIds</a></del></span>(boolean&nbsp;hasStableIds)</code></div>
                         <p><strong>This method is deprecated.</strong> PagedListAdapter is deprecated and has been replaced by PagingDataAdapter</p>
                       </td>
                     </tr>
@@ -702,7 +702,7 @@
           <pre class="prettyprint">onCurrentListChanged(previousList, currentList)</pre>
         </aside>
         <p>Called when the current PagedList is updated.</p>
-        <p>This may be dispatched as part of <code><a href="/reference/androidx/paging/PagedListAdapter.html#submitList(androidx.paging.PagedList)">submitList</a></code> if a background diff isn't needed (such as when the first list is passed, or the list is cleared). In either case, PagedListAdapter will simply call <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeInserted-int-int-">notifyItemRangeInserted/Removed(0, mPreviousSize)</a></code>.</p>
+        <p>This may be dispatched as part of <code><a href="/reference/androidx/paging/PagedListAdapter.html#submitList(androidx.paging.PagedList)">submitList</a></code> if a background diff isn't needed (such as when the first list is passed, or the list is cleared). In either case, PagedListAdapter will simply call <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeInserted-kotlin.Int-kotlin.Int-">notifyItemRangeInserted/Removed(0, mPreviousSize)</a></code>.</p>
         <p>This method will <em>not</em>be called when the Adapter switches from presenting a PagedList to a snapshot version of the PagedList during a diff. This means you cannot observe each PagedList via this method.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -756,7 +756,7 @@
           <pre class="prettyprint">PagingDataAdapter&lt;T, VH&gt;</pre>
         </aside>
         <p>Called when the current PagedList is updated.</p>
-        <p>This may be dispatched as part of <code><a href="/reference/androidx/paging/PagedListAdapter.html#submitList(androidx.paging.PagedList)">submitList</a></code> if a background diff isn't needed (such as when the first list is passed, or the list is cleared). In either case, PagedListAdapter will simply call <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeInserted-int-int-">notifyItemRangeInserted/Removed(0, mPreviousSize)</a></code>.</p>
+        <p>This may be dispatched as part of <code><a href="/reference/androidx/paging/PagedListAdapter.html#submitList(androidx.paging.PagedList)">submitList</a></code> if a background diff isn't needed (such as when the first list is passed, or the list is cleared). In either case, PagedListAdapter will simply call <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeInserted-kotlin.Int-kotlin.Int-">notifyItemRangeInserted/Removed(0, mPreviousSize)</a></code>.</p>
         <p>This method will <em>not</em>be called when the Adapter switches from presenting a PagedList to a snapshot version of the PagedList during a diff. This means you cannot observe each PagedList via this method.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -953,7 +953,7 @@
         <aside class="caution"><strong>This method is deprecated.</strong><br>PagedListAdapter is deprecated and has been replaced by PagingDataAdapter, use this instead:
           <pre class="prettyprint">PagingDataAdapter&lt;T, VH&gt;</pre>
         </aside>
-        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadState.html">LoadType.APPEND</a></code> as a list item at the start of the presented list.</p>
+        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#APPEND">LoadType.APPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code> as a list item at the start of the presented list.</p>
       </div>
       <div class="api-item"><a name="withLoadStateHeader-androidx.paging.LoadStateAdapter-"></a><a name="withloadstateheader"></a>
         <div class="api-name-block">
@@ -965,7 +965,7 @@
         <aside class="caution"><strong>This method is deprecated.</strong><br>PagedListAdapter is deprecated and has been replaced by PagingDataAdapter, use this instead:
           <pre class="prettyprint">PagingDataAdapter&lt;T, VH&gt;</pre>
         </aside>
-        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadState.html">LoadType.PREPEND</a></code> as a list item at the end of the presented list.</p>
+        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code> as a list item at the end of the presented list.</p>
       </div>
       <div class="api-item"><a name="withLoadStateHeaderAndFooter(androidx.paging.LoadStateAdapter, androidx.paging.LoadStateAdapter)"></a><a name="withLoadStateHeaderAndFooter-androidx.paging.LoadStateAdapter-androidx.paging.LoadStateAdapter-"></a><a name="withloadstateheaderandfooter"></a>
         <div class="api-name-block">
@@ -977,7 +977,7 @@
         <aside class="caution"><strong>This method is deprecated.</strong><br>PagedListAdapter is deprecated and has been replaced by PagingDataAdapter, use this instead:
           <pre class="prettyprint">PagingDataAdapter&lt;T, VH&gt;</pre>
         </aside>
-        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> and <code><a href="/reference/androidx/paging/LoadState.html">LoadType.APPEND</a></code>s as list items at the start and end respectively.</p>
+        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> and <code><a href="/reference/androidx/paging/LoadType.html#APPEND">LoadType.APPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code>s as list items at the start and end respectively.</p>
       </div>
     </div>
     <div class="list">

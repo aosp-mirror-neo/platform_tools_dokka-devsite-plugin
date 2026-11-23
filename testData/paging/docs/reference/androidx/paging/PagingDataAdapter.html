@@ -71,7 +71,7 @@
     <hr>
     <p><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html">RecyclerView.Adapter</a></code> base class for presenting paged data from <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code>s in a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.html">RecyclerView</a></code>.</p>
     <p>This class is a convenience wrapper around <code><a href="/reference/androidx/paging/AsyncPagingDataDiffer.html">AsyncPagingDataDiffer</a></code> that implements common default behavior for item counting, and listening to update events.</p>
-    <p>To present a <code><a href="/reference/androidx/paging/Pager.html">Pager</a></code>, use <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/index.html">collectLatest</a></code> to observe <code><a href="/reference/androidx/paging/Pager.html#flow()">Pager.flow</a></code> and call <code><a href="/reference/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a></code> whenever a new <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code> is emitted.</p>
+    <p>To present a <code><a href="/reference/androidx/paging/Pager.html">Pager</a></code>, use <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/collect-latest.html">collectLatest</a></code> to observe <code><a href="/reference/androidx/paging/Pager.html#flow()">Pager.flow</a></code> and call <code><a href="/reference/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a></code> whenever a new <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code> is emitted.</p>
     <p>If using RxJava and LiveData extensions on <code><a href="/reference/androidx/paging/Pager.html">Pager</a></code>, use the non-suspending overload of <code><a href="/reference/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a></code>, which accepts a <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code>.</p>
     <p><code><a href="/reference/androidx/paging/PagingDataAdapter.html">PagingDataAdapter</a></code> listens to internal <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code> loading events as <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">pages</a></code> are loaded, and uses <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/DiffUtil.html">DiffUtil</a></code> on a background thread to compute fine grained updates as updated content in the form of new PagingData objects are received.</p>
     <p><em>State Restoration</em>: To be able to restore <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.html">RecyclerView</a></code> state (e.g. scroll position) after a configuration change / application recreate, <code><a href="/reference/androidx/paging/PagingDataAdapter.html">PagingDataAdapter</a></code> calls <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#setStateRestorationPolicy-androidx.recyclerview.widget.RecyclerView.Adapter.StateRestorationPolicy-">RecyclerView.Adapter.setStateRestorationPolicy</a></code> with <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.StateRestorationPolicy.html#PREVENT">RecyclerView.Adapter.StateRestorationPolicy.PREVENT</a></code> upon initialization and waits for the first page to load before allowing state restoration. Any other call to <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#setStateRestorationPolicy-androidx.recyclerview.widget.RecyclerView.Adapter.StateRestorationPolicy-">RecyclerView.Adapter.setStateRestorationPolicy</a></code> by the application will disable this logic and will rely on the user set value.</p>
@@ -266,21 +266,21 @@ class UserAdapter : PagingDataAdapter&lt;User, UserViewHolder&gt;(USER_COMPARATO
             <td><code>final @<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/PagingDataAdapter.html#withLoadStateFooter(androidx.paging.LoadStateAdapter)">withLoadStateFooter</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> ?&gt;&nbsp;footer)</code></div>
-              <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadState.html">LoadType.APPEND</a></code> as a list item at the start of the presented list.</p>
+              <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#APPEND">LoadType.APPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code> as a list item at the start of the presented list.</p>
             </td>
           </tr>
           <tr>
             <td><code>final @<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/PagingDataAdapter.html#withLoadStateHeader(androidx.paging.LoadStateAdapter)">withLoadStateHeader</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> ?&gt;&nbsp;header)</code></div>
-              <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadState.html">LoadType.PREPEND</a></code> as a list item at the end of the presented list.</p>
+              <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code> as a list item at the end of the presented list.</p>
             </td>
           </tr>
           <tr>
             <td><code>final @<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/PagingDataAdapter.html#withLoadStateHeaderAndFooter(androidx.paging.LoadStateAdapter,androidx.paging.LoadStateAdapter)">withLoadStateHeaderAndFooter</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> ?&gt;&nbsp;header,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> ?&gt;&nbsp;footer<br>)</code></div>
-              <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> and <code><a href="/reference/androidx/paging/LoadState.html">LoadType.APPEND</a></code>s as list items at the start and end respectively.</p>
+              <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> and <code><a href="/reference/androidx/paging/LoadType.html#APPEND">LoadType.APPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code>s as list items at the start and end respectively.</p>
             </td>
           </tr>
         </tbody>
@@ -328,25 +328,25 @@ class UserAdapter : PagingDataAdapter&lt;User, UserViewHolder&gt;(USER_COMPARATO
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#bindViewHolder-VH-int-">bindViewHolder</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;holder,&nbsp;int&nbsp;position)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#bindViewHolder-VH-kotlin.Int-">bindViewHolder</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;holder,&nbsp;int&nbsp;position)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final @<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#createViewHolder-android.view.ViewGroup-int-">createViewHolder</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/android/view/ViewGroup.html">ViewGroup</a>&nbsp;parent,&nbsp;int&nbsp;viewType)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#createViewHolder-android.view.ViewGroup-kotlin.Int-">createViewHolder</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/android/view/ViewGroup.html">ViewGroup</a>&nbsp;parent,&nbsp;int&nbsp;viewType)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>int</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#findRelativeAdapterPositionIn-androidx.recyclerview.widget.RecyclerView.Adapter&amp;lt;? extends androidx.recyclerview.widget.RecyclerView.ViewHolder&amp;gt;-androidx.recyclerview.widget.RecyclerView.ViewHolder-int-">findRelativeAdapterPositionIn</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html">RecyclerView.Adapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.ViewHolder.html">RecyclerView.ViewHolder</a>&gt;&nbsp;adapter,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.ViewHolder.html">RecyclerView.ViewHolder</a>&nbsp;viewHolder,<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;localPosition<br>)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#findRelativeAdapterPositionIn-androidx.recyclerview.widget.RecyclerView.Adapter-androidx.recyclerview.widget.RecyclerView.ViewHolder-kotlin.Int-">findRelativeAdapterPositionIn</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html">RecyclerView.Adapter</a>&lt;<a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.ViewHolder.html">RecyclerView.ViewHolder</a>&gt;&nbsp;adapter,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.ViewHolder.html">RecyclerView.ViewHolder</a>&nbsp;viewHolder,<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;localPosition<br>)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>int</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#getItemViewType-int-">getItemViewType</a>(int&nbsp;position)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#getItemViewType-kotlin.Int-">getItemViewType</a>(int&nbsp;position)</code></div>
                       </td>
                     </tr>
                     <tr>
@@ -370,55 +370,55 @@ class UserAdapter : PagingDataAdapter&lt;User, UserViewHolder&gt;(USER_COMPARATO
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemChanged-int-">notifyItemChanged</a>(int&nbsp;position)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemChanged-kotlin.Int-">notifyItemChanged</a>(int&nbsp;position)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemChanged-int-java.lang.Object-">notifyItemChanged</a>(int&nbsp;position,&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&nbsp;payload)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemChanged-kotlin.Int-kotlin.Any-">notifyItemChanged</a>(int&nbsp;position,&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&nbsp;payload)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemInserted-int-">notifyItemInserted</a>(int&nbsp;position)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemInserted-kotlin.Int-">notifyItemInserted</a>(int&nbsp;position)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemMoved-int-int-">notifyItemMoved</a>(int&nbsp;fromPosition,&nbsp;int&nbsp;toPosition)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemMoved-kotlin.Int-kotlin.Int-">notifyItemMoved</a>(int&nbsp;fromPosition,&nbsp;int&nbsp;toPosition)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeChanged-int-int-">notifyItemRangeChanged</a>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeChanged-kotlin.Int-kotlin.Int-">notifyItemRangeChanged</a>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeChanged-int-int-java.lang.Object-">notifyItemRangeChanged</a>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount,&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&nbsp;payload)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeChanged-kotlin.Int-kotlin.Int-kotlin.Any-">notifyItemRangeChanged</a>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount,&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&nbsp;payload)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeInserted-int-int-">notifyItemRangeInserted</a>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeInserted-kotlin.Int-kotlin.Int-">notifyItemRangeInserted</a>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeRemoved-int-int-">notifyItemRangeRemoved</a>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRangeRemoved-kotlin.Int-kotlin.Int-">notifyItemRangeRemoved</a>(int&nbsp;positionStart,&nbsp;int&nbsp;itemCount)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>final void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRemoved-int-">notifyItemRemoved</a>(int&nbsp;position)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#notifyItemRemoved-kotlin.Int-">notifyItemRemoved</a>(int&nbsp;position)</code></div>
                       </td>
                     </tr>
                     <tr>
@@ -430,19 +430,19 @@ class UserAdapter : PagingDataAdapter&lt;User, UserViewHolder&gt;(USER_COMPARATO
                     <tr>
                       <td><code>abstract void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onBindViewHolder-VH-int-">onBindViewHolder</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;p0,&nbsp;int&nbsp;p1)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onBindViewHolder-VH-kotlin.Int-">onBindViewHolder</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;p0,&nbsp;int&nbsp;p1)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onBindViewHolder-VH-int-java.util.List&amp;lt;java.lang.Object&amp;gt;-">onBindViewHolder</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;holder,<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;position,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/util/List.html">List</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&gt;&nbsp;payloads<br>)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onBindViewHolder-VH-kotlin.Int-kotlin.collections.MutableList-">onBindViewHolder</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH&nbsp;holder,<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;position,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/util/List.html">List</a>&lt;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&gt;&nbsp;payloads<br>)</code></div>
                       </td>
                     </tr>
                     <tr>
                       <td><code>abstract @<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> VH</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onCreateViewHolder-android.view.ViewGroup-int-">onCreateViewHolder</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/android/view/ViewGroup.html">ViewGroup</a>&nbsp;p0,&nbsp;int&nbsp;p1)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#onCreateViewHolder-android.view.ViewGroup-kotlin.Int-">onCreateViewHolder</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/android/view/ViewGroup.html">ViewGroup</a>&nbsp;p0,&nbsp;int&nbsp;p1)</code></div>
                       </td>
                     </tr>
                     <tr>
@@ -689,7 +689,7 @@ adapter.addLoadStateListener {
             <p>A <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code> is dropped</p>
           </li>
         </ul>
-        <p>Note: This is a <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-shared-flow/index.html">SharedFlow</a></code> configured to replay 0 items with a buffer of size 64. If a collector lags behind page updates, it may trigger multiple times for each intermediate update that was presented while your collector was still working. To avoid this behavior, you can <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/index.html">conflate</a></code> this <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> so that you only receive the latest update, which is useful in cases where you are simply updating UI and don't care about tracking the exact number of page updates.</p>
+        <p>Note: This is a <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-shared-flow/index.html">SharedFlow</a></code> configured to replay 0 items with a buffer of size 64. If a collector lags behind page updates, it may trigger multiple times for each intermediate update that was presented while your collector was still working. To avoid this behavior, you can <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/conflate.html">conflate</a></code> this <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> so that you only receive the latest update, which is useful in cases where you are simply updating UI and don't care about tracking the exact number of page updates.</p>
       </div>
       <div class="api-item"><a name="getStateRestorationPolicy--"></a><a name="getstaterestorationpolicy"></a>
         <div class="api-name-block">
@@ -758,7 +758,7 @@ adapter.addLoadStateListener {
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;void&nbsp;<a href="/reference/androidx/paging/PagingDataAdapter.html#refresh()">refresh</a>()</pre>
         <p>Refresh the data presented by this <code><a href="/reference/androidx/paging/PagingDataAdapter.html">PagingDataAdapter</a></code>.</p>
-        <p><code><a href="/reference/androidx/paging/PagingDataAdapter.html#refresh()">refresh</a></code> triggers the creation of a new <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code> with a new instance of <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> to represent an updated snapshot of the backing dataset. If a <code><a href="/reference/androidx/paging/RemoteMediator.html">RemoteMediator</a></code> is set, calling <code><a href="/reference/androidx/paging/PagingDataAdapter.html#refresh()">refresh</a></code> will also trigger a call to <code><a href="/reference/androidx/paging/RemoteMediator.html#load(androidx.paging.LoadType,androidx.paging.PagingState)">RemoteMediator.load</a></code> with <code><a href="/reference/androidx/paging/LoadType.html#REFRESH">LoadType</a></code> to allow <code><a href="/reference/androidx/paging/RemoteMediator.html">RemoteMediator</a></code> to check for updates to the dataset backing <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>.</p>
+        <p><code><a href="/reference/androidx/paging/PagingDataAdapter.html#refresh()">refresh</a></code> triggers the creation of a new <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code> with a new instance of <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> to represent an updated snapshot of the backing dataset. If a <code><a href="/reference/androidx/paging/RemoteMediator.html">RemoteMediator</a></code> is set, calling <code><a href="/reference/androidx/paging/PagingDataAdapter.html#refresh()">refresh</a></code> will also trigger a call to <code><a href="/reference/androidx/paging/RemoteMediator.html#load(androidx.paging.LoadType,androidx.paging.PagingState)">RemoteMediator.load</a></code> with <code><a href="/reference/androidx/paging/LoadType.html">LoadType</a></code> <code><a href="/reference/androidx/paging/LoadType.html#REFRESH">REFRESH</a></code> to allow <code><a href="/reference/androidx/paging/RemoteMediator.html">RemoteMediator</a></code> to check for updates to the dataset backing <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>.</p>
         <p>Note: This API is intended for UI-driven refresh signals, such as swipe-to-refresh. Invalidation due repository-layer signals, such as DB-updates, should instead use <code><a href="/reference/androidx/paging/PagingSource.html#invalidate()">PagingSource.invalidate</a></code>.</p>
         <pre class="prettyprint lang-kotlin">
 import androidx.appcompat.app.AppCompatActivity
@@ -1003,7 +1003,7 @@ class MyActivity : AppCompatActivity() {
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;void&nbsp;<a href="/reference/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/PagingData.html">PagingData</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> T&gt;&nbsp;pagingData)</pre>
         <p>Present a <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code> until it is invalidated by a call to <code><a href="/reference/androidx/paging/PagingDataAdapter.html#refresh()">refresh</a></code> or <code><a href="/reference/androidx/paging/PagingSource.html#invalidate()">PagingSource.invalidate</a></code>.</p>
         <p>This method is typically used when collecting from a <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> produced by <code><a href="/reference/androidx/paging/Pager.html">Pager</a></code>. For RxJava or LiveData support, use the non-suspending overload of <code><a href="/reference/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a></code>, which accepts a <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code>.</p>
-        <p>Note: This method suspends while it is actively presenting page loads from a <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code>, until the <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code> is invalidated. Although cancellation will propagate to this call automatically, collecting from a <code><a href="/reference/androidx/paging/Pager.html#flow()">Pager.flow</a></code> with the intention of presenting the most up-to-date representation of your backing dataset should typically be done using <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/index.html">collectLatest</a></code>.</p>
+        <p>Note: This method suspends while it is actively presenting page loads from a <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code>, until the <code><a href="/reference/androidx/paging/PagingData.html">PagingData</a></code> is invalidated. Although cancellation will propagate to this call automatically, collecting from a <code><a href="/reference/androidx/paging/Pager.html#flow()">Pager.flow</a></code> with the intention of presenting the most up-to-date representation of your backing dataset should typically be done using <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/collect-latest.html">collectLatest</a></code>.</p>
         <pre class="prettyprint lang-kotlin">
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
@@ -1118,7 +1118,7 @@ class MyRxJava2Activity : AppCompatActivity() {
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a>&nbsp;<a href="/reference/androidx/paging/PagingDataAdapter.html#withLoadStateFooter(androidx.paging.LoadStateAdapter)">withLoadStateFooter</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> ?&gt;&nbsp;footer)</pre>
-        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadState.html">LoadType.APPEND</a></code> as a list item at the start of the presented list.</p>
+        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#APPEND">LoadType.APPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code> as a list item at the start of the presented list.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1154,7 +1154,7 @@ class MyRxJava2Activity : AppCompatActivity() {
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a>&nbsp;<a href="/reference/androidx/paging/PagingDataAdapter.html#withLoadStateHeader(androidx.paging.LoadStateAdapter)">withLoadStateHeader</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> ?&gt;&nbsp;header)</pre>
-        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadState.html">LoadType.PREPEND</a></code> as a list item at the end of the presented list.</p>
+        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code> as a list item at the end of the presented list.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1190,7 +1190,7 @@ class MyRxJava2Activity : AppCompatActivity() {
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a>&nbsp;<a href="/reference/androidx/paging/PagingDataAdapter.html#withLoadStateHeaderAndFooter(androidx.paging.LoadStateAdapter,androidx.paging.LoadStateAdapter)">withLoadStateHeaderAndFooter</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> ?&gt;&nbsp;header,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> ?&gt;&nbsp;footer<br>)</pre>
-        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> and <code><a href="/reference/androidx/paging/LoadState.html">LoadType.APPEND</a></code>s as list items at the start and end respectively.</p>
+        <p>Create a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter.html">ConcatAdapter</a></code> with the provided <code><a href="/reference/androidx/paging/LoadStateAdapter.html">LoadStateAdapter</a></code>s displaying the <code><a href="/reference/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> and <code><a href="/reference/androidx/paging/LoadType.html#APPEND">LoadType.APPEND</a></code> <code><a href="/reference/androidx/paging/LoadState.html">LoadState</a></code>s as list items at the start and end respectively.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
