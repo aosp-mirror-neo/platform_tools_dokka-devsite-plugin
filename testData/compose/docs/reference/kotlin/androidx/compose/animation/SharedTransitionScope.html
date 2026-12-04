@@ -22,7 +22,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>SharedTransitionScope</h1>
+        <h1 id="page-title">SharedTransitionScope</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/animation/SharedTransitionScope.kt+class:androidx.compose.animation.SharedTransitionScope&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -34,8 +34,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -51,7 +51,7 @@
     <p><code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html">SharedTransitionScope</a></code> also creates an overlay, in which all shared elements and shared bounds are rendered by default, so that they are not subject to their parent's fading or clipping, and can therefore transform the bounds without alpha jumps or being unintentionally clipped.</p>
     <p>It is also <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html">SharedTransitionScope</a></code>'s responsibility to do the <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.SharedContentState.html">SharedContentState</a></code> key match for all the <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html#(androidx.compose.ui.Modifier).sharedElement(androidx.compose.animation.SharedTransitionScope.SharedContentState,androidx.compose.animation.AnimatedVisibilityScope,androidx.compose.animation.BoundsTransform,androidx.compose.animation.SharedTransitionScope.PlaceHolderSize,kotlin.Boolean,kotlin.Float,androidx.compose.animation.SharedTransitionScope.OverlayClip)">sharedElement</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html#(androidx.compose.ui.Modifier).sharedBounds(androidx.compose.animation.SharedTransitionScope.SharedContentState,androidx.compose.animation.AnimatedVisibilityScope,androidx.compose.animation.EnterTransition,androidx.compose.animation.ExitTransition,androidx.compose.animation.BoundsTransform,androidx.compose.animation.SharedTransitionScope.ResizeMode,androidx.compose.animation.SharedTransitionScope.PlaceHolderSize,kotlin.Boolean,kotlin.Float,androidx.compose.animation.SharedTransitionScope.OverlayClip)">sharedBounds</a></code> defined in this scope. Note: key match will not work for <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.SharedContentState.html">SharedContentState</a></code> created in different <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html">SharedTransitionScope</a></code>s.</p>
     <p><code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html">SharedTransitionScope</a></code> oversees all the animations in its scope. When any of the animations is active, <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html#isTransitionActive">isTransitionActive</a></code> will be true. Once a bounds transform starts, by default the shared element or shared bounds will render the content in the overlay. The rendering will remain in the overlay until all other animations in the <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html">SharedTransitionScope</a></code> are finished (i.e. when <code><a href="/reference/kotlin/androidx/compose/animation/SharedTransitionScope.html#isTransitionActive">isTransitionActive</a></code> == false).</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>
@@ -92,7 +92,7 @@
       </table>
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -200,7 +200,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -238,7 +238,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/layout/LookaheadScope.html">androidx.compose.ui.layout.LookaheadScope</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -286,7 +286,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/layout/LookaheadScope.html">androidx.compose.ui.layout.LookaheadScope</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -313,7 +313,7 @@
         </tbody>
       </table>
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>
@@ -1316,7 +1316,7 @@ SharedTransitionLayout(
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>

@@ -13,7 +13,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>CheckResult</h1>
+        <h1 id="page-title">CheckResult</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/annotation/CheckResult.kt+class:androidx.annotation.CheckResult&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -32,7 +32,7 @@
     <p>Denotes that the annotated method returns a result that it typically is an error to ignore. This is usually used for methods that have no side effect, so calling it without actually looking at the result usually means the developer has misunderstood what the method does.</p>
     <p>Example:</p>
     <pre class="prettyprint">public @CheckResult String trim(String s) { return s.trim(); }<br>...<br>s.trim(); // this is probably an error<br>s = s.trim(); // ok</pre>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

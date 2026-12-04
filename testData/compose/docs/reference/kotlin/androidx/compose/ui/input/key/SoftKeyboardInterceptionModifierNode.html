@@ -14,7 +14,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>SoftKeyboardInterceptionModifierNode</h1>
+        <h1 id="page-title">SoftKeyboardInterceptionModifierNode</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/input/key/SoftKeyboardInterceptionModifierNode.kt+class:androidx.compose.ui.input.key.SoftKeyboardInterceptionModifierNode&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -26,8 +26,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -41,9 +41,9 @@
     <hr>
     <p>Implement this interface to create a <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code> that can intercept hardware Key events before they are sent to the software keyboard. This can be used to intercept key input from a DPad, or physical keyboard connected to the device and is not applicable to input that is sent to the soft keyboard via spell check or autocomplete.</p>
     <p>The event is routed to the focused item. Before reaching the focused item, <code><a href="/reference/kotlin/androidx/compose/ui/input/key/SoftKeyboardInterceptionModifierNode.html#onPreInterceptKeyBeforeSoftKeyboard(androidx.compose.ui.input.key.KeyEvent)">onPreInterceptKeyBeforeSoftKeyboard</a></code> is called for parents of the focused item. If the parents don't consume the event, <a href="">onPreSoftwareKeyboardKeyEvent</a> is called for the focused item. If the event is still not consumed, <code><a href="/reference/kotlin/androidx/compose/ui/input/key/SoftKeyboardInterceptionModifierNode.html#onInterceptKeyBeforeSoftKeyboard(androidx.compose.ui.input.key.KeyEvent)">onInterceptKeyBeforeSoftKeyboard</a></code> is called on the focused item's parents.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -91,7 +91,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html">androidx.compose.ui.node.DelegatableNode</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -118,7 +118,7 @@
         </tbody>
       </table>
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>

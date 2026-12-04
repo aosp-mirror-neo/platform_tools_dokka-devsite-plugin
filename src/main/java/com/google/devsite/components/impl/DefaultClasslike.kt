@@ -25,6 +25,7 @@ import kotlinx.html.FlowContent
 import kotlinx.html.H2
 import kotlinx.html.attributesMapOf
 import kotlinx.html.h2
+import kotlinx.html.id
 import kotlinx.html.visit
 
 /** Default implementation of class-like pages. */
@@ -33,7 +34,16 @@ internal data class DefaultClasslike(override val data: Classlike.Params) : Clas
         into.run {
             data.description.render(this)
             // The ordering logic for these summaries is in Classlike.kt
-            allVisibleSummaries.render(into, separator = null, header = { h2 { +"Summary" } })
+            allVisibleSummaries.render(
+                into,
+                separator = null,
+                header = {
+                    h2 {
+                        id = "summary-section"
+                        +"Summary"
+                    }
+                },
+            )
 
             for (symbolType in allDetailsSections.filter { it.symbols.isNotEmpty() }) {
                 // Delegate choices of table layout (e.g. filters available) to the first item.

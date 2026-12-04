@@ -39,7 +39,7 @@ inline fun FlowContent.devsiteFilter(crossinline block: HTMLTag.() -> Unit = {})
     HTMLTag(
             tagName = "devsite-filter ",
             consumer = consumer,
-            initialAttributes = attributesMapOf("select-el-container-id", "platform"),
+            initialAttributes = attributesMapOf("select-el-container-id", "platform-selector"),
             namespace = null,
             inlineTag = false,
             emptyTag = false,
@@ -50,7 +50,8 @@ fun FlowContent.devsitePlatformSelector(platforms: List<Platform>) =
     HTMLTag(
             tagName = "devsite-select ",
             consumer = consumer,
-            initialAttributes = attributesMapOf("id", "platform", "label", "Select a platform"),
+            initialAttributes =
+                attributesMapOf("id", "platform-selector", "label", "Select a platform"),
             namespace = null,
             inlineTag = false,
             emptyTag = false,

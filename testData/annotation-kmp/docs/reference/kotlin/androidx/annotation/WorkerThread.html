@@ -12,7 +12,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>WorkerThread</h1>
+        <h1 id="page-title">WorkerThread</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/annotation/WorkerThread.kt+class:androidx.annotation.WorkerThread&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -24,8 +24,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -40,9 +40,9 @@
     <p>Denotes that the annotated method should only be called on a worker thread. If the annotated element is a class, then all methods in the class should be called on a worker thread.</p>
     <p>Example:</p>
     <pre class="prettyprint">@WorkerThread<br>protected abstract FilterResults performFiltering(CharSequence constraint);</pre>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="93%">
@@ -66,7 +66,7 @@
         </table>
       </devsite-filter >
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public constructors
           <!--platform-Android/JVM--></h2>

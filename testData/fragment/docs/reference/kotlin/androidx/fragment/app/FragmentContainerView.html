@@ -28,7 +28,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>FragmentContainerView</h1>
+        <h1 id="page-title">FragmentContainerView</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/fragment/app/FragmentContainerView.kt+class:androidx.fragment.app.FragmentContainerView&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -99,7 +99,7 @@
     <p>FragmentContainerView will only allow views returned by a Fragment's <code><a href="/reference/kotlin/androidx/fragment/app/Fragment.html#onCreateView(android.view.LayoutInflater,android.view.ViewGroup,android.os.Bundle)">Fragment.onCreateView</a></code>. Attempting to add any other view will result in an <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-state-exception/index.html">IllegalStateException</a></code>.</p>
     <p>Layout animations and transitions are disabled for FragmentContainerView for APIs above 17. Otherwise, Animations should be done through <code><a href="/reference/kotlin/androidx/fragment/app/FragmentTransaction.html#setCustomAnimations(kotlin.Int,kotlin.Int)">FragmentTransaction.setCustomAnimations</a></code>. If animateLayoutChanges is set to <code>true</code> or <code><a href="/reference/kotlin/androidx/fragment/app/FragmentContainerView.html#setLayoutTransition(android.animation.LayoutTransition)">setLayoutTransition</a></code> is called directly an <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unsupported-operation-exception/index.html">UnsupportedOperationException</a></code> will be thrown.</p>
     <p>Fragments using exit animations are drawn before all others for FragmentContainerView. This ensures that exiting Fragments do not appear on top of the view.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

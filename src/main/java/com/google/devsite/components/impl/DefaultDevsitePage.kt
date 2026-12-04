@@ -54,7 +54,12 @@ internal data class DefaultDevsitePage<T : ContextFreeComponent>(
                     // group the h1 and tooltip elements together for Flexbox usage. Otherwise,
                     // Flexbox
                     // will split up the h1, tooltip, and metadata elements equally into thirds.
-                    div { h1 { +data.title } }
+                    div {
+                        h1 {
+                            id = "page-title"
+                            +data.title
+                        }
+                    }
 
                     data.metadataComponent?.render(this)
                 }

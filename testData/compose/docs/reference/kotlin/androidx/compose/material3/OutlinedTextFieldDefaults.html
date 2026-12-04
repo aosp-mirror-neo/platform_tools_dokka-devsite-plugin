@@ -23,7 +23,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>OutlinedTextFieldDefaults</h1>
+        <h1 id="page-title">OutlinedTextFieldDefaults</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/material3/TextFieldDefaults.kt+class:androidx.compose.material3.OutlinedTextFieldDefaults&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -35,8 +35,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -49,9 +49,9 @@
     </devsite-filter >
     <hr>
     <p>Contains the default values used by <code><a href="/reference/kotlin/androidx/compose/material3/OutlinedTextField.composable.html#OutlinedTextField(kotlin.String,kotlin.Function1,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.text.TextStyle,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Boolean,androidx.compose.ui.text.input.VisualTransformation,androidx.compose.foundation.text.KeyboardOptions,androidx.compose.foundation.text.KeyboardActions,kotlin.Boolean,kotlin.Int,kotlin.Int,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.ui.graphics.Shape,androidx.compose.material3.TextFieldColors)">OutlinedTextField</a></code>. For defaults used in <code><a href="/reference/kotlin/androidx/compose/material3/TextField.composable.html#TextField(kotlin.String,kotlin.Function1,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.text.TextStyle,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Boolean,androidx.compose.ui.text.input.VisualTransformation,androidx.compose.foundation.text.KeyboardOptions,androidx.compose.foundation.text.KeyboardActions,kotlin.Boolean,kotlin.Int,kotlin.Int,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.ui.graphics.Shape,androidx.compose.material3.TextFieldColors)">TextField</a></code>, see <code><a href="/reference/kotlin/androidx/compose/material3/TextFieldDefaults.html">TextFieldDefaults</a></code>.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -129,7 +129,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -196,7 +196,7 @@
         </table>
       </devsite-filter >
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>
@@ -842,7 +842,7 @@ fun CustomTextField(
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>

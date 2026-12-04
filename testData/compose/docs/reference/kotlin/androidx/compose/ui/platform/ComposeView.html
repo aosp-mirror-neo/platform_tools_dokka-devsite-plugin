@@ -17,7 +17,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>ComposeView</h1>
+        <h1 id="page-title">ComposeView</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/platform/ComposeView.android.kt+class:androidx.compose.ui.platform.ComposeView&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -29,8 +29,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -76,9 +76,9 @@
     <p>A <code><a href="https://developer.android.com/reference/android/view/View.html">android.view.View</a></code> that can host Jetpack Compose UI content. Use <code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#setContent(kotlin.Function0)">setContent</a></code> to supply the content composable function for the view.</p>
     <p>By default, the composition is disposed according to <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default">ViewCompositionStrategy.Default</a></code>. Call <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#disposeComposition()">disposeComposition</a></code> to dispose of the underlying composition earlier, or if the view is never initially attached to a window. (The requirement to dispose of the composition explicitly in the event that the view is never (re)attached is temporary.)</p>
     <p><code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html">ComposeView</a></code> only supports being added into view hierarchies propagating <code><a href="https://developer.android.com/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> and <code><a href="https://developer.android.com/reference/androidx/savedstate/SavedStateRegistryOwner.html">SavedStateRegistryOwner</a></code> via <code><a href="https://developer.android.com/reference/androidx/lifecycle/package-summary.html">androidx.lifecycle.setViewTreeLifecycleOwner</a></code> and <code><a href="https://developer.android.com/reference/androidx/savedstate/package-summary.html">androidx.savedstate.setViewTreeSavedStateRegistryOwner</a></code>. In most cases you will already have it set up correctly as <code><a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html">androidx.activity.ComponentActivity</a></code>, androidx.fragment.app.Fragment and androidx.navigation.NavController will provide the correct values.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="93%">
@@ -103,7 +103,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -150,7 +150,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -177,7 +177,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -215,7 +215,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html">androidx.compose.ui.platform.AbstractComposeView</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -398,7 +398,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://robolectric.org/javadoc/4.11/org/robolectric/internal/bytecode/ShadowedObject.html">org.robolectric.internal.bytecode.ShadowedObject</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -424,7 +424,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://developer.android.com/reference/android/view/View.html">android.view.View</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -3565,7 +3565,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://developer.android.com/reference/android/view/ViewGroup.html">android.view.ViewGroup</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -5330,7 +5330,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html">androidx.compose.ui.platform.AbstractComposeView</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -5366,7 +5366,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://developer.android.com/reference/android/view/View.html">android.view.View</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -7891,7 +7891,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://developer.android.com/reference/android/view/ViewGroup.html">android.view.ViewGroup</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -8137,7 +8137,7 @@
         </tbody>
       </table>
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public constructors
           <!--platform-Android/JVM--></h2>
@@ -8155,7 +8155,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public functions
           <!--platform-Android/JVM--></h2>
@@ -8199,7 +8199,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
@@ -8217,7 +8217,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Protected properties
           <!--platform-Android/JVM--></h2>

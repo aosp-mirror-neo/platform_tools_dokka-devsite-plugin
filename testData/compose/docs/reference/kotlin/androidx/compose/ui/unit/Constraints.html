@@ -37,7 +37,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>Constraints</h1>
+        <h1 id="page-title">Constraints</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/unit/Constraints.kt+class:androidx.compose.ui.unit.Constraints&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -49,8 +49,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -74,9 +74,9 @@
     <p>For more details about how layout measurement works, see <code><a href="/reference/kotlin/androidx/compose/ui/layout/MeasurePolicy.html">androidx.compose.ui.layout.MeasurePolicy</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutModifier.html#(androidx.compose.ui.layout.MeasureScope).measure(androidx.compose.ui.layout.Measurable,androidx.compose.ui.unit.Constraints)">androidx.compose.ui.layout.LayoutModifier.measure</a></code>.</p>
     <p>A set of <code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html">Constraints</a></code> can have infinite maxWidth and/or maxHeight. This is a trick often used by parents to ask their children for their preferred size: unbounded constraints force children whose default behavior is to fill the available space (always size to maxWidth/maxHeight) to have an opinion about their preferred size. Most commonly, when measured with unbounded <code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html">Constraints</a></code>, these children will fallback to size themselves to wrap their content, instead of expanding to fill the available space (this is not always true as it depends on the child layout model, but is a common behavior for core layout components).</p>
     <p><code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html">Constraints</a></code> uses a <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code> to represent four values, <code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html#minWidth">minWidth</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html#minHeight">minHeight</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html#maxWidth">maxWidth</a></code>, and <code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html#maxHeight">maxHeight</a></code>. The range of the values varies to allow for at most 256K in one dimension. There are four possible maximum ranges, 13 bits/18 bits, and 15 bits/16 bits for either width or height, depending on the needs. For example, a width could range up to 18 bits and the height up to 13 bits. Alternatively, the width could range up to 16 bits and the height up to 15 bits. The height and width requirements can be reversed, with a height of up to 18 bits and width of 13 bits or height of 16 bits and width of 15 bits. Any constraints exceeding this range will fail.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -104,7 +104,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -182,7 +182,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="93%">
@@ -207,7 +207,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -244,7 +244,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -352,7 +352,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -429,7 +429,7 @@
         </table>
       </devsite-filter >
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Constants
           <!--platform-Common/All--></h2>
@@ -448,7 +448,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion functions
           <!--platform-Common/All--></h2>
@@ -538,7 +538,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public constructors
           <!--platform-Common/All--></h2>
@@ -556,7 +556,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>
@@ -587,7 +587,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
@@ -748,7 +748,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Extension functions
           <!--platform-Common/All--></h2>

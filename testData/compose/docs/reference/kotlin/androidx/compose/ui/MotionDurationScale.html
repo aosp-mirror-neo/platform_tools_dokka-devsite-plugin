@@ -14,7 +14,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>MotionDurationScale</h1>
+        <h1 id="page-title">MotionDurationScale</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/MotionDurationScale.kt+class:androidx.compose.ui.MotionDurationScale&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -26,8 +26,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -42,7 +42,7 @@
     <p>Provides a duration scale for motion such as animations. When the duration <code><a href="/reference/kotlin/androidx/compose/ui/MotionDurationScale.html#scaleFactor">scaleFactor</a></code> is 0, the motion will end in the next frame callback. Otherwise, the duration <code><a href="/reference/kotlin/androidx/compose/ui/MotionDurationScale.html#scaleFactor">scaleFactor</a></code> will be used as a multiplier to scale the duration of the motion. The larger the scale, the longer the motion will take to finish, and therefore the slower it will be perceived.</p>
     <h2>Testing</h2>
     <p>To control the motion duration scale in tests, create an implementation of this interface and pass it to the <code>effectContext</code> parameter either where you call <code>runComposeUiTest</code> or where you create your test rule.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>
@@ -64,7 +64,7 @@
       </table>
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -111,7 +111,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">kotlin.coroutines.CoroutineContext</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -137,7 +137,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/-element/index.html">kotlin.coroutines.CoroutineContext.Element</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -181,7 +181,7 @@
         </tbody>
       </table>
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>

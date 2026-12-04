@@ -15,7 +15,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>ProcessLifecycleOwner</h1>
+        <h1 id="page-title">ProcessLifecycleOwner</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/lifecycle/ProcessLifecycleOwner.kt+class:androidx.lifecycle.ProcessLifecycleOwner&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -34,7 +34,7 @@
     <p>Class that provides lifecycle for the whole application process.</p>
     <p>You can consider this LifecycleOwner as the composite of all of your Activities, except that <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_CREATE">Lifecycle.Event.ON_CREATE</a></code> will be dispatched once and <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_DESTROY">Lifecycle.Event.ON_DESTROY</a></code> will never be dispatched. Other lifecycle events will be dispatched with following rules: ProcessLifecycleOwner will dispatch <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_START">Lifecycle.Event.ON_START</a></code>, <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_RESUME">Lifecycle.Event.ON_RESUME</a></code> events, as a first activity moves through these events. <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_PAUSE">Lifecycle.Event.ON_PAUSE</a></code>, <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_STOP">Lifecycle.Event.ON_STOP</a></code>, events will be dispatched with a <b>delay</b> after a last activity passed through them. This delay is long enough to guarantee that ProcessLifecycleOwner won't send any events if activities are destroyed and recreated due to a configuration change.</p>
     <p>It is useful for use cases where you would like to react on your app coming to the foreground or going to the background and you don't need a milliseconds accuracy in receiving lifecycle events.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

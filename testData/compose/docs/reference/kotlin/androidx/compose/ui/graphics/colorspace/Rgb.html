@@ -34,7 +34,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>Rgb</h1>
+        <h1 id="page-title">Rgb</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/graphics/colorspace/Rgb.kt+class:androidx.compose.ui.graphics.colorspace.Rgb&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -46,8 +46,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -120,9 +120,9 @@
     <p>Where <code>Tsrc</code> is the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Rgb.html#getTransform()">RGB to XYZ transform</a></code> of the source color space and <code>Tdst^-1</code> the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Rgb.html#getInverseTransform()">XYZ to RGB transform</a></code> of the destination color space.</p>
     <p>Many RGB color spaces commonly used with electronic devices use the standard illuminant <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Illuminant.html#D65">D65</a></code>. Care must be take however when converting between two RGB color spaces if their white points do not match. This can be achieved by either calling <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/package-summary.html#(androidx.compose.ui.graphics.colorspace.ColorSpace).adapt(androidx.compose.ui.graphics.colorspace.WhitePoint,androidx.compose.ui.graphics.colorspace.Adaptation)">adapt</a></code> to adapt one or both color spaces to a single common white point. This can be achieved automatically by calling <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/package-summary.html#(androidx.compose.ui.graphics.colorspace.ColorSpace).connect(androidx.compose.ui.graphics.colorspace.ColorSpace,androidx.compose.ui.graphics.colorspace.RenderIntent)">ColorSpace.connect</a></code>, which also handles non-RGB color spaces.</p>
     <p>To learn more about the white point adaptation process, refer to the documentation of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Adaptation.html">Adaptation</a></code>.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="93%">
@@ -193,7 +193,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -369,7 +369,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -456,7 +456,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">androidx.compose.ui.graphics.colorspace.ColorSpace</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -514,7 +514,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">androidx.compose.ui.graphics.colorspace.ColorSpace</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -561,7 +561,7 @@
         </tbody>
       </table>
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public constructors
           <!--platform-Common/All--></h2>
@@ -1133,7 +1133,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>
@@ -2202,7 +2202,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>

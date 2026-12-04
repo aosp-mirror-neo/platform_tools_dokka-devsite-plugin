@@ -34,7 +34,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>InjectionScope</h1>
+        <h1 id="page-title">InjectionScope</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/test/InjectionScope.kt+class:androidx.compose.ui.test.InjectionScope&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -46,8 +46,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -108,9 +108,9 @@
     <p>The receiver scope of all input injection lambdas offered in <code>ui-test</code>, such as <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performTouchInput(kotlin.Function1)">performTouchInput</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMouseInput(kotlin.Function1)">performMouseInput</a></code>.</p>
     <p>This scope offers several properties that allow you to get <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">coordinates</a></code> within the node you're interacting on, like the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#topLeft">topLeft</a></code> corner, its <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center">center</a></code>, or some percentage of the size (<code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#percentOffset(kotlin.Float,kotlin.Float)">percentOffset</a></code>).</p>
     <p>All positional properties are expressed in pixels. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html">InjectionScope</a></code> implements <code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></code> so you can convert between px and dp as you wish. The density used is taken from the <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html">SemanticsNode</a></code> from the <code><a href="/reference/kotlin/androidx/compose/ui/test/SemanticsNodeInteraction.html">SemanticsNodeInteraction</a></code> on which the input injection method is called.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -148,7 +148,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -376,7 +376,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">androidx.compose.ui.unit.Density</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -503,7 +503,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/unit/FontScaling.html">androidx.compose.ui.unit.FontScaling</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -551,7 +551,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">androidx.compose.ui.unit.Density</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -578,7 +578,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/ui/unit/FontScaling.html">androidx.compose.ui.unit.FontScaling</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -605,7 +605,7 @@
         </tbody>
       </table>
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>
@@ -639,7 +639,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>

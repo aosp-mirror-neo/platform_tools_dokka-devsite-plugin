@@ -13,7 +13,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>EditCommand</h1>
+        <h1 id="page-title">EditCommand</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/text/input/EditCommand.kt+class:androidx.compose.ui.text.input.EditCommand&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -25,8 +25,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -115,9 +115,9 @@
 </devsite-expandable>    </div>
     <hr>
     <p><code><a href="/reference/kotlin/androidx/compose/ui/text/input/EditCommand.html">EditCommand</a></code> is a command representation for the platform IME API function calls. The commands from the IME as function calls are translated into command pattern and used by <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputService.html#startInput(androidx.compose.ui.text.input.TextFieldValue,androidx.compose.ui.text.input.ImeOptions,kotlin.Function1,kotlin.Function1)">TextInputService.startInput</a></code>. For example, as a result of commit text function call by IME <code><a href="/reference/kotlin/androidx/compose/ui/text/input/CommitTextCommand.html">CommitTextCommand</a></code> is created.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -144,7 +144,7 @@
         </table>
       </devsite-filter >
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>

@@ -14,7 +14,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>SnapLayoutInfoProvider</h1>
+        <h1 id="page-title">SnapLayoutInfoProvider</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/foundation/gestures/snapping/SnapLayoutInfoProvider.kt+class:androidx.compose.foundation.gestures.snapping.SnapLayoutInfoProvider&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -26,8 +26,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -50,9 +50,9 @@
     </ol>
     <p>In snapping, the approach offset and the snapping offset can be used to control how a snapping animation will look in a given layout. The complete snapping animation can be split into 2 phases: approach and snapping.</p>
     <p>Approach: animate to the offset returned by <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/snapping/SnapLayoutInfoProvider.html#calculateApproachOffset(kotlin.Float,kotlin.Float)">calculateApproachOffset</a></code>. This will use a decay animation if possible, otherwise the snap animation. Snapping: once the approach offset is reached, snap to the offset returned by <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/snapping/SnapLayoutInfoProvider.html#calculateSnapOffset(kotlin.Float)">calculateSnapOffset</a></code> using the snap animation.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -89,7 +89,7 @@
         </table>
       </devsite-filter >
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>

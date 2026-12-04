@@ -16,7 +16,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>TestLifecycleOwner</h1>
+        <h1 id="page-title">TestLifecycleOwner</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/lifecycle/testing/TestLifecycleOwner.kt+class:androidx.lifecycle.testing.TestLifecycleOwner&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -34,7 +34,7 @@
     <hr>
     <p>Create a <code><a href="/reference/kotlin/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> that allows changing the state via the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a></code> method or <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a></code> property.</p>
     <p>Under the hood, this uses a <code><a href="/reference/kotlin/androidx/lifecycle/LifecycleRegistry.html">LifecycleRegistry</a></code>. However, it uses <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-main-coroutine-dispatcher/immediate.html">Dispatchers.Main.immediate</a></code> as the default <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#coroutineDispatcher">coroutineDispatcher</a></code> to ensure that all mutations to the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">current state</a></code> are run on that dispatcher, no matter what thread you mutate the state from.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

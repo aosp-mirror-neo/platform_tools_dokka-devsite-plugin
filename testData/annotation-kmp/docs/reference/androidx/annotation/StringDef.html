@@ -14,7 +14,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>StringDef</h1>
+        <h1 id="page-title">StringDef</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/annotation/StringDef.kt+class:androidx.annotation.StringDef&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -33,7 +33,7 @@
     <p>Denotes that the annotated String element, represents a logical type and that its value should be one of the explicitly named constants.</p>
     <p>Example:</p>
     <pre class="prettyprint">@Retention(SOURCE)<br>@StringDef({<br>    POWER_SERVICE,<br>    WINDOW_SERVICE,<br>    LAYOUT_INFLATER_SERVICE<br>})<br>public @interface ServiceName {}<br>public static final String POWER_SERVICE = &quot;power&quot;;<br>public static final String WINDOW_SERVICE = &quot;window&quot;;<br>public static final String LAYOUT_INFLATER_SERVICE = &quot;layout_inflater&quot;;<br>...<br>public abstract Object getSystemService(@ServiceName String name);</pre>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

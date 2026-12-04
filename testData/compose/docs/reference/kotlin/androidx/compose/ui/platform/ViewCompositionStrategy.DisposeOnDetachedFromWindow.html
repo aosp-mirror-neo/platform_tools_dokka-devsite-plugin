@@ -13,7 +13,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>ViewCompositionStrategy.DisposeOnDetachedFromWindow</h1>
+        <h1 id="page-title">ViewCompositionStrategy.DisposeOnDetachedFromWindow</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/platform/ViewCompositionStrategy.android.kt+class:androidx.compose.ui.platform.ViewCompositionStrategy.DisposeOnDetachedFromWindow&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -25,8 +25,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -39,9 +39,9 @@
     </devsite-filter >
     <hr>
     <p><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></code> that disposes the composition whenever the view becomes detached from a window. If the user of a Compose UI view never explicitly calls <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#createComposition()">AbstractComposeView.createComposition</a></code>, this strategy is always safe and will always clean up composition resources with no explicit action required - just use the view like any other View and let garbage collection do the rest. (If <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#createComposition()">AbstractComposeView.createComposition</a></code> is called while the view is detached from a window, <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#disposeComposition()">AbstractComposeView.disposeComposition</a></code> must be called manually if the view is not later attached to a window.)</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -68,7 +68,7 @@
         </table>
       </devsite-filter >
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public functions
           <!--platform-Android/JVM--></h2>

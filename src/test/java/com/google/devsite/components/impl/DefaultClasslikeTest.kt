@@ -113,7 +113,7 @@ hierarchy
 relatedSymbols
 descriptionDocs
 
-  <h2>Summary</h2>
+  <h2 id="summary-section">Summary</h2>
   <div>noop</div>
   <div class="list">
     <h2>Symbols</h2>

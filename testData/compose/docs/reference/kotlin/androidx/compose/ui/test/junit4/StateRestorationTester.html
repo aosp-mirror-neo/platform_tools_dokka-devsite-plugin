@@ -14,7 +14,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>StateRestorationTester</h1>
+        <h1 id="page-title">StateRestorationTester</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/test/junit4/StateRestorationTester.android.kt+class:androidx.compose.ui.test.junit4.StateRestorationTester&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -33,7 +33,7 @@
     <p>Helps to test the state restoration for your Composable component.</p>
     <p>Instead of calling <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeContentTestRule.html#setContent(kotlin.Function0)">ComposeContentTestRule.setContent</a></code> you need to use <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/StateRestorationTester.html#setContent(kotlin.Function0)">setContent</a></code> on this object, then change your state so there is some change to be restored, then execute <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/StateRestorationTester.html#emulateSavedInstanceStateRestore()">emulateSavedInstanceStateRestore</a></code> and assert your state is restored properly.</p>
     <p>Note that this tests only the restoration of the local state of the composable you passed to <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/StateRestorationTester.html#setContent(kotlin.Function0)">setContent</a></code> and useful for testing <code><a href="https://developer.android.com/reference/androidx/compose/runtime/saveable/package-summary.html">androidx.compose.runtime.saveable.rememberSaveable</a></code> integration. It is not testing the integration with any other life cycles or Activity callbacks.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

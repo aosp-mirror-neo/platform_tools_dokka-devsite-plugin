@@ -58,7 +58,7 @@ class DefaultDevsitePageTest {
   <body>
     <div id="header-block">
       <div>
-        <h1>Page Title</h1>
+        <h1 id="page-title">Page Title</h1>
       </div>
     </div>
 
@@ -107,7 +107,7 @@ class DefaultDevsitePageTest {
   <body>
     <div id="header-block">
       <div>
-        <h1>Page Title</h1>
+        <h1 id="page-title">Page Title</h1>
       </div>
     </div>
 
@@ -176,7 +176,7 @@ class DefaultDevsitePageTest {
   <body>
     <div id="header-block">
       <div>
-        <h1>Page Title</h1>
+        <h1 id="page-title">Page Title</h1>
       </div>
       <div id="metadata-info-block">
         <div id="maven-coordinates">Artifact: <a href="https://d.android.com">android.x:artifact</a></div>
@@ -243,7 +243,7 @@ class DefaultDevsitePageTest {
   <body>
     <div id="header-block">
       <div>
-        <h1>Page Title</h1>
+        <h1 id="page-title">Page Title</h1>
       </div>
       <div id="metadata-info-block">
         <div id="maven-coordinates">Artifact: android.x:artifact</div>
@@ -294,7 +294,7 @@ class DefaultDevsitePageTest {
   <body>
     <div id="header-block">
       <div>
-        <h1>Page Title</h1>
+        <h1 id="page-title">Page Title</h1>
       </div>
     </div>
 
@@ -343,7 +343,7 @@ class DefaultDevsitePageTest {
   <body>
     <div id="header-block">
       <div>
-        <h1>Page Title</h1>
+        <h1 id="page-title">Page Title</h1>
       </div>
     </div>
 
@@ -399,7 +399,7 @@ class DefaultDevsitePageTest {
     </div>
     <div id="header-block">
       <div>
-        <h1>Page Title</h1>
+        <h1 id="page-title">Page Title</h1>
       </div>
     </div>
 

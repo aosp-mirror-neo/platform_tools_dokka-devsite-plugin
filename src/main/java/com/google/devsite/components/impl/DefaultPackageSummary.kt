@@ -25,6 +25,7 @@ import com.google.devsite.components.render
 import com.google.devsite.renderer.Language
 import kotlinx.html.FlowContent
 import kotlinx.html.h2
+import kotlinx.html.id
 
 /** Default implementation of the package summary page. */
 internal data class DefaultPackageSummary(override val data: PackageSummary.Params) :
@@ -77,7 +78,10 @@ internal data class DefaultPackageSummary(override val data: PackageSummary.Para
         title: String,
     ) {
         if (summary.hasContent()) {
-            h2 { +title }
+            h2 {
+                id = title.lowercase().replace(" ", "-") + "-summary"
+                +title
+            }
         }
         summary.render(this)
     }

@@ -15,7 +15,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>IndicationNodeFactory</h1>
+        <h1 id="page-title">IndicationNodeFactory</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/foundation/Indication.kt+class:androidx.compose.foundation.IndicationNodeFactory&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -27,8 +27,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -44,9 +44,9 @@
     <p>An instance of IndicationNodeFactory is responsible for creating individual nodes on demand for each component that needs to render indication. IndicationNodeFactory instances should be very simple - they just hold the relevant configuration properties needed to create the node instances that are responsible for drawing visual effects.</p>
     <p>IndicationNodeFactory is conceptually similar to <code><a href="/reference/kotlin/androidx/compose/ui/node/ModifierNodeElement.html">ModifierNodeElement</a></code> - it is designed to be able to be created outside of composition, and re-used in multiple places.</p>
     <p>Indication is typically provided throughout the hierarchy through <code><a href="/reference/kotlin/androidx/compose/foundation/package-summary.html#LocalIndication">LocalIndication</a></code> - you can provide a custom Indication to <code><a href="/reference/kotlin/androidx/compose/foundation/package-summary.html#LocalIndication">LocalIndication</a></code> to change the default <code><a href="/reference/kotlin/androidx/compose/foundation/Indication.html">Indication</a></code> used for components such as <code><a href="/reference/kotlin/androidx/compose/foundation/clickable.modifier.html#(androidx.compose.ui.Modifier).clickable(kotlin.Boolean,kotlin.String,androidx.compose.ui.semantics.Role,kotlin.Function0)">clickable</a></code>.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -104,7 +104,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/foundation/Indication.html">androidx.compose.foundation.Indication</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -131,7 +131,7 @@
         </tbody>
       </table>
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>

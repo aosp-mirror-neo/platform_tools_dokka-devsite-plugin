@@ -19,7 +19,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>PathIterator</h1>
+        <h1 id="page-title">PathIterator</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/graphics/PathIterator.kt+class:androidx.compose.ui.graphics.PathIterator&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -31,8 +31,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -46,7 +46,7 @@
     <hr>
     <p>A path iterator can be used to iterate over all the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html">segments</a></code> that make up a path. Those segments may in turn define multiple contours inside the path.</p>
     <p>The handling of conic segments is defined by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathIterator.html#conicEvaluation">conicEvaluation</a></code> property. When set to <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathIterator.ConicEvaluation.html#AsConic">AsConic</a></code>, conic segments are preserved, but when set to <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathIterator.ConicEvaluation.html#AsQuadratics">AsConic</a></code>, conic segments are approximated using 1 or more quadratic segments. The error of the approximation is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathIterator.html#tolerance">tolerance</a></code>.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>
@@ -69,7 +69,7 @@
       </table>
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -127,7 +127,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -174,7 +174,7 @@
         </table>
       </devsite-filter >
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public functions
           <!--platform-Common/All--></h2>
@@ -305,7 +305,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>

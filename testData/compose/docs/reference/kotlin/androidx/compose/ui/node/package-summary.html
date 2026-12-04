@@ -53,7 +53,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>androidx.compose.ui.node</h1>
+        <h1 id="page-title">androidx.compose.ui.node</h1>
       </div>
     </div>
 
@@ -62,10 +62,10 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <h2>Interfaces</h2>
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <h2 id="interfaces-summary">Interfaces</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -185,9 +185,9 @@
         </table>
       </devsite-filter >
     </div>
-    <h2>Classes</h2>
+    <h2 id="classes-summary">Classes</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -233,9 +233,9 @@
         </table>
       </devsite-filter >
     </div>
-    <h2>Objects</h2>
+    <h2 id="objects-summary">Objects</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -254,9 +254,9 @@
         </table>
       </devsite-filter >
     </div>
-    <h2>Annotations</h2>
+    <h2 id="annotations-summary">Annotations</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -275,9 +275,9 @@
         </table>
       </devsite-filter >
     </div>
-    <h2>Enums</h2>
+    <h2 id="enums-summary">Enums</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -300,7 +300,7 @@
     </div>
     <h2>Extension functions summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">

@@ -17,7 +17,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>TestMonotonicFrameClock</h1>
+        <h1 id="page-title">TestMonotonicFrameClock</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/compose/ui/test/TestMonotonicFrameClock.jvm.kt+class:androidx.compose.ui.test.TestMonotonicFrameClock&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -29,8 +29,8 @@
 {% include "reference/_kotlin_switcher2.md" %}
 
 {% verbatim %}
-    <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option><option selected="selected" value="platform-Android/JVM">Android/JVM</option></select></devsite-select >
+    <devsite-filter  select-el-container-id="platform-selector">
       <div>
         <ul class="list" style="list-style: none; padding-left: 0">
           <li>
@@ -44,9 +44,9 @@
     <hr>
     <p>A <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code> with a time source controlled by a <code>kotlinx-coroutines-test</code> <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-test/kotlinx.coroutines.test/-test-coroutine-scheduler/index.html">TestCoroutineScheduler</a></code>. This frame clock may be used to consistently drive time under controlled tests.</p>
     <p>Calls to <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> will schedule an upcoming frame <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#TestMonotonicFrameClock(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">frameDelayNanos</a></code> nanoseconds in the future by launching into <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#TestMonotonicFrameClock(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">coroutineScope</a></code> if such a frame has not yet been scheduled. The current frame time for <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> is provided by <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#delayController">delayController</a></code>. It is strongly suggested that <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#TestMonotonicFrameClock(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">coroutineScope</a></code> contain the test dispatcher controlled by <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#delayController">delayController</a></code>.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="93%">
@@ -71,7 +71,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -99,7 +99,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -147,7 +147,7 @@
       </devsite-filter >
     </div>
     <div class="devsite-table-wrapper">
-      <devsite-filter  select-el-container-id="platform">
+      <devsite-filter  select-el-container-id="platform-selector">
         <table class="fixed">
           <colgroup>
             <col width="35%">
@@ -185,7 +185,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">kotlin.coroutines.CoroutineContext</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -211,7 +211,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/-element/index.html">kotlin.coroutines.CoroutineContext.Element</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -266,7 +266,7 @@
           <tr>
             <td><devsite-expandable><span class="expand-control">From <a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">androidx.compose.runtime.MonotonicFrameClock</a></span>
               <div class="devsite-table-wrapper">
-                <devsite-filter  select-el-container-id="platform">
+                <devsite-filter  select-el-container-id="platform-selector">
                   <table class="fixed">
                     <colgroup>
                       <col width="35%">
@@ -292,7 +292,7 @@
         </tbody>
       </table>
     </div>
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public constructors
           <!--platform-Android/JVM--></h2>
@@ -343,7 +343,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public functions
           <!--platform-Android/JVM--></h2>
@@ -363,7 +363,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
@@ -408,7 +408,7 @@
         </div>
       </div>
     </devsite-filter >
-    <devsite-filter  select-el-container-id="platform">
+    <devsite-filter  select-el-container-id="platform-selector">
       <div class="list">
         <h2 data-title="platform-Android/JVM">Extension properties
           <!--platform-Android/JVM--></h2>

@@ -73,7 +73,7 @@ class DefaultFunctionGroupPageTest {
             .isEqualTo(
                 """
                 <div>
-                  <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option></select></devsite-select >
+                  <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option></select></devsite-select >
                   <h2>Functions summary</h2>
                   <div>noop</div>
                   <h2>Functions</h2>

@@ -13,7 +13,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>GuardedBy</h1>
+        <h1 id="page-title">GuardedBy</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/annotation/GuardedBy.kt+class:androidx.annotation.GuardedBy&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -32,7 +32,7 @@
     <p>Denotes that the annotated method or field can only be accessed when holding the referenced lock.</p>
     <p>Example:</p>
     <pre class="prettyprint">final Object objectLock = new Object();<br><br>@GuardedBy(&quot;objectLock&quot;)<br>volatile Object object;<br><br>Object getObject() {<br>    synchronized (objectLock) {<br>        if (object == null) {<br>            object = new Object();<br>        }<br>    }<br>    return object;<br>}</pre>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

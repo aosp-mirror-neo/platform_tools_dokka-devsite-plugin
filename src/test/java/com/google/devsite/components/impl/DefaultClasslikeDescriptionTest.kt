@@ -62,7 +62,7 @@ class DefaultClasslikeDescriptionTest {
             .isEqualTo(
                 """
 <body>
-  <devsite-select  id="platform" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option></select></devsite-select >
+  <devsite-select  id="platform-selector" label="Select a platform"><select multiple="multiple"><option selected="selected" value="platform-Common/All">Common/All</option></select></devsite-select >
   <p>
     <pre>Signature</pre>
   </p>

@@ -13,7 +13,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>ViewModelStore</h1>
+        <h1 id="page-title">ViewModelStore</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/lifecycle/ViewModelStore.kt+class:androidx.lifecycle.ViewModelStore&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -33,7 +33,7 @@
     <p>An instance of <code>ViewModelStore</code> must be retained through configuration changes: if an owner of this <code>ViewModelStore</code> is destroyed and recreated due to configuration changes, new instance of an owner should still have the same old instance of <code>ViewModelStore</code>.</p>
     <p>If an owner of this <code>ViewModelStore</code> is destroyed and is not going to be recreated, then it should call <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelStore.html#clear()">clear</a></code> on this <code>ViewModelStore</code>, so <code>ViewModel</code>s would be notified that they are no longer used.</p>
     <p>Use ViewModelStoreOwner.getViewModelStore to retrieve a <code>ViewModelStore</code> for activities and fragments.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

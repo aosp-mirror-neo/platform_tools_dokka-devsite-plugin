@@ -69,7 +69,7 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Interfaces</h2>
+  <h2 id="interfaces-summary">Interfaces</h2>
   <div>noop</div>
 </div>
             """
@@ -88,7 +88,7 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Classes</h2>
+  <h2 id="classes-summary">Classes</h2>
   <div>noop</div>
 </div>
             """
@@ -107,7 +107,7 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Enums</h2>
+  <h2 id="enums-summary">Enums</h2>
   <div>noop</div>
 </div>
             """
@@ -134,7 +134,7 @@ class DefaultPackageSummaryTest {
                 if (language == Language.KOTLIN) {
                     """
 <div>
-  <h2>Classes</h2>
+  <h2 id="classes-summary">Classes</h2>
   <div class="devsite-table-wrapper">
     <table class="responsive">
       <colgroup>
@@ -146,7 +146,7 @@ class DefaultPackageSummaryTest {
       </tbody>
     </table>
   </div>
-  <h2>Objects</h2>
+  <h2 id="objects-summary">Objects</h2>
   <div class="devsite-table-wrapper">
     <table class="responsive">
       <colgroup>
@@ -163,7 +163,7 @@ class DefaultPackageSummaryTest {
                 } else {
                     """
 <div>
-  <h2>Classes</h2>
+  <h2 id="classes-summary">Classes</h2>
   <div class="devsite-table-wrapper">
     <table class="responsive">
       <colgroup>
@@ -195,7 +195,7 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Exceptions</h2>
+  <h2 id="exceptions-summary">Exceptions</h2>
   <div>noop</div>
 </div>
             """
@@ -214,7 +214,7 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Annotations</h2>
+  <h2 id="annotations-summary">Annotations</h2>
   <div>noop</div>
 </div>
             """
@@ -234,7 +234,7 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Type aliases</h2>
+  <h2 id="type-aliases-summary">Type aliases</h2>
   <div>noop</div>
 </div>
             """
@@ -271,15 +271,15 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Annotations</h2>
+  <h2 id="annotations-summary">Annotations</h2>
   <div>noop</div>
-  <h2>Interfaces</h2>
+  <h2 id="interfaces-summary">Interfaces</h2>
   <div>noop</div>
-  <h2>Classes</h2>
+  <h2 id="classes-summary">Classes</h2>
   <div>noop</div>
-  <h2>Enums</h2>
+  <h2 id="enums-summary">Enums</h2>
   <div>noop</div>
-  <h2>Exceptions</h2>
+  <h2 id="exceptions-summary">Exceptions</h2>
   <div>noop</div>
 </div>
             """
@@ -428,7 +428,7 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Composables</h2>
+  <h2 id="composables-summary">Composables</h2>
   <div>noop</div>
 </div>
             """
@@ -447,7 +447,7 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Modifiers</h2>
+  <h2 id="modifiers-summary">Modifiers</h2>
   <div>noop</div>
 </div>
             """
@@ -471,11 +471,11 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Classes</h2>
+  <h2 id="classes-summary">Classes</h2>
   <div>noop</div>
-  <h2>Composables</h2>
+  <h2 id="composables-summary">Composables</h2>
   <div>noop</div>
-  <h2>Modifiers</h2>
+  <h2 id="modifiers-summary">Modifiers</h2>
   <div>noop</div>
 </div>
             """
@@ -509,9 +509,9 @@ class DefaultPackageSummaryTest {
             .isEqualTo(
                 """
 <div>
-  <h2>Composables</h2>
+  <h2 id="composables-summary">Composables</h2>
   <div>noop</div>
-  <h2>Modifiers</h2>
+  <h2 id="modifiers-summary">Modifiers</h2>
   <div>noop</div>
   <h2>Constants summary</h2>
   <div>noop</div>

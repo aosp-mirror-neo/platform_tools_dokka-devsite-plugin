@@ -13,7 +13,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>PagingSource.LoadResult.Invalid</h1>
+        <h1 id="page-title">PagingSource.LoadResult.Invalid</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:commonMain/androidx/paging/PagingSource.kt+class:androidx.paging.PagingSource.LoadResult.Invalid&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -51,7 +51,7 @@
     <p>This return type can be used to terminate future load requests on this <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> when the <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> is not longer valid due to changes in the underlying dataset.</p>
     <p>For example, if the underlying database gets written into but the <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> does not invalidate in time, it may return inconsistent results if its implementation depends on the immutability of the backing dataset it loads from (e.g., LIMIT OFFSET style db implementations). In this scenario, it is recommended to check for invalidation after loading and to return LoadResult.Invalid, which causes Paging to discard any pending or future load requests to this PagingSource and invalidate it.</p>
     <p>Returning <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Invalid.html">Invalid</a></code> will trigger Paging to <code><a href="/reference/androidx/paging/PagingSource.html#invalidate()">invalidate</a></code> this <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> and terminate any future attempts to <code><a href="/reference/androidx/paging/PagingSource.html#load(androidx.paging.PagingSource.LoadParams)">load</a></code> from this <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code></p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>

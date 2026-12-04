@@ -20,7 +20,7 @@
     </div>
     <div id="header-block">
       <div>
-        <h1>Lifecycle</h1>
+        <h1 id="page-title">Lifecycle</h1>
       </div>
       <div id="metadata-info-block">
         <div id="source-link"><a href="https://cs.android.com/search?q=file:androidx/lifecycle/Lifecycle.kt+class:androidx.lifecycle.Lifecycle&amp;ss=androidx/platform/frameworks/support" class="external">View Source</a></div>
@@ -61,7 +61,7 @@
     <p>Defines an object that has an Android Lifecycle. <code><a href="https://developer.android.com/reference/androidx/fragment/app/Fragment.html">Fragment</a></code> and <code><a href="https://developer.android.com/reference/androidx/fragment/app/FragmentActivity.html">FragmentActivity</a></code> classes implement <code><a href="/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> interface which has the LifecycleOwner.getLifecycle method to access the Lifecycle. You can also implement <code><a href="/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> in your own classes.</p>
     <p><code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_CREATE">Event.ON_CREATE</a></code>, <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_START">Event.ON_START</a></code>, <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_RESUME">Event.ON_RESUME</a></code> events in this class are dispatched <b>after</b> the <code><a href="/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code>'s related method returns. <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_PAUSE">Event.ON_PAUSE</a></code>, <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_STOP">Event.ON_STOP</a></code>, <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_DESTROY">Event.ON_DESTROY</a></code> events in this class are dispatched <b>before</b> the <code><a href="/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code>'s related method is called. For instance, <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_START">Event.ON_START</a></code> will be dispatched after <code><a href="https://developer.android.com/reference/android/app/Activity.html#onStart()">onStart</a></code> returns, <code><a href="/reference/androidx/lifecycle/Lifecycle.Event.html#ON_STOP">Event.ON_STOP</a></code> will be dispatched before <code><a href="https://developer.android.com/reference/android/app/Activity.html#onStop()">onStop</a></code> is called. This gives you certain guarantees on which state the owner is in.</p>
     <p>To observe lifecycle events call .addObserver passing an object that implements either <code><a href="/reference/androidx/lifecycle/DefaultLifecycleObserver.html">DefaultLifecycleObserver</a></code> or <code><a href="/reference/androidx/lifecycle/LifecycleEventObserver.html">LifecycleEventObserver</a></code>.</p>
-    <h2>Summary</h2>
+    <h2 id="summary-section">Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>
