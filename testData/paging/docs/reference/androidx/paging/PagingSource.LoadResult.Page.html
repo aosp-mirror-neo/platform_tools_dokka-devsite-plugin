@@ -56,7 +56,7 @@
     </div>
     <hr>
     <p>Success result object for <code><a href="/reference/androidx/paging/PagingSource.html#load(androidx.paging.PagingSource.LoadParams)">PagingSource.load</a></code>.</p>
-    <p>As a convenience, iterating on this object will iterate through its loaded <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#data">data</a></code>.</p>
+    <p>As a convenience, iterating on this object will iterate through its loaded <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#getData()">data</a></code>.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.paging.PagingSource
 import androidx.paging.PagingSource.LoadResult
@@ -341,13 +341,13 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
               <tr>
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) int&nbsp;itemsBefore</code></td>
                 <td>
-                  <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
+                  <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#getJumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
                 </td>
               </tr>
               <tr>
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) int&nbsp;itemsAfter</code></td>
                 <td>
-                  <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
+                  <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#getJumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
                 </td>
               </tr>
             </tbody>
@@ -373,7 +373,7 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#getItemsAfter()">getItemsAfter</a>()</pre>
-        <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
+        <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#getJumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
       </div>
       <div class="api-item"><a name="getItemsBefore--"></a><a name="getitemsbefore"></a>
         <div class="api-name-block">
@@ -382,7 +382,7 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#getItemsBefore()">getItemsBefore</a>()</pre>
-        <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
+        <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#getJumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
       </div>
       <div class="api-item"><a name="getNextKey--"></a><a name="getnextkey"></a>
         <div class="api-name-block">

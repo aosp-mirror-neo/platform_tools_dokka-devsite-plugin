@@ -156,11 +156,10 @@ internal class PropertyDocumentableConverterTest(displayLanguage: Language) :
 
         val property = summary.data.description
         val signature = property.data.signature
-
-        assertPath(
-            signature.data.name.data.url,
-            "androidx/example/package-summary.html#(kotlin.collections.List).foo",
-        )
+        val url = signature.data.name.data.url
+        val baseExpectedUrl = "androidx/example/package-summary.html#(kotlin.collections.List)."
+        javaOnly { assertPath(url, baseExpectedUrl + "getFoo()") }
+        kotlinOnly { assertPath(url, baseExpectedUrl + "foo") }
     }
 
     @Test

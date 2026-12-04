@@ -396,7 +396,7 @@
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;T&nbsp;<a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">get</a>(int&nbsp;index)</pre>
         <p>Returns the item at <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>, where <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code> includes the position of placeholders. If <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code> points to the position of a placeholder, <code>null</code> is returned.</p>
-        <p>To get the size using an index excluding placeholders, use <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/size.html">List.size</a></code> on <code><a href="/reference/androidx/paging/ItemSnapshotList.html#items">items</a></code> directly.</p>
+        <p>To get the size using an index excluding placeholders, use <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/size.html">List.size</a></code> on <code><a href="/reference/androidx/paging/ItemSnapshotList.html#getItems()">items</a></code> directly.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -412,7 +412,7 @@
               <tr>
                 <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-index-out-of-bounds-exception/index.html">IndexOutOfBoundsException</a></code></td>
                 <td>
-                  <p>if <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>< 0 or <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>><code><a href="/reference/androidx/paging/ItemSnapshotList.html#size">size</a></code>.</p>
+                  <p>if <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>< 0 or <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>><code><a href="/reference/androidx/paging/ItemSnapshotList.html#getSize()">size</a></code>.</p>
                 </td>
               </tr>
             </tbody>
@@ -454,7 +454,7 @@
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;int&nbsp;<a href="/reference/androidx/paging/ItemSnapshotList.html#getSize()">getSize</a>()</pre>
         <p>Size of <code><a href="/reference/androidx/paging/ItemSnapshotList.html">ItemSnapshotList</a></code> including placeholders.</p>
-        <p>To get the size excluding placeholders, use <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/size.html">List.size</a></code> on <code><a href="/reference/androidx/paging/ItemSnapshotList.html#items">items</a></code> directly.</p>
+        <p>To get the size excluding placeholders, use <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/size.html">List.size</a></code> on <code><a href="/reference/androidx/paging/ItemSnapshotList.html#getItems()">items</a></code> directly.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -468,7 +468,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/ItemSnapshotList.html#items">items</a></code></td>
+                <td><code><a href="/reference/androidx/paging/ItemSnapshotList.html#getItems()">items</a></code></td>
                 <td></td>
               </tr>
             </tbody>

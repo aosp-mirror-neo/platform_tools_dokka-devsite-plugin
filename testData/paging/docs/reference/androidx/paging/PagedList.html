@@ -106,7 +106,7 @@
     <p>Placeholders are enabled by default, but can be disabled in two ways. They are disabled if the <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> does not count its data set in its initial load, or if <code>false</code> is passed to <code><a href="/reference/androidx/paging/PagedList.Config.Builder.html#setEnablePlaceholders(kotlin.Boolean)">PagedList.Config.Builder.setEnablePlaceholders</a></code> when building a <code><a href="/reference/androidx/paging/PagedList.Config.html">PagedList.Config</a></code>.</p>
     <h3>Mutability and Snapshots</h3>
     <p>A <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> is <em>mutable</em> while loading, or ready to load from its <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>. As loads succeed, a mutable <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> will be updated via Runnables on the main thread. You can listen to these updates with a <code><a href="/reference/androidx/paging/PagedList.Callback.html">PagedList.Callback</a></code>. (Note that androidx.paging .PagedListAdapter will listen to these to signal RecyclerView about the updates/changes).</p>
-    <p>If a <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> attempts to load from an invalid <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>, it will <code><a href="/reference/androidx/paging/PagedList.html#detach()">detach</a></code> from the <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>, meaning that it will no longer attempt to load data. It will return true from <code><a href="/reference/androidx/paging/PagedList.html#isImmutable">isImmutable</a></code>, and a new <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> / <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> pair must be created to load further data.</p>
+    <p>If a <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> attempts to load from an invalid <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>, it will <code><a href="/reference/androidx/paging/PagedList.html#detach()">detach</a></code> from the <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>, meaning that it will no longer attempt to load data. It will return true from <code><a href="/reference/androidx/paging/PagedList.html#isImmutable()">isImmutable</a></code>, and a new <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> / <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> pair must be created to load further data.</p>
     <p>See <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> and <code><a href="/reference/androidx/paging/LivePagedListBuilder.html">androidx.paging.LivePagedListBuilder</a></code> for how new <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code>s are created to represent changed data.</p>
     <p>A <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> snapshot is simply an immutable shallow copy of the current state of the <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> as a <code>List</code>. It will reference the same inner items, and contain the same <code>null</code> placeholders, if present.</p>
     <div class="devsite-table-wrapper">
@@ -935,7 +935,7 @@
               <tr>
                 <td><code>int&nbsp;index</code></td>
                 <td>
-                  <p>Index in the loaded item list. Must be >= 0, and <<code><a href="/reference/androidx/paging/PagedList.html#size">size</a></code></p>
+                  <p>Index in the loaded item list. Must be >= 0, and <<code><a href="/reference/androidx/paging/PagedList.html#getSize()">size</a></code></p>
                 </td>
               </tr>
             </tbody>
@@ -975,7 +975,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/PagedList.html#size">size</a></code></td>
+                <td><code><a href="/reference/androidx/paging/PagedList.html#getSize()">size</a></code></td>
                 <td></td>
               </tr>
             </tbody>
@@ -1084,8 +1084,8 @@
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<span><del><a href="/reference/androidx/paging/PagedList.html#getLoadedCount()">getLoadedCount</a></del></span>()</pre>
         <aside class="caution"><strong>This method is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Returns the number of items loaded in the <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code>.</p>
-        <p>Unlike <code><a href="/reference/androidx/paging/PagedList.html#size">size</a></code> this counts only loaded items, not placeholders.</p>
-        <p>If placeholders are <code><a href="/reference/androidx/paging/PagedList.Config.html#enablePlaceholders">disabled</a></code>, this method is equivalent to <code><a href="/reference/androidx/paging/PagedList.html#size">size</a></code>.</p>
+        <p>Unlike <code><a href="/reference/androidx/paging/PagedList.html#getSize()">size</a></code> this counts only loaded items, not placeholders.</p>
+        <p>If placeholders are <code><a href="/reference/androidx/paging/PagedList.Config.html#enablePlaceholders">disabled</a></code>, this method is equivalent to <code><a href="/reference/androidx/paging/PagedList.html#getSize()">size</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1120,7 +1120,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/PagedList.html#size">size</a></code></td>
+                <td><code><a href="/reference/androidx/paging/PagedList.html#getSize()">size</a></code></td>
                 <td></td>
               </tr>
             </tbody>
@@ -1148,7 +1148,7 @@
         <pre class="api-signature no-pretty-print">public&nbsp;int&nbsp;<span><del><a href="/reference/androidx/paging/PagedList.html#getSize()">getSize</a></del></span>()</pre>
         <aside class="caution"><strong>This method is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Size of the list, including any placeholders (not-yet-loaded null padding).</p>
-        <p>To get the number of loaded items, not counting placeholders, use <code><a href="/reference/androidx/paging/PagedList.html#loadedCount">loadedCount</a></code>.</p>
+        <p>To get the number of loaded items, not counting placeholders, use <code><a href="/reference/androidx/paging/PagedList.html#getLoadedCount()">loadedCount</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1162,7 +1162,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/PagedList.html#loadedCount">loadedCount</a></code></td>
+                <td><code><a href="/reference/androidx/paging/PagedList.html#getLoadedCount()">loadedCount</a></code></td>
                 <td></td>
               </tr>
             </tbody>
@@ -1178,7 +1178,7 @@
         <pre class="api-signature no-pretty-print">public&nbsp;abstract&nbsp;boolean&nbsp;<span><del><a href="/reference/androidx/paging/PagedList.html#isDetached()">isDetached</a></del></span>()</pre>
         <aside class="caution"><strong>This method is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>True if the <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> has detached the <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> it was loading from, and will no longer load new data.</p>
-        <p>A detached list is <code><a href="/reference/androidx/paging/PagedList.html#isImmutable">immutable</a></code>.</p>
+        <p>A detached list is <code><a href="/reference/androidx/paging/PagedList.html#isImmutable()">immutable</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1211,7 +1211,7 @@
         <aside class="caution"><strong>This method is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Returns whether the list is immutable.</p>
         <p>Immutable lists may not become mutable again, and may safely be accessed from any thread.</p>
-        <p>In the future, this method may return true when a PagedList has completed loading from its <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>. Currently, it is equivalent to <code><a href="/reference/androidx/paging/PagedList.html#isDetached">isDetached</a></code>.</p>
+        <p>In the future, this method may return true when a PagedList has completed loading from its <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>. Currently, it is equivalent to <code><a href="/reference/androidx/paging/PagedList.html#isDetached()">isDetached</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1430,7 +1430,7 @@
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/util/List.html">List</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> T&gt;&nbsp;<span><del><a href="/reference/androidx/paging/PagedList.html#snapshot()">snapshot</a></del></span>()</pre>
         <aside class="caution"><strong>This method is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Returns an immutable snapshot of the <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> in its current state.</p>
-        <p>If this <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> <code><a href="/reference/androidx/paging/PagedList.html#isImmutable">is immutable</a></code> due to its <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> being invalid, it will be returned.</p>
+        <p>If this <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> <code><a href="/reference/androidx/paging/PagedList.html#isImmutable()">is immutable</a></code> due to its <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> being invalid, it will be returned.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>

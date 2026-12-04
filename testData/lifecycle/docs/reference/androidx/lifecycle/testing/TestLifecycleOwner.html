@@ -33,8 +33,8 @@
       <pre>public final class <a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html">TestLifecycleOwner</a> implements <a href="/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></pre>
     </p>
     <hr>
-    <p>Create a <code><a href="/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> that allows changing the state via the <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a></code> method or <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a></code> property.</p>
-    <p>Under the hood, this uses a <code><a href="/reference/androidx/lifecycle/LifecycleRegistry.html">LifecycleRegistry</a></code>. However, it uses <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-main-coroutine-dispatcher/immediate.html">Dispatchers.Main.immediate</a></code> as the default <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#coroutineDispatcher">coroutineDispatcher</a></code> to ensure that all mutations to the <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">current state</a></code> are run on that dispatcher, no matter what thread you mutate the state from.</p>
+    <p>Create a <code><a href="/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> that allows changing the state via the <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a></code> method or <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#getCurrentState()">currentState</a></code> property.</p>
+    <p>Under the hood, this uses a <code><a href="/reference/androidx/lifecycle/LifecycleRegistry.html">LifecycleRegistry</a></code>. However, it uses <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-main-coroutine-dispatcher/immediate.html">Dispatchers.Main.immediate</a></code> as the default <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#coroutineDispatcher">coroutineDispatcher</a></code> to ensure that all mutations to the <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#getCurrentState()">current state</a></code> are run on that dispatcher, no matter what thread you mutate the state from.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -93,7 +93,7 @@
             <td><code>final void</code></td>
             <td>
               <div><code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a>&nbsp;event)</code></div>
-              <p>Update the <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a></code> by moving it to the state directly after the given <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">event</a></code>.</p>
+              <p>Update the <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#getCurrentState()">currentState</a></code> by moving it to the state directly after the given <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">event</a></code>.</p>
             </td>
           </tr>
           <tr>
@@ -195,7 +195,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;void&nbsp;<a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a>&nbsp;event)</pre>
-        <p>Update the <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a></code> by moving it to the state directly after the given <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">event</a></code>. This is safe to call on any thread.</p>
+        <p>Update the <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#getCurrentState()">currentState</a></code> by moving it to the state directly after the given <code><a href="/reference/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">event</a></code>. This is safe to call on any thread.</p>
       </div>
       <div class="api-item"><a name="setCurrentState-androidx.lifecycle.Lifecycle.State-"></a><a name="setcurrentstate"></a>
         <div class="api-name-block">

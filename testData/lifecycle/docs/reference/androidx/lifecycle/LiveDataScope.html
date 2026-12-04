@@ -205,7 +205,7 @@
         </div>
         <pre class="api-signature no-pretty-print">abstract&nbsp;T&nbsp;<a href="/reference/androidx/lifecycle/LiveDataScope.html#getLatestValue()">getLatestValue</a>()</pre>
         <p>References the current value of the <code><a href="/reference/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
-        <p>If the block never <code>emit</code>ed a value, <code><a href="/reference/androidx/lifecycle/LiveDataScope.html#latestValue">latestValue</a></code> will be <code>null</code>. You can use this value to check what was then latest value <code>emit</code>ed by your <code>block</code> before it got cancelled.</p>
+        <p>If the block never <code>emit</code>ed a value, <code><a href="/reference/androidx/lifecycle/LiveDataScope.html#getLatestValue()">latestValue</a></code> will be <code>null</code>. You can use this value to check what was then latest value <code>emit</code>ed by your <code>block</code> before it got cancelled.</p>
         <p>Note that if the block called <code><a href="/reference/androidx/lifecycle/LiveDataScope.html#emitSource(androidx.lifecycle.LiveData)">emitSource</a></code>, then <code>latestValue</code> will be last value dispatched by the <code>source</code> <code><a href="/reference/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
       </div>
     </div>

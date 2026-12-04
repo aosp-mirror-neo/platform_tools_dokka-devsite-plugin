@@ -24,6 +24,7 @@ import com.google.devsite.renderer.Language
 import com.google.devsite.renderer.converters.anchor
 import com.google.devsite.renderer.converters.companion
 import com.google.devsite.renderer.converters.isHoistedFromCompanion
+import com.google.devsite.renderer.converters.isPropertyInJava
 import com.google.devsite.renderer.impl.DocumentablesGraph
 import com.google.devsite.util.ComposeProperties
 import com.google.devsite.util.hasComposeProperties
@@ -36,6 +37,7 @@ import org.jetbrains.dokka.model.DClasslike
 import org.jetbrains.dokka.model.DEnumEntry
 import org.jetbrains.dokka.model.DFunction
 import org.jetbrains.dokka.model.DPackage
+import org.jetbrains.dokka.model.DProperty
 import org.jetbrains.dokka.model.Documentable
 import org.jetbrains.dokka.utilities.DokkaLogger
 
@@ -209,6 +211,21 @@ internal interface FilePathProvider {
             return ReferencePath(typeName, "$outerTypeUrl#$innerClassName")
         }
 
+        // When applicable, use the getter instead of the property when linking for java display.
+        val anchor =
+            symbol?.let {
+                if (
+                    language == Language.JAVA &&
+                        documentable is DProperty &&
+                        documentable.getter != null &&
+                        !documentable.isPropertyInJava()
+                ) {
+                    documentable.getter!!.dri.callable!!.anchor()
+                } else {
+                    symbol.anchor()
+                }
+            }
+
         // If this is the child of a companion object that is documented on the page of the
         // companion's containing class, link to the class page instead of the companion page.
         if (
@@ -219,13 +236,13 @@ internal interface FilePathProvider {
                 documentable.isHoistedFromCompanion(language)
         ) {
             val outerTypeUrl = forType(packageName, outerClassName)
-            return ReferencePath(symbol.name, "$outerTypeUrl#${symbol.anchor()}")
+            return ReferencePath(symbol.name, "$outerTypeUrl#$anchor")
         }
 
         return if (symbol == null) {
             ReferencePath(typeName, typeUrl)
         } else {
-            ReferencePath(symbol.name, "$typeUrl#${symbol.anchor()}")
+            ReferencePath(symbol.name, "$typeUrl#$anchor")
         }
     }
 

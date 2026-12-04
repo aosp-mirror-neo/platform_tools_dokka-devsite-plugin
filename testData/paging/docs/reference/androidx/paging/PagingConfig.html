@@ -177,7 +177,7 @@
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;1) int&nbsp;<a href="/reference/androidx/paging/PagingConfig.html#initialLoadSize">initialLoadSize</a></pre>
         <p>Defines requested load size for initial load from <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>, typically larger than <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">pageSize</a></code>, so on first load data there's a large enough range of content loaded to cover small scrolls.</p>
-        <p>Note: <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">initialLoadSize</a></code> is used to inform <code><a href="/reference/androidx/paging/PagingSource.LoadParams.html#loadSize">PagingSource.LoadParams.loadSize</a></code>, but is not enforced. A <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> may completely ignore this value and still return a valid initial <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code>.</p>
+        <p>Note: <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">initialLoadSize</a></code> is used to inform <code><a href="/reference/androidx/paging/PagingSource.LoadParams.html#getLoadSize()">PagingSource.LoadParams.loadSize</a></code>, but is not enforced. A <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> may completely ignore this value and still return a valid initial <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code>.</p>
       </div>
       <div class="api-item"><a name="getJumpThreshold()"></a><a name="setJumpThreshold()"></a><a name="getJumpThreshold--"></a><a name="setJumpThreshold--"></a><a name="jumpThreshold()"></a><a name="jumpthreshold"></a>
         <div class="api-name-block">
@@ -206,7 +206,7 @@
                 <td></td>
               </tr>
               <tr>
-                <td><code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumpingSupported</a></code></td>
+                <td><code><a href="/reference/androidx/paging/PagingSource.html#getJumpingSupported()">jumpingSupported</a></code></td>
                 <td></td>
               </tr>
             </tbody>
@@ -264,7 +264,7 @@
         <p>Should be several times the number of visible items onscreen.</p>
         <p>Configuring your page size depends on how your data is being loaded and used. Smaller page sizes improve memory usage, latency, and avoid GC churn. Larger pages generally improve loading throughput, to a point (avoid loading more than 2MB from SQLite at once, since it incurs extra cost).</p>
         <p>If you're loading data for very large, social-media style cards that take up most of a screen, and your database isn't a bottleneck, 10-20 may make sense. If you're displaying dozens of items in a tiled grid, which can present items during a scroll much more quickly, consider closer to 100.</p>
-        <p>Note: <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">pageSize</a></code> is used to inform <code><a href="/reference/androidx/paging/PagingSource.LoadParams.html#loadSize">PagingSource.LoadParams.loadSize</a></code>, but is not enforced. A <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> may completely ignore this value and still return a valid <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code>.</p>
+        <p>Note: <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">pageSize</a></code> is used to inform <code><a href="/reference/androidx/paging/PagingSource.LoadParams.html#getLoadSize()">PagingSource.LoadParams.loadSize</a></code>, but is not enforced. A <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> may completely ignore this value and still return a valid <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code>.</p>
       </div>
       <div class="api-item"><a name="getPrefetchDistance()"></a><a name="setPrefetchDistance()"></a><a name="getPrefetchDistance--"></a><a name="setPrefetchDistance--"></a><a name="prefetchDistance()"></a><a name="prefetchdistance"></a>
         <div class="api-name-block">
@@ -306,7 +306,7 @@
                   <p>Should be several times the number of visible items onscreen.</p>
                   <p>Configuring your page size depends on how your data is being loaded and used. Smaller page sizes improve memory usage, latency, and avoid GC churn. Larger pages generally improve loading throughput, to a point (avoid loading more than 2MB from SQLite at once, since it incurs extra cost).</p>
                   <p>If you're loading data for very large, social-media style cards that take up most of a screen, and your database isn't a bottleneck, 10-20 may make sense. If you're displaying dozens of items in a tiled grid, which can present items during a scroll much more quickly, consider closer to 100.</p>
-                  <p>Note: <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">pageSize</a></code> is used to inform <code><a href="/reference/androidx/paging/PagingSource.LoadParams.html#loadSize">PagingSource.LoadParams.loadSize</a></code>, but is not enforced. A <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> may completely ignore this value and still return a valid <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code>.</p>
+                  <p>Note: <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">pageSize</a></code> is used to inform <code><a href="/reference/androidx/paging/PagingSource.LoadParams.html#getLoadSize()">PagingSource.LoadParams.loadSize</a></code>, but is not enforced. A <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> may completely ignore this value and still return a valid <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code>.</p>
                 </td>
               </tr>
               <tr>
@@ -336,7 +336,7 @@
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;1) int&nbsp;initialLoadSize</code></td>
                 <td>
                   <p>Defines requested load size for initial load from <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code>, typically larger than <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">pageSize</a></code>, so on first load data there's a large enough range of content loaded to cover small scrolls.</p>
-                  <p>Note: <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">initialLoadSize</a></code> is used to inform <code><a href="/reference/androidx/paging/PagingSource.LoadParams.html#loadSize">PagingSource.LoadParams.loadSize</a></code>, but is not enforced. A <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> may completely ignore this value and still return a valid initial <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code>.</p>
+                  <p>Note: <code><a href="/reference/androidx/paging/PagingConfig.html#PagingConfig(kotlin.Int,kotlin.Int,kotlin.Boolean,kotlin.Int,kotlin.Int,kotlin.Int)">initialLoadSize</a></code> is used to inform <code><a href="/reference/androidx/paging/PagingSource.LoadParams.html#getLoadSize()">PagingSource.LoadParams.loadSize</a></code>, but is not enforced. A <code><a href="/reference/androidx/paging/PagingSource.html">PagingSource</a></code> may completely ignore this value and still return a valid initial <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">Page</a></code>.</p>
                 </td>
               </tr>
               <tr>

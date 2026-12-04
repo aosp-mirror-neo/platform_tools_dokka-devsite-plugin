@@ -17,6 +17,7 @@
 package com.google.devsite.renderer.impl.paths
 
 import com.google.common.truth.Truth.assertThat
+import com.google.devsite.capitalize
 import com.google.devsite.renderer.Language
 import com.google.devsite.renderer.impl.ClassGraph
 import com.google.devsite.testing.ConverterTestBase
@@ -487,7 +488,7 @@ internal class FilePathProviderTest(private val displayLanguage: Language) :
         // All properties are hoisted in Kotlin
         val expected =
             when (displayLanguage) {
-                Language.JAVA -> "Foo.FooCompanion.html#$propertyName"
+                Language.JAVA -> "Foo.FooCompanion.html#get${propertyName.capitalize()}()"
                 Language.KOTLIN -> "Foo.html#$propertyName"
             }
         assertThat(reference.url.urlSuffix()).isEqualTo(expected)
@@ -552,6 +553,84 @@ internal class FilePathProviderTest(private val displayLanguage: Language) :
             assertThat(name).isEqualTo("TestComposable")
             assertThat(url.urlSuffix()).isEqualTo("TestComposable.composable.html#TestComposable()")
         }
+    }
+
+    @Test
+    fun `Correct links for const property`() {
+        val module =
+            """
+            object Foo {
+                const val CONST_VAL = true
+            }
+            """
+                .render()
+
+        val constDri =
+            DRI(
+                packageName = "androidx.example",
+                classNames = "Foo",
+                callable = Callable(name = "CONST_VAL", params = emptyList(), isProperty = true),
+            )
+        val constReference = pathProviderForModule(module).forReference(constDri)
+        assertThat(constReference.name).isEqualTo("CONST_VAL")
+        // A const is treated as a property in both java and kotlin
+        assertThat(constReference.url.urlSuffix()).isEqualTo("Foo.html#CONST_VAL")
+    }
+
+    @Test
+    fun `Correct links for property using get JvmName`() {
+        val module =
+            """
+            object Foo {
+                @get:JvmName("specialGetterName")
+                val hasSpecialGetterName = true
+            }
+            """
+                .render()
+
+        val specialGetterDri =
+            DRI(
+                packageName = "androidx.example",
+                classNames = "Foo",
+                callable =
+                    Callable(name = "hasSpecialGetterName", params = emptyList(), isProperty = true),
+            )
+        val specialGetterReference = pathProviderForModule(module).forReference(specialGetterDri)
+        assertThat(specialGetterReference.name).isEqualTo("hasSpecialGetterName")
+        // Check that the JvmName is used for Java display
+        val specialGetterSuffix =
+            when (displayLanguage) {
+                Language.KOTLIN -> "hasSpecialGetterName"
+                Language.JAVA -> "specialGetterName()"
+            }
+        assertThat(specialGetterReference.url.urlSuffix())
+            .isEqualTo("Foo.html#$specialGetterSuffix")
+    }
+
+    @Test
+    fun `Correct links for regular property`() {
+        val module =
+            """
+            object Foo {
+                val regularVal = 0
+            }
+            """
+                .render()
+
+        val regularValDri =
+            DRI(
+                packageName = "androidx.example",
+                classNames = "Foo",
+                callable = Callable(name = "regularVal", params = emptyList(), isProperty = true),
+            )
+        val regularValReference = pathProviderForModule(module).forReference(regularValDri)
+        assertThat(regularValReference.name).isEqualTo("regularVal")
+        val regularValSuffix =
+            when (displayLanguage) {
+                Language.KOTLIN -> "regularVal"
+                Language.JAVA -> "getRegularVal()"
+            }
+        assertThat(regularValReference.url.urlSuffix()).isEqualTo("Foo.html#$regularValSuffix")
     }
 
     private fun classGraph(module: DModule): ClassGraph = runBlocking {

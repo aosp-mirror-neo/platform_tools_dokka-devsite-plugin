@@ -40,7 +40,7 @@
       <pre>public final class <a href="/reference/androidx/paging/PagingState.html">PagingState</a>&lt;Key&nbsp;extends&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>,&nbsp;Value&nbsp;extends&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&gt;</pre>
     </p>
     <hr>
-    <p>Snapshot state of Paging system including the loaded <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code>, the last accessed <code><a href="/reference/androidx/paging/PagingState.html#anchorPosition">anchorPosition</a></code>, and the <code><a href="/reference/androidx/paging/PagingState.html#config">config</a></code> used.</p>
+    <p>Snapshot state of Paging system including the loaded <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code>, the last accessed <code><a href="/reference/androidx/paging/PagingState.html#getAnchorPosition()">anchorPosition</a></code>, and the <code><a href="/reference/androidx/paging/PagingState.html#getConfig()">config</a></code> used.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -78,21 +78,21 @@
             <td><code>final Value</code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">closestItemAroundPosition</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;anchorPosition,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> Function1&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> value,&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/lang/Boolean.html">Boolean</a>&gt;&nbsp;predicate<br>)</code></div>
-              <p>Coerces <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">anchorPosition</a></code> to closest loaded value in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code> that matches <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">predicate</a></code>.</p>
+              <p>Coerces <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">anchorPosition</a></code> to closest loaded value in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code> that matches <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">predicate</a></code>.</p>
             </td>
           </tr>
           <tr>
             <td><code>final Value</code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">closestItemToPosition</a>(int&nbsp;anchorPosition)</code></div>
-              <p>Coerces <code><a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">anchorPosition</a></code> to closest loaded value in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code>.</p>
+              <p>Coerces <code><a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">anchorPosition</a></code> to closest loaded value in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code>.</p>
             </td>
           </tr>
           <tr>
             <td><code>final <a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">PagingSource.LoadResult.Page</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> Key,&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> Value&gt;</code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/PagingState.html#closestPageToPosition(kotlin.Int)">closestPageToPosition</a>(int&nbsp;anchorPosition)</code></div>
-              <p>Coerces an index in the list, including placeholders, to closest loaded page in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code>.</p>
+              <p>Coerces an index in the list, including placeholders, to closest loaded page in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code>.</p>
             </td>
           </tr>
           <tr>
@@ -215,7 +215,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;Value&nbsp;<a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">closestItemAroundPosition</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;int&nbsp;anchorPosition,<br>&nbsp;&nbsp;&nbsp;&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> Function1&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> value,&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/lang/Boolean.html">Boolean</a>&gt;&nbsp;predicate<br>)</pre>
-        <p>Coerces <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">anchorPosition</a></code> to closest loaded value in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code> that matches <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">predicate</a></code>.</p>
+        <p>Coerces <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">anchorPosition</a></code> to closest loaded value in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code> that matches <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">predicate</a></code>.</p>
         <p>This function can be called with <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">anchorPosition</a></code> to fetch the loaded item that is closest to the last accessed index in the list.</p>
         <p>This function searches for the matching predicate amongst items that are positioned both before and after the <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">anchorPosition</a></code> with this order of priority:</p>
         <ol>
@@ -270,7 +270,7 @@
               <tr>
                 <td><code>Value</code></td>
                 <td>
-                  <p>The closest loaded <code><a href="/reference/androidx/paging/PagingState.html">Value</a></code> in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code> to the provided <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">anchorPosition</a></code> that matches the <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">predicate</a></code>. <code>null</code> if all loaded <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code> are empty or if none of the loaded values match <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">predicate</a></code></p>
+                  <p>The closest loaded <code><a href="/reference/androidx/paging/PagingState.html">Value</a></code> in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code> to the provided <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">anchorPosition</a></code> that matches the <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">predicate</a></code>. <code>null</code> if all loaded <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code> are empty or if none of the loaded values match <code><a href="/reference/androidx/paging/PagingState.html#closestItemAroundPosition(kotlin.Int,kotlin.Function1)">predicate</a></code></p>
                 </td>
               </tr>
             </tbody>
@@ -284,7 +284,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;Value&nbsp;<a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">closestItemToPosition</a>(int&nbsp;anchorPosition)</pre>
-        <p>Coerces <code><a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">anchorPosition</a></code> to closest loaded value in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code>.</p>
+        <p>Coerces <code><a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">anchorPosition</a></code> to closest loaded value in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code>.</p>
         <p>This function can be called with <code><a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">anchorPosition</a></code> to fetch the loaded item that is closest to the last accessed index in the list.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -322,7 +322,7 @@
               <tr>
                 <td><code>Value</code></td>
                 <td>
-                  <p>The closest loaded <code><a href="/reference/androidx/paging/PagingState.html">Value</a></code> in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code> to the provided <code><a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">anchorPosition</a></code>. <code>null</code> if all loaded <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code> are empty.</p>
+                  <p>The closest loaded <code><a href="/reference/androidx/paging/PagingState.html">Value</a></code> in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code> to the provided <code><a href="/reference/androidx/paging/PagingState.html#closestItemToPosition(kotlin.Int)">anchorPosition</a></code>. <code>null</code> if all loaded <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code> are empty.</p>
                 </td>
               </tr>
             </tbody>
@@ -336,7 +336,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;<a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">PagingSource.LoadResult.Page</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> Key,&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> Value&gt;&nbsp;<a href="/reference/androidx/paging/PagingState.html#closestPageToPosition(kotlin.Int)">closestPageToPosition</a>(int&nbsp;anchorPosition)</pre>
-        <p>Coerces an index in the list, including placeholders, to closest loaded page in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code>.</p>
+        <p>Coerces an index in the list, including placeholders, to closest loaded page in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code>.</p>
         <p>This function can be called with <code><a href="/reference/androidx/paging/PagingState.html#closestPageToPosition(kotlin.Int)">anchorPosition</a></code> to fetch the loaded page that is closest to the last accessed index in the list.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -374,7 +374,7 @@
               <tr>
                 <td><code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html">PagingSource.LoadResult.Page</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> Key,&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> Value&gt;</code></td>
                 <td>
-                  <p>The closest loaded <code><a href="/reference/androidx/paging/PagingState.html">Value</a></code> in <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code> to the provided <code><a href="/reference/androidx/paging/PagingState.html#closestPageToPosition(kotlin.Int)">anchorPosition</a></code>. <code>null</code> if all loaded <code><a href="/reference/androidx/paging/PagingState.html#pages">pages</a></code> are empty.</p>
+                  <p>The closest loaded <code><a href="/reference/androidx/paging/PagingState.html">Value</a></code> in <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code> to the provided <code><a href="/reference/androidx/paging/PagingState.html#closestPageToPosition(kotlin.Int)">anchorPosition</a></code>. <code>null</code> if all loaded <code><a href="/reference/androidx/paging/PagingState.html#getPages()">pages</a></code> are empty.</p>
                 </td>
               </tr>
             </tbody>
