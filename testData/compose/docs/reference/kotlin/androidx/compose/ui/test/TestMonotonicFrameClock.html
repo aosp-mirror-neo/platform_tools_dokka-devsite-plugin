@@ -43,7 +43,7 @@
     </devsite-filter >
     <hr>
     <p>A <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code> with a time source controlled by a <code>kotlinx-coroutines-test</code> <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-test/kotlinx.coroutines.test/-test-coroutine-scheduler/index.html">TestCoroutineScheduler</a></code>. This frame clock may be used to consistently drive time under controlled tests.</p>
-    <p>Calls to <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> will schedule an upcoming frame <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">frameDelayNanos</a></code> nanoseconds in the future by launching into <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">coroutineScope</a></code> if such a frame has not yet been scheduled. The current frame time for <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> is provided by <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#delayController()">delayController</a></code>. It is strongly suggested that <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">coroutineScope</a></code> contain the test dispatcher controlled by <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#delayController()">delayController</a></code>.</p>
+    <p>Calls to <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> will schedule an upcoming frame <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#TestMonotonicFrameClock(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">frameDelayNanos</a></code> nanoseconds in the future by launching into <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#TestMonotonicFrameClock(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">coroutineScope</a></code> if such a frame has not yet been scheduled. The current frame time for <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> is provided by <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#delayController()">delayController</a></code>. It is strongly suggested that <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#TestMonotonicFrameClock(kotlinx.coroutines.CoroutineScope,kotlin.Long,kotlin.Function1)">coroutineScope</a></code> contain the test dispatcher controlled by <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#delayController()">delayController</a></code>.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -126,7 +126,7 @@
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#frameDelayNanos()">frameDelayNanos</a></code></div>
-                <p>The number of nanoseconds to <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/index.html">delay</a></code> between executing frames.</p>
+                <p>The number of nanoseconds to <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/delay.html">delay</a></code> between executing frames.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -328,7 +328,7 @@
                 <tr>
                   <td><code>frameDelayNanos:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = DefaultFrameDelay</code></td>
                   <td>
-                    <p>The number of nanoseconds to <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/index.html">delay</a></code> between executing frames.</p>
+                    <p>The number of nanoseconds to <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/delay.html">delay</a></code> between executing frames.</p>
                   </td>
                 </tr>
                 <tr>
@@ -359,7 +359,7 @@
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;suspend&nbsp;fun&nbsp;&lt;R&nbsp;:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a>?&gt; <a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a>(onFrame:&nbsp;(frameTimeNanos:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a>) <span style="white-space: nowrap;">-&gt;</span> R):&nbsp;R</pre>
           <p>Schedules <code><a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">onFrame</a></code> to be ran on the next &quot;fake&quot; frame, and schedules the task to actually perform that frame if it hasn't already been scheduled.</p>
-          <p>Instead of waiting for a vsync message to perform the next frame, it simply calls the coroutine <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/index.html">delay</a></code> function for the test frame time <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.TestMonotonicFrameClock).frameDelayMillis()">frameDelayMillis</a></code> (which the underlying test coroutine scheduler will actually complete immediately without waiting), and then run all scheduled tasks.</p>
+          <p>Instead of waiting for a vsync message to perform the next frame, it simply calls the coroutine <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/delay.html">delay</a></code> function for the test frame time <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.TestMonotonicFrameClock).frameDelayMillis()">frameDelayMillis</a></code> (which the underlying test coroutine scheduler will actually complete immediately without waiting), and then run all scheduled tasks.</p>
         </div>
       </div>
     </devsite-filter >
@@ -391,7 +391,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/TestMonotonicFrameClock.html#frameDelayNanos()">frameDelayNanos</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
-          <p>The number of nanoseconds to <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/index.html">delay</a></code> between executing frames.</p>
+          <p>The number of nanoseconds to <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/delay.html">delay</a></code> between executing frames.</p>
         </div>
         <div class="api-item"><a name="getHasAwaiters()"></a><a name="setHasAwaiters()"></a><a name="getHasAwaiters--"></a><a name="setHasAwaiters--"></a>
           <div class="api-name-block">

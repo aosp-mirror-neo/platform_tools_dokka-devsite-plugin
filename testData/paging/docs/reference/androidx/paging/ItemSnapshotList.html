@@ -109,14 +109,14 @@
             <td><code>final int</code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/ItemSnapshotList.html#getPlaceholdersAfter()">getPlaceholdersAfter</a>()</code></div>
-              <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+              <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
             </td>
           </tr>
           <tr>
             <td><code>final int</code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/ItemSnapshotList.html#getPlaceholdersBefore()">getPlaceholdersBefore</a>()</code></div>
-              <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+              <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
             </td>
           </tr>
           <tr>
@@ -277,9 +277,9 @@
                       </td>
                     </tr>
                     <tr>
-                      <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> T[]</code></td>
+                      <td><code>T[]</code></td>
                       <td>
-                        <div><code>&lt;T&nbsp;extends&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&gt; <a href="https://developer.android.com/reference/java/util/Collection.html#toArray(java.util.function.IntFunction&amp;lt;T[]&amp;gt;)">toArray</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/util/function/IntFunction.html">IntFunction</a>&lt;@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> T[]&gt;&nbsp;generator)</code></div>
+                        <div><code>&lt;T&nbsp;extends&nbsp;<a href="https://developer.android.com/reference/java/lang/Object.html">Object</a>&gt; <a href="https://developer.android.com/reference/java/util/Collection.html#toArray(java.util.function.IntFunction)">toArray</a>(<a href="https://developer.android.com/reference/java/util/function/IntFunction.html">IntFunction</a>&lt;T[]&gt;&nbsp;generator)</code></div>
                       </td>
                     </tr>
                   </tbody>
@@ -299,7 +299,7 @@
                     <tr>
                       <td><code>void</code></td>
                       <td>
-                        <div><code><a href="https://developer.android.com/reference/java/lang/Iterable.html#forEach(java.util.function.Consumer&amp;lt;? super T&amp;gt;)">forEach</a>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/util/function/Consumer.html">Consumer</a>&lt;T&gt;&nbsp;action)</code></div>
+                        <div><code><a href="https://developer.android.com/reference/java/lang/Iterable.html#forEach(java.util.function.Consumer)">forEach</a>(<a href="https://developer.android.com/reference/java/util/function/Consumer.html">Consumer</a>&lt;T&gt;&nbsp;action)</code></div>
                       </td>
                     </tr>
                   </tbody>
@@ -329,7 +329,7 @@
                       </td>
                     </tr>
                     <tr>
-                      <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/util/List.html">List</a>&lt;T&gt;</code></td>
+                      <td><code><a href="https://developer.android.com/reference/java/util/List.html">List</a>&lt;T&gt;</code></td>
                       <td>
                         <div><code><a href="https://developer.android.com/reference/java/util/List.html#reversed()">reversed</a>()</code></div>
                       </td>
@@ -366,13 +366,13 @@
               <tr>
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;0) int&nbsp;placeholdersBefore</code></td>
                 <td>
-                  <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+                  <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
                 </td>
               </tr>
               <tr>
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;0) int&nbsp;placeholdersAfter</code></td>
                 <td>
-                  <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+                  <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
                 </td>
               </tr>
               <tr>
@@ -435,7 +435,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/ItemSnapshotList.html#getPlaceholdersAfter()">getPlaceholdersAfter</a>()</pre>
-        <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+        <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
       </div>
       <div class="api-item"><a name="getPlaceholdersBefore--"></a><a name="getplaceholdersbefore"></a>
         <div class="api-name-block">
@@ -444,7 +444,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/ItemSnapshotList.html#getPlaceholdersBefore()">getPlaceholdersBefore</a>()</pre>
-        <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+        <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
       </div>
       <div class="api-item"><a name="getSize--"></a><a name="getsize"></a>
         <div class="api-name-block">

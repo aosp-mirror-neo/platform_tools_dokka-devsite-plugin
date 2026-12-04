@@ -31,7 +31,7 @@ $SRC_DIR/Top.kt:71 Missing top-level documentation in DClass Foo
 $SRC_DIR/Top.kt:71 Missing top-level documentation in DClass Foo
 $SRC_DIR/Top.kt:80 Missing @param tag for parameter `a` in DFunction Wassup
 $SRC_DIR/Top.kt:80 Missing @param tag for parameter `f` in DFunction Wassup
-$SRC_DIR/Top.kt:80 Missing top-level documentation in DFunction getA
-$SRC_DIR/Top.kt:80 Missing top-level documentation in DFunction getF
+$SRC_DIR/Top.kt:80 Missing top-level documentation in DFunction a
+$SRC_DIR/Top.kt:80 Missing top-level documentation in DFunction f
 $SRC_DIR/Top.kt:80 Missing top-level documentation in DProperty a
 $SRC_DIR/Top.kt:80 Missing top-level documentation in DProperty f

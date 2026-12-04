@@ -1,6 +1,6 @@
 [versions]
 coroutines = "1.6.3"
-dokkaVersion = "2.3.0-dev-434"
+dokkaVersion = "2.3.0-dev-452"
 jackson = "2.15.0"
 kotlin = "2.5.0"
 tracing = "2.0.0-alpha07"

@@ -1542,8 +1542,8 @@ internal class DocTagConverterTest(private val displayLanguage: Language) :
     fun `@Deprecated without @deprecated in javadoc`() {
         val documentation =
             """
-            | @Deprecated
-            |public void foo(){}
+            |@java.lang.Deprecated
+            |public void foo() {}
         """
                 .render(java = true)
         val doc = documentation.documentation()

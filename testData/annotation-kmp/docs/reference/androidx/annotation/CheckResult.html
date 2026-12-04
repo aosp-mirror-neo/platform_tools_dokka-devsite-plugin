@@ -8,7 +8,7 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="CheckResult">
       <meta itemprop="path" content="androidx.annotation">
-      <meta itemprop="property" content="getSuggest()">
+      <meta itemprop="property" content="suggest()">
       <meta itemprop="language" content="JAVA">
     </div>
     <div id="header-block">
@@ -48,7 +48,7 @@
           <tr>
             <td><code>final @<a href="/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/lang/String.html">String</a></code></td>
             <td>
-              <div><code><a href="/reference/androidx/annotation/CheckResult.html#getSuggest()">getSuggest</a>()</code></div>
+              <div><code><a href="/reference/androidx/annotation/CheckResult.html#suggest()">suggest</a>()</code></div>
               <p>Defines the name of the suggested method to use instead, if applicable (using the same signature format as javadoc.) If there is more than one possibility, list them all separated by commas.</p>
             </td>
           </tr>
@@ -57,13 +57,13 @@
     </div>
     <div class="list">
       <h2>Public methods</h2>
-      <div class="api-item"><a name="getSuggest--"></a><a name="getsuggest"></a>
+      <div class="api-item"><a name="suggest--"></a><a name="suggest"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="getSuggest()">getSuggest</h3>
+            <h3 id="suggest()">suggest</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;@<a href="/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/lang/String.html">String</a>&nbsp;<a href="/reference/androidx/annotation/CheckResult.html#getSuggest()">getSuggest</a>()</pre>
+        <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;@<a href="/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="https://developer.android.com/reference/java/lang/String.html">String</a>&nbsp;<a href="/reference/androidx/annotation/CheckResult.html#suggest()">suggest</a>()</pre>
         <p>Defines the name of the suggested method to use instead, if applicable (using the same signature format as javadoc.) If there is more than one possibility, list them all separated by commas.</p>
         <p>For example, ProcessBuilder has a method named <code>redirectErrorStream()</code> which sounds like it might redirect the error stream. It does not. It's just a getter which returns whether the process builder will redirect the error stream, and to actually set it, you must call <code>redirectErrorStream(boolean)</code>. In that case, the method should be defined like this:</p>
         <pre class="prettyprint">@CheckResult(suggest=&quot;#redirectErrorStream(boolean)&quot;)<br>public boolean redirectErrorStream() { ... }</pre>

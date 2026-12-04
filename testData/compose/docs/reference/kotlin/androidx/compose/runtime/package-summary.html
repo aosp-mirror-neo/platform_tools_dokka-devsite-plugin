@@ -633,7 +633,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html">ComposableTarget</a></code></td>
               <td>
-                <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a></code> function is declared to expect an applier with the name <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#(kotlin.String)">applier</a></code>.</p>
+                <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a></code> function is declared to expect an applier with the name <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#ComposableTarget(kotlin.String)">applier</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -946,7 +946,7 @@
             <tr>
               <td><a name="rememberUpdatedState(kotlin.Any)"></a><code><a href="/reference/kotlin/androidx/compose/runtime/rememberUpdatedState.composable.html">rememberUpdatedState</a></code></td>
               <td>
-                <p><code><a href="/reference/kotlin/androidx/compose/runtime/remember.composable.html#remember(kotlin.Function0)">remember</a></code> a <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#rememberUpdatedState(kotlin.Any)">mutableStateOf</a></code> and update its value to <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#rememberUpdatedState(kotlin.Any)">newValue</a></code> on each recomposition of the <code><a href="/reference/kotlin/androidx/compose/runtime/rememberUpdatedState.composable.html#rememberUpdatedState(kotlin.Any)">rememberUpdatedState</a></code> call.</p>
+                <p><code><a href="/reference/kotlin/androidx/compose/runtime/remember.composable.html#remember(kotlin.Function0)">remember</a></code> a <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#mutableStateOf(kotlin.Any,androidx.compose.runtime.SnapshotMutationPolicy)">mutableStateOf</a></code> <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#rememberUpdatedState(kotlin.Any)">newValue</a></code> and update its value to <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#rememberUpdatedState(kotlin.Any)">newValue</a></code> on each recomposition of the <code><a href="/reference/kotlin/androidx/compose/runtime/rememberUpdatedState.composable.html#rememberUpdatedState(kotlin.Any)">rememberUpdatedState</a></code> call.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -1725,7 +1725,7 @@
         </div>
       </div>
       <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#Composition(androidx.compose.runtime.Applier,androidx.compose.runtime.CompositionContext)">Composition</a>(applier:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Applier.html">Applier</a>&lt;*&gt;,&nbsp;parent:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">CompositionContext</a>):&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Composition.html">Composition</a></pre>
-      <p>This method is the way to initiate a composition. <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">parent</a></code> can be</p>
+      <p>This method is the way to initiate a composition. <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#Composition(androidx.compose.runtime.Applier,androidx.compose.runtime.CompositionContext)">parent</a></code> <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">CompositionContext</a></code> can be</p>
       <ul>
         <li>
           <p>provided to make the composition behave as a sub-composition of the parent. If composition does</p>
@@ -1892,7 +1892,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
         </div>
       </div>
       <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/runtime/TestOnly.html">TestOnly</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#ControlledComposition(androidx.compose.runtime.Applier,androidx.compose.runtime.CompositionContext)">ControlledComposition</a>(applier:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Applier.html">Applier</a>&lt;*&gt;,&nbsp;parent:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">CompositionContext</a>):&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html">ControlledComposition</a></pre>
-      <p>This method is a way to initiate a composition. Optionally, a <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">parent</a></code> can be provided to make the composition behave as a sub-composition of the parent or a <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> can be provided.</p>
+      <p>This method is a way to initiate a composition. Optionally, a <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#ControlledComposition(androidx.compose.runtime.Applier,androidx.compose.runtime.CompositionContext)">parent</a></code> <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">CompositionContext</a></code> can be provided to make the composition behave as a sub-composition of the parent or a <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> can be provided.</p>
       <p>A controlled composition allows direct control of the composition instead of it being controlled by the <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> passed ot the root composition.</p>
       <p>It is important to call <code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#dispose()">Composition.dispose</a></code> this composer is no longer needed in order to release resources.</p>
       <pre class="prettyprint lang-kotlin">
@@ -2050,7 +2050,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
         </div>
       </div>
       <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#ReusableComposition(androidx.compose.runtime.Applier,androidx.compose.runtime.CompositionContext)">ReusableComposition</a>(applier:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Applier.html">Applier</a>&lt;*&gt;,&nbsp;parent:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">CompositionContext</a>):&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ReusableComposition.html">ReusableComposition</a></pre>
-      <p>This method is the way to initiate a reusable composition. <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">parent</a></code> can be provided to make the composition behave as a sub-composition of the parent. If composition does not have a parent, <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> instance should be provided.</p>
+      <p>This method is the way to initiate a reusable composition. <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#ReusableComposition(androidx.compose.runtime.Applier,androidx.compose.runtime.CompositionContext)">parent</a></code> <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionContext.html">CompositionContext</a></code> can be provided to make the composition behave as a sub-composition of the parent. If composition does not have a parent, <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> instance should be provided.</p>
       <p>It is important to call <code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#dispose()">Composition.dispose</a></code> when composition is no longer needed in order to release resources.</p>
       <div class="devsite-table-wrapper">
         <table class="responsive">
@@ -3767,7 +3767,7 @@ fun Names() {
               <td></td>
             </tr>
             <tr>
-              <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/index.html">mutableListOf</a></code></td>
+              <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/mutable-list-of.html">mutableListOf</a></code></td>
               <td></td>
             </tr>
             <tr>
@@ -3811,7 +3811,7 @@ fun Names() {
               <td></td>
             </tr>
             <tr>
-              <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/index.html">mutableListOf</a></code></td>
+              <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/mutable-list-of.html">mutableListOf</a></code></td>
               <td></td>
             </tr>
             <tr>
@@ -3903,7 +3903,7 @@ fun NamesAndAges() {
               <td></td>
             </tr>
             <tr>
-              <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/index.html">mutableMapOf</a></code></td>
+              <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/mutable-map-of.html">mutableMapOf</a></code></td>
               <td></td>
             </tr>
             <tr>
@@ -3947,7 +3947,7 @@ fun NamesAndAges() {
               <td></td>
             </tr>
             <tr>
-              <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/index.html">mutableMapOf</a></code></td>
+              <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/mutable-map-of.html">mutableMapOf</a></code></td>
               <td></td>
             </tr>
             <tr>

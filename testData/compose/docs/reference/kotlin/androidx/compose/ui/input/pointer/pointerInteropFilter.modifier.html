@@ -63,7 +63,7 @@
           <p><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/package-summary.html#(androidx.compose.ui.Modifier).pointerInteropFilter(androidx.compose.ui.input.pointer.RequestDisallowInterceptTouchEvent,kotlin.Function1)">onTouchEvent</a></code> has a Boolean return type which is akin to the return type of <code><a href="https://developer.android.com/reference/android/view/View.html#onTouchEvent(android.view.MotionEvent)">View.onTouchEvent</a></code>. If the provided <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/package-summary.html#(androidx.compose.ui.Modifier).pointerInteropFilter(androidx.compose.ui.input.pointer.RequestDisallowInterceptTouchEvent,kotlin.Function1)">onTouchEvent</a></code> returns true, it will continue to receive the event stream (unless the event stream has been intercepted) and if it returns false, it will not.</p>
         </li>
         <li>
-          <p><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/package-summary.html#(androidx.compose.ui.Modifier).pointerInteropFilter(androidx.compose.ui.input.pointer.RequestDisallowInterceptTouchEvent,kotlin.Function1)">requestDisallowInterceptTouchEvent</a></code> is a lambda that you can optionally provide so that you can later call it (yes, in this case, you call the lambda that you provided) which is akin to calling <code><a href="https://developer.android.com/reference/android/view/ViewParent.html#requestDisallowInterceptTouchEvent(boolean)">ViewParent.requestDisallowInterceptTouchEvent</a></code>. When this is called, any associated ancestors in the tree that abide by the contract will act accordingly and will not intercept the even stream.</p>
+          <p><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/package-summary.html#(androidx.compose.ui.Modifier).pointerInteropFilter(androidx.compose.ui.input.pointer.RequestDisallowInterceptTouchEvent,kotlin.Function1)">requestDisallowInterceptTouchEvent</a></code> is a lambda that you can optionally provide so that you can later call it (yes, in this case, you call the lambda that you provided) which is akin to calling <code><a href="https://developer.android.com/reference/android/view/ViewParent.html#requestDisallowInterceptTouchEvent(kotlin.Boolean)">ViewParent.requestDisallowInterceptTouchEvent</a></code>. When this is called, any associated ancestors in the tree that abide by the contract will act accordingly and will not intercept the even stream.</p>
         </li>
       </ol>
       <div class="devsite-table-wrapper">
@@ -83,7 +83,7 @@
               <td></td>
             </tr>
             <tr>
-              <td><code><a href="https://developer.android.com/reference/android/view/ViewParent.html#requestDisallowInterceptTouchEvent(boolean)">requestDisallowInterceptTouchEvent</a></code></td>
+              <td><code><a href="https://developer.android.com/reference/android/view/ViewParent.html#requestDisallowInterceptTouchEvent(kotlin.Boolean)">requestDisallowInterceptTouchEvent</a></code></td>
               <td></td>
             </tr>
           </tbody>

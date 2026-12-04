@@ -183,7 +183,7 @@
             <td>
               <div><code><span><del><a href="/reference/kotlin/androidx/fragment/app/FragmentActivity.html#getSupportLoaderManager()">getSupportLoaderManager</a></del></span>()</code></div>
               <p><strong>This function is deprecated.</strong>
-                <p>Use LoaderManager.getInstance(this).</p>
+                <p>Use <code><a href="https://developer.android.com/reference/androidx/loader/app/LoaderManager.html#getInstance-T-">LoaderManager.getInstance(this)</a></code>.</p>
               </p>
             </td>
           </tr>
@@ -261,7 +261,7 @@
             <td>
               <div><code><span><del><a href="/reference/kotlin/androidx/fragment/app/FragmentActivity.html#startIntentSenderFromFragment(androidx.fragment.app.Fragment,android.content.IntentSender,int,android.content.Intent,int,int,int,android.os.Bundle)">startIntentSenderFromFragment</a></del></span>(<br>&nbsp;&nbsp;&nbsp;&nbsp;fragment:&nbsp;<a href="/reference/kotlin/androidx/fragment/app/Fragment.html">Fragment</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;intent:&nbsp;<a href="https://developer.android.com/reference/android/content/IntentSender.html">IntentSender</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;requestCode:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;fillInIntent:&nbsp;<a href="https://developer.android.com/reference/android/content/Intent.html">Intent</a>?,<br>&nbsp;&nbsp;&nbsp;&nbsp;flagsMask:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;flagsValues:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;extraFlags:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;options:&nbsp;<a href="https://developer.android.com/reference/android/os/Bundle.html">Bundle</a>?<br>)</code></div>
               <p><strong>This function is deprecated.</strong>
-                <p>Fragments should use <code><a href="/reference/kotlin/androidx/fragment/app/Fragment.html#registerForActivityResult(ActivityResultContract&lt;I,O&gt;,androidx.activity.result.ActivityResultCallback&lt;O&gt;)">registerForActivityResult</a></code> with the StartIntentSenderForResult contract.</p>
+                <p>Fragments should use <code><a href="/reference/kotlin/androidx/fragment/app/Fragment.html#registerForActivityResult(androidx.activity.result.contract.ActivityResultContract&lt;I,O&gt;,androidx.activity.result.ActivityResultCallback&lt;O&gt;)">registerForActivityResult</a></code> with the <code><a href="https://developer.android.com/reference/androidx/activity/result/contract/ActivityResultContracts.StartIntentSenderForResult.html">StartIntentSenderForResult</a></code> contract.</p>
               </p>
             </td>
           </tr>
@@ -2052,13 +2052,13 @@
                       </td>
                     </tr>
                     <tr>
-                      <td><code>CreationExtras!</code></td>
+                      <td><code><a href="https://developer.android.com/reference/androidx/lifecycle/viewmodel/CreationExtras.html">CreationExtras</a>!</code></td>
                       <td>
                         <div><code><a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html#getDefaultViewModelCreationExtras--">getDefaultViewModelCreationExtras</a>()</code></div>
                       </td>
                     </tr>
                     <tr>
-                      <td><code>Factory!</code></td>
+                      <td><code><a href="https://developer.android.com/reference/androidx/lifecycle/ViewModelProvider.Factory.html">ViewModelProvider.Factory</a>!</code></td>
                       <td>
                         <div><code><a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html#getDefaultViewModelProviderFactory--">getDefaultViewModelProviderFactory</a>()</code></div>
                       </td>
@@ -2071,7 +2071,7 @@
                       </td>
                     </tr>
                     <tr>
-                      <td><code>Lifecycle!</code></td>
+                      <td><code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.html">Lifecycle</a>!</code></td>
                       <td>
                         <div><code><a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html#getLifecycle--">getLifecycle</a>()</code></div>
                       </td>
@@ -2083,13 +2083,13 @@
                       </td>
                     </tr>
                     <tr>
-                      <td><code>SavedStateRegistry!</code></td>
+                      <td><code><a href="https://developer.android.com/reference/androidx/savedstate/SavedStateRegistry.html">SavedStateRegistry</a>!</code></td>
                       <td>
                         <div><code><a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html#getSavedStateRegistry--">getSavedStateRegistry</a>()</code></div>
                       </td>
                     </tr>
                     <tr>
-                      <td><code>ViewModelStore!</code></td>
+                      <td><code><a href="https://developer.android.com/reference/androidx/lifecycle/ViewModelStore.html">ViewModelStore</a>!</code></td>
                       <td>
                         <div><code><a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html#getViewModelStore--">getViewModelStore</a>()</code></div>
                       </td>
@@ -2185,7 +2185,7 @@
                     <tr>
                       <td><code><a href="https://developer.android.com/reference/androidx/activity/result/ActivityResultLauncher.html">ActivityResultLauncher</a>&lt;I!&gt;!</code></td>
                       <td>
-                        <div><code>&lt;I,&nbsp;O&gt; <a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html#registerForActivityResult-androidx.activity.result.contract.ActivityResultContract&amp;lt;I,O&amp;gt;-androidx.activity.result.ActivityResultRegistry-androidx.activity.result.ActivityResultCallback&amp;lt;O&amp;gt;-">registerForActivityResult</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;contract:&nbsp;ActivityResultContract&lt;I, O&gt;!,<br>&nbsp;&nbsp;&nbsp;&nbsp;registry:&nbsp;<a href="https://developer.android.com/reference/androidx/activity/result/ActivityResultRegistry.html">ActivityResultRegistry</a>!,<br>&nbsp;&nbsp;&nbsp;&nbsp;callback:&nbsp;<a href="https://developer.android.com/reference/androidx/activity/result/ActivityResultCallback.html">ActivityResultCallback</a>&lt;O!&gt;!<br>)</code></div>
+                        <div><code>&lt;I,&nbsp;O&gt; <a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html#registerForActivityResult-androidx.activity.result.contract.ActivityResultContract&amp;lt;I,O&amp;gt;-androidx.activity.result.ActivityResultRegistry-androidx.activity.result.ActivityResultCallback&amp;lt;O&amp;gt;-">registerForActivityResult</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;contract:&nbsp;<a href="https://developer.android.com/reference/androidx/activity/result/contract/ActivityResultContract.html">ActivityResultContract</a>&lt;I!,&nbsp;O!&gt;!,<br>&nbsp;&nbsp;&nbsp;&nbsp;registry:&nbsp;<a href="https://developer.android.com/reference/androidx/activity/result/ActivityResultRegistry.html">ActivityResultRegistry</a>!,<br>&nbsp;&nbsp;&nbsp;&nbsp;callback:&nbsp;<a href="https://developer.android.com/reference/androidx/activity/result/ActivityResultCallback.html">ActivityResultCallback</a>&lt;O!&gt;!<br>)</code></div>
                       </td>
                     </tr>
                     <tr>
@@ -5149,7 +5149,7 @@
         </div>
         <pre class="api-signature no-pretty-print">fun&nbsp;<span><del><a href="/reference/kotlin/androidx/fragment/app/FragmentActivity.html#getSupportLoaderManager()">getSupportLoaderManager</a></del></span>():&nbsp;<a href="https://developer.android.com/reference/androidx/loader/app/LoaderManager.html">LoaderManager</a></pre>
         <aside class="caution"><strong>This function is deprecated.</strong><br>
-          <p>Use LoaderManager.getInstance(this).</p>
+          <p>Use <code><a href="https://developer.android.com/reference/androidx/loader/app/LoaderManager.html#getInstance-T-">LoaderManager.getInstance(this)</a></code>.</p>
         </aside>
       </div>
       <div class="api-item"><a name="onAttachFragment-androidx.fragment.app.Fragment-"></a><a name="onattachfragment"></a>
@@ -5422,7 +5422,7 @@
         </div>
         <pre class="api-signature no-pretty-print">fun&nbsp;<span><del><a href="/reference/kotlin/androidx/fragment/app/FragmentActivity.html#startIntentSenderFromFragment(androidx.fragment.app.Fragment,android.content.IntentSender,int,android.content.Intent,int,int,int,android.os.Bundle)">startIntentSenderFromFragment</a></del></span>(<br>&nbsp;&nbsp;&nbsp;&nbsp;fragment:&nbsp;<a href="/reference/kotlin/androidx/fragment/app/Fragment.html">Fragment</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;intent:&nbsp;<a href="https://developer.android.com/reference/android/content/IntentSender.html">IntentSender</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;requestCode:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;fillInIntent:&nbsp;<a href="https://developer.android.com/reference/android/content/Intent.html">Intent</a>?,<br>&nbsp;&nbsp;&nbsp;&nbsp;flagsMask:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;flagsValues:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;extraFlags:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;options:&nbsp;<a href="https://developer.android.com/reference/android/os/Bundle.html">Bundle</a>?<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
         <aside class="caution"><strong>This function is deprecated.</strong><br>
-          <p>Fragments should use <code><a href="/reference/kotlin/androidx/fragment/app/Fragment.html#registerForActivityResult(ActivityResultContract&lt;I,O&gt;,androidx.activity.result.ActivityResultCallback&lt;O&gt;)">registerForActivityResult</a></code> with the StartIntentSenderForResult contract. This method will still be called when Fragments call the deprecated <code>startIntentSenderForResult()</code> method.</p>
+          <p>Fragments should use <code><a href="/reference/kotlin/androidx/fragment/app/Fragment.html#registerForActivityResult(androidx.activity.result.contract.ActivityResultContract&lt;I,O&gt;,androidx.activity.result.ActivityResultCallback&lt;O&gt;)">registerForActivityResult</a></code> with the <code><a href="https://developer.android.com/reference/androidx/activity/result/contract/ActivityResultContracts.StartIntentSenderForResult.html">StartIntentSenderForResult</a></code> contract. This method will still be called when Fragments call the deprecated <code>startIntentSenderForResult()</code> method.</p>
         </aside>
         <p>Called by Fragment.startIntentSenderForResult() to implement its behavior.</p>
         <div class="devsite-table-wrapper">

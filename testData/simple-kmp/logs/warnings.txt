@@ -107,15 +107,3 @@ $SRC_DIR/nativeMain/androidx/collection/FooSparseArray.native.kt:217 Missing @re
 $SRC_DIR/nativeMain/androidx/collection/FooSparseArray.native.kt:217 Missing top-level documentation in DFunction functionThatExistsInMultipleSourceSetsButNotCommon
 $SRC_DIR/nativeMain/androidx/collection/FooSparseArray.native.kt:219 Missing @return tag in DFunction functionWithSameNameInMultipleSourceSetsButDifferentParams
 $SRC_DIR/nativeMain/androidx/collection/FooSparseArray.native.kt:219 Missing top-level documentation in DFunction functionWithSameNameInMultipleSourceSetsButDifferentParams
-`java.io.Serializable` is unresolved in file:///$SRC_DIR/commonMain/androidx/collection/FooSparseArray.kt:448:14
-`java.io.Serializable` is unresolved in file:///$SRC_DIR/commonMain/androidx/collection/FooSparseArray.kt:448:14
-`java.io.Serializable` is unresolved in kotlin/Exception///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Exception///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Exception///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Exception///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Throwable///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Throwable///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Throwable///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Throwable///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Throwable///PointingToDeclaration/
-`java.io.Serializable` is unresolved in kotlin/Throwable///PointingToDeclaration/

@@ -1,10 +1,10 @@
 $SRC_DIR/commonMain/androidx/annotation/GuardedBy.kt:47 Missing @param tag for parameter `value` in DFunction GuardedBy
-$SRC_DIR/commonMain/androidx/annotation/GuardedBy.kt:47 Missing top-level documentation in DFunction getValue
+$SRC_DIR/commonMain/androidx/annotation/GuardedBy.kt:47 Missing top-level documentation in DFunction value
 $SRC_DIR/commonMain/androidx/annotation/GuardedBy.kt:47 Missing top-level documentation in DProperty value
 $SRC_DIR/commonMain/androidx/annotation/RestrictTo.kt:60 Missing top-level documentation in DEnum Scope
 $SRC_DIR/commonMain/androidx/annotation/RestrictTo.kt:60 Missing top-level documentation in DEnum Scope
 $SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:33 Missing @param tag for parameter `unit` in DFunction Dimension
-$SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:33 Missing top-level documentation in DFunction getUnit
+$SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:33 Missing top-level documentation in DFunction unit
 $SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:35 Missing top-level documentation in DProperty DP
 $SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:35 Missing top-level documentation in DProperty DP
 $SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:36 Missing top-level documentation in DProperty PX
@@ -12,10 +12,10 @@ $SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:36 Missing top-level documenta
 $SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:37 Missing top-level documentation in DProperty SP
 $SRC_DIR/jvmMain/androidx/annotation/Dimension.kt:37 Missing top-level documentation in DProperty SP
 $SRC_DIR/jvmMain/androidx/annotation/RequiresPermission.kt:123 Missing @param tag for parameter `value` in DFunction Read
-$SRC_DIR/jvmMain/androidx/annotation/RequiresPermission.kt:123 Missing top-level documentation in DFunction getValue
+$SRC_DIR/jvmMain/androidx/annotation/RequiresPermission.kt:123 Missing top-level documentation in DFunction value
 $SRC_DIR/jvmMain/androidx/annotation/RequiresPermission.kt:123 Missing top-level documentation in DProperty value
 $SRC_DIR/jvmMain/androidx/annotation/RequiresPermission.kt:141 Missing @param tag for parameter `value` in DFunction Write
-$SRC_DIR/jvmMain/androidx/annotation/RequiresPermission.kt:141 Missing top-level documentation in DFunction getValue
+$SRC_DIR/jvmMain/androidx/annotation/RequiresPermission.kt:141 Missing top-level documentation in DFunction value
 $SRC_DIR/jvmMain/androidx/annotation/RequiresPermission.kt:141 Missing top-level documentation in DProperty value
 Couldn't resolve link: [android.graphics.Color] in file:///$SRC_DIR/commonMain/androidx/annotation/ColorLong.kt:30:9 (root/commonMain)
 Couldn't resolve link: [android.graphics.Color] in file:///$SRC_DIR/commonMain/androidx/annotation/ColorLong.kt:30:9 (root/commonMain)
