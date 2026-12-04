@@ -109,14 +109,14 @@
             <td><code>final int</code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/ItemSnapshotList.html#getPlaceholdersAfter()">getPlaceholdersAfter</a>()</code></div>
-              <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+              <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders">enablePlaceholders</a></code> is <code>false</code>.</p>
             </td>
           </tr>
           <tr>
             <td><code>final int</code></td>
             <td>
               <div><code><a href="/reference/androidx/paging/ItemSnapshotList.html#getPlaceholdersBefore()">getPlaceholdersBefore</a>()</code></div>
-              <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+              <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders">enablePlaceholders</a></code> is <code>false</code>.</p>
             </td>
           </tr>
           <tr>
@@ -366,13 +366,13 @@
               <tr>
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;0) int&nbsp;placeholdersBefore</code></td>
                 <td>
-                  <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+                  <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders">enablePlaceholders</a></code> is <code>false</code>.</p>
                 </td>
               </tr>
               <tr>
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;0) int&nbsp;placeholdersAfter</code></td>
                 <td>
-                  <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+                  <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders">enablePlaceholders</a></code> is <code>false</code>.</p>
                 </td>
               </tr>
               <tr>
@@ -396,7 +396,7 @@
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;T&nbsp;<a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">get</a>(int&nbsp;index)</pre>
         <p>Returns the item at <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>, where <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code> includes the position of placeholders. If <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code> points to the position of a placeholder, <code>null</code> is returned.</p>
-        <p>To get the size using an index excluding placeholders, use <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/size.html">List.size</a></code> on <code><a href="/reference/androidx/paging/ItemSnapshotList.html#items()">items</a></code> directly.</p>
+        <p>To get the size using an index excluding placeholders, use <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/size.html">List.size</a></code> on <code><a href="/reference/androidx/paging/ItemSnapshotList.html#items">items</a></code> directly.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -412,7 +412,7 @@
               <tr>
                 <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-index-out-of-bounds-exception/index.html">IndexOutOfBoundsException</a></code></td>
                 <td>
-                  <p>if <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>< 0 or <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>><code><a href="/reference/androidx/paging/ItemSnapshotList.html#size()">size</a></code>.</p>
+                  <p>if <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>< 0 or <code><a href="/reference/androidx/paging/ItemSnapshotList.html#get(kotlin.Int)">index</a></code>><code><a href="/reference/androidx/paging/ItemSnapshotList.html#size">size</a></code>.</p>
                 </td>
               </tr>
             </tbody>
@@ -435,7 +435,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/ItemSnapshotList.html#getPlaceholdersAfter()">getPlaceholdersAfter</a>()</pre>
-        <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+        <p>Number of placeholders after the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders">enablePlaceholders</a></code> is <code>false</code>.</p>
       </div>
       <div class="api-item"><a name="getPlaceholdersBefore--"></a><a name="getplaceholdersbefore"></a>
         <div class="api-name-block">
@@ -444,7 +444,7 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/ItemSnapshotList.html#getPlaceholdersBefore()">getPlaceholdersBefore</a>()</pre>
-        <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders()">enablePlaceholders</a></code> is <code>false</code>.</p>
+        <p>Number of placeholders before the presented <code><a href="/reference/androidx/paging/ItemSnapshotList.html#ItemSnapshotList(kotlin.Int,kotlin.Int,kotlin.collections.List)">items</a></code>, 0 if <code><a href="/reference/androidx/paging/PagingConfig.html#enablePlaceholders">enablePlaceholders</a></code> is <code>false</code>.</p>
       </div>
       <div class="api-item"><a name="getSize--"></a><a name="getsize"></a>
         <div class="api-name-block">
@@ -454,7 +454,7 @@
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;int&nbsp;<a href="/reference/androidx/paging/ItemSnapshotList.html#getSize()">getSize</a>()</pre>
         <p>Size of <code><a href="/reference/androidx/paging/ItemSnapshotList.html">ItemSnapshotList</a></code> including placeholders.</p>
-        <p>To get the size excluding placeholders, use <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/size.html">List.size</a></code> on <code><a href="/reference/androidx/paging/ItemSnapshotList.html#items()">items</a></code> directly.</p>
+        <p>To get the size excluding placeholders, use <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/size.html">List.size</a></code> on <code><a href="/reference/androidx/paging/ItemSnapshotList.html#items">items</a></code> directly.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -468,7 +468,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/ItemSnapshotList.html#items()">items</a></code></td>
+                <td><code><a href="/reference/androidx/paging/ItemSnapshotList.html#items">items</a></code></td>
                 <td></td>
               </tr>
             </tbody>

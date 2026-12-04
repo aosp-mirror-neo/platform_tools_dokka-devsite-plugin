@@ -10,13 +10,13 @@
       <meta itemprop="path" content="androidx.compose.ui.window">
       <meta itemprop="property" content="equals(kotlin.Any)">
       <meta itemprop="property" content="hashCode()">
-      <meta itemprop="property" content="clippingEnabled()">
-      <meta itemprop="property" content="dismissOnBackPress()">
-      <meta itemprop="property" content="dismissOnClickOutside()">
-      <meta itemprop="property" content="excludeFromSystemGesture()">
-      <meta itemprop="property" content="focusable()">
-      <meta itemprop="property" content="securePolicy()">
-      <meta itemprop="property" content="usePlatformDefaultWidth()">
+      <meta itemprop="property" content="clippingEnabled">
+      <meta itemprop="property" content="dismissOnBackPress">
+      <meta itemprop="property" content="dismissOnClickOutside">
+      <meta itemprop="property" content="excludeFromSystemGesture">
+      <meta itemprop="property" content="focusable">
+      <meta itemprop="property" content="securePolicy">
+      <meta itemprop="property" content="usePlatformDefaultWidth">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -153,7 +153,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#clippingEnabled()">clippingEnabled</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#clippingEnabled">clippingEnabled</a></code></div>
                 <p>Whether to allow the popup window to extend beyond the bounds of the screen.</p>
               </td>
               <td>
@@ -165,7 +165,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#dismissOnBackPress()">dismissOnBackPress</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#dismissOnBackPress">dismissOnBackPress</a></code></div>
                 <p>Whether the popup can be dismissed by pressing the back button on Android or escape key on desktop.</p>
               </td>
               <td>
@@ -177,7 +177,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#dismissOnClickOutside()">dismissOnClickOutside</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#dismissOnClickOutside">dismissOnClickOutside</a></code></div>
                 <p>Whether the popup can be dismissed by clicking outside the popup's bounds.</p>
               </td>
               <td>
@@ -189,7 +189,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#excludeFromSystemGesture()">excludeFromSystemGesture</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#excludeFromSystemGesture">excludeFromSystemGesture</a></code></div>
                 <p>A flag to check whether to set the systemGestureExclusionRects.</p>
               </td>
               <td>
@@ -199,7 +199,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#focusable()">focusable</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#focusable">focusable</a></code></div>
                 <p>Whether the popup is focusable.</p>
               </td>
               <td>
@@ -211,7 +211,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/window/SecureFlagPolicy.html">SecureFlagPolicy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#securePolicy()">securePolicy</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#securePolicy">securePolicy</a></code></div>
                 <p>Policy for how <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html#FLAG_SECURE">WindowManager.LayoutParams.FLAG_SECURE</a></code> is set on the popup's window.</p>
               </td>
               <td>
@@ -221,7 +221,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#usePlatformDefaultWidth()">usePlatformDefaultWidth</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#usePlatformDefaultWidth">usePlatformDefaultWidth</a></code></div>
                 <p>Whether the width of the popup's content should be limited to the platform default, which is smaller than the screen width.</p>
               </td>
               <td>
@@ -275,19 +275,19 @@
                 <tr>
                   <td><code>flags:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                   <td>
-                    <p>Behavioral flags of the popup, which will be passed to the popup window's <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html">WindowManager.LayoutParams</a></code>. See <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html#flags">WindowManager.LayoutParams.flags</a></code> for customization options. If <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#inheritSecurePolicy()">inheritSecurePolicy</a></code> is true, the value of the <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html#FLAG_SECURE">WindowManager.LayoutParams.FLAG_SECURE</a></code> bit will not be determined until the popup is constructed.</p>
+                    <p>Behavioral flags of the popup, which will be passed to the popup window's <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html">WindowManager.LayoutParams</a></code>. See <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html#flags">WindowManager.LayoutParams.flags</a></code> for customization options. If <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#inheritSecurePolicy">inheritSecurePolicy</a></code> is true, the value of the <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html#FLAG_SECURE">WindowManager.LayoutParams.FLAG_SECURE</a></code> bit will not be determined until the popup is constructed.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>inheritSecurePolicy:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = true</code></td>
                   <td>
-                    <p>Whether <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html#FLAG_SECURE">WindowManager.LayoutParams.FLAG_SECURE</a></code> should be set according to <code><a href="/reference/kotlin/androidx/compose/ui/window/SecureFlagPolicy.html#Inherit">SecureFlagPolicy.Inherit</a></code>. Other <code><a href="/reference/kotlin/androidx/compose/ui/window/SecureFlagPolicy.html">SecureFlagPolicy</a></code> behaviors should be set via <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#flags()">flags</a></code> directly.</p>
+                    <p>Whether <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html#FLAG_SECURE">WindowManager.LayoutParams.FLAG_SECURE</a></code> should be set according to <code><a href="/reference/kotlin/androidx/compose/ui/window/SecureFlagPolicy.html#Inherit">SecureFlagPolicy.Inherit</a></code>. Other <code><a href="/reference/kotlin/androidx/compose/ui/window/SecureFlagPolicy.html">SecureFlagPolicy</a></code> behaviors should be set via <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#flags">flags</a></code> directly.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>dismissOnBackPress:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = true</code></td>
                   <td>
-                    <p>Whether the popup can be dismissed by pressing the back button. If true, pressing the back button will call onDismissRequest. Note that the popup must be <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#focusable()">focusable</a></code> in order to receive key events such as the back button. If the popup is not <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#focusable()">focusable</a></code>, then this property does nothing.</p>
+                    <p>Whether the popup can be dismissed by pressing the back button. If true, pressing the back button will call onDismissRequest. Note that the popup must be <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#focusable">focusable</a></code> in order to receive key events such as the back button. If the popup is not <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#focusable">focusable</a></code>, then this property does nothing.</p>
                   </td>
                 </tr>
                 <tr>
@@ -335,7 +335,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print"><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#PopupProperties(kotlin.Boolean,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.window.SecureFlagPolicy,kotlin.Boolean,kotlin.Boolean,kotlin.Boolean)">PopupProperties</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;focusable:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = false,<br>&nbsp;&nbsp;&nbsp;&nbsp;dismissOnBackPress:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = true,<br>&nbsp;&nbsp;&nbsp;&nbsp;dismissOnClickOutside:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = true,<br>&nbsp;&nbsp;&nbsp;&nbsp;securePolicy:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/SecureFlagPolicy.html">SecureFlagPolicy</a> = SecureFlagPolicy.Inherit,<br>&nbsp;&nbsp;&nbsp;&nbsp;excludeFromSystemGesture:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = true,<br>&nbsp;&nbsp;&nbsp;&nbsp;clippingEnabled:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = true,<br>&nbsp;&nbsp;&nbsp;&nbsp;usePlatformDefaultWidth:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = false<br>)</pre>
-          <p>Constructs a <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html">PopupProperties</a></code> with the given behaviors. This constructor is to support multiplatform and maintain backwards compatibility. Consider the overload that takes a <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#flags()">flags</a></code> parameter if more precise control over the popup flags is desired.</p>
+          <p>Constructs a <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html">PopupProperties</a></code> with the given behaviors. This constructor is to support multiplatform and maintain backwards compatibility. Consider the overload that takes a <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#flags">flags</a></code> parameter if more precise control over the popup flags is desired.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -430,10 +430,10 @@
       <div class="list">
         <h2 data-title="platform-Common/All, platform-Android/JVM">Public properties
           <!--platform-Common/All, platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getClippingEnabled()"></a><a name="setClippingEnabled()"></a><a name="getClippingEnabled--"></a><a name="setClippingEnabled--"></a>
+        <div class="api-item"><a name="getClippingEnabled()"></a><a name="setClippingEnabled()"></a><a name="getClippingEnabled--"></a><a name="setClippingEnabled--"></a><a name="clippingEnabled()"></a><a name="clippingenabled"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="clippingEnabled()">clippingEnabled</h3>
+              <h3 id="clippingEnabled">clippingEnabled</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -441,13 +441,13 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#clippingEnabled()">clippingEnabled</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#clippingEnabled">clippingEnabled</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Whether to allow the popup window to extend beyond the bounds of the screen. By default the window is clipped to the screen boundaries. Setting this to false will allow windows to be accurately positioned. The default value is true.</p>
         </div>
-        <div class="api-item"><a name="getDismissOnBackPress()"></a><a name="setDismissOnBackPress()"></a><a name="getDismissOnBackPress--"></a><a name="setDismissOnBackPress--"></a>
+        <div class="api-item"><a name="getDismissOnBackPress()"></a><a name="setDismissOnBackPress()"></a><a name="getDismissOnBackPress--"></a><a name="setDismissOnBackPress--"></a><a name="dismissOnBackPress()"></a><a name="dismissonbackpress"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="dismissOnBackPress()">dismissOnBackPress</h3>
+              <h3 id="dismissOnBackPress">dismissOnBackPress</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -455,13 +455,13 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#dismissOnBackPress()">dismissOnBackPress</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#dismissOnBackPress">dismissOnBackPress</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Whether the popup can be dismissed by pressing the back button on Android or escape key on desktop. If true, pressing the back button will call onDismissRequest. Note that <code><a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#PopupProperties(kotlin.Boolean,kotlin.Boolean,kotlin.Boolean,kotlin.Boolean)">focusable</a></code> must be set to true in order to receive key events such as the back button - if the popup is not focusable then this property does nothing.</p>
         </div>
-        <div class="api-item"><a name="getDismissOnClickOutside()"></a><a name="setDismissOnClickOutside()"></a><a name="getDismissOnClickOutside--"></a><a name="setDismissOnClickOutside--"></a>
+        <div class="api-item"><a name="getDismissOnClickOutside()"></a><a name="setDismissOnClickOutside()"></a><a name="getDismissOnClickOutside--"></a><a name="setDismissOnClickOutside--"></a><a name="dismissOnClickOutside()"></a><a name="dismissonclickoutside"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="dismissOnClickOutside()">dismissOnClickOutside</h3>
+              <h3 id="dismissOnClickOutside">dismissOnClickOutside</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -469,26 +469,26 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#dismissOnClickOutside()">dismissOnClickOutside</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#dismissOnClickOutside">dismissOnClickOutside</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Whether the popup can be dismissed by clicking outside the popup's bounds. If true, clicking outside the popup will call onDismissRequest.</p>
         </div>
-        <div class="api-item"><a name="getExcludeFromSystemGesture()"></a><a name="setExcludeFromSystemGesture()"></a><a name="getExcludeFromSystemGesture--"></a><a name="setExcludeFromSystemGesture--"></a>
+        <div class="api-item"><a name="getExcludeFromSystemGesture()"></a><a name="setExcludeFromSystemGesture()"></a><a name="getExcludeFromSystemGesture--"></a><a name="setExcludeFromSystemGesture--"></a><a name="excludeFromSystemGesture()"></a><a name="excludefromsystemgesture"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="excludeFromSystemGesture()">excludeFromSystemGesture</h3>
+              <h3 id="excludeFromSystemGesture">excludeFromSystemGesture</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#excludeFromSystemGesture()">excludeFromSystemGesture</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#excludeFromSystemGesture">excludeFromSystemGesture</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>A flag to check whether to set the systemGestureExclusionRects. The default is true.</p>
         </div>
-        <div class="api-item"><a name="getFocusable()"></a><a name="setFocusable()"></a><a name="getFocusable--"></a><a name="setFocusable--"></a>
+        <div class="api-item"><a name="getFocusable()"></a><a name="setFocusable()"></a><a name="getFocusable--"></a><a name="setFocusable--"></a><a name="focusable()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="focusable()">focusable</h3>
+              <h3 id="focusable">focusable</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -496,33 +496,33 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#focusable()">focusable</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#focusable">focusable</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Whether the popup is focusable. When true, the popup will receive IME events and key presses, such as when the back button is pressed.</p>
         </div>
-        <div class="api-item"><a name="getSecurePolicy()"></a><a name="setSecurePolicy()"></a><a name="getSecurePolicy--"></a><a name="setSecurePolicy--"></a>
+        <div class="api-item"><a name="getSecurePolicy()"></a><a name="setSecurePolicy()"></a><a name="getSecurePolicy--"></a><a name="setSecurePolicy--"></a><a name="securePolicy()"></a><a name="securepolicy"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="securePolicy()">securePolicy</h3>
+              <h3 id="securePolicy">securePolicy</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#securePolicy()">securePolicy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/SecureFlagPolicy.html">SecureFlagPolicy</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#securePolicy">securePolicy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/SecureFlagPolicy.html">SecureFlagPolicy</a></pre>
           <p>Policy for how <code><a href="https://developer.android.com/reference/android/view/WindowManager.LayoutParams.html#FLAG_SECURE">WindowManager.LayoutParams.FLAG_SECURE</a></code> is set on the popup's window.</p>
         </div>
-        <div class="api-item"><a name="getUsePlatformDefaultWidth()"></a><a name="setUsePlatformDefaultWidth()"></a><a name="getUsePlatformDefaultWidth--"></a><a name="setUsePlatformDefaultWidth--"></a>
+        <div class="api-item"><a name="getUsePlatformDefaultWidth()"></a><a name="setUsePlatformDefaultWidth()"></a><a name="getUsePlatformDefaultWidth--"></a><a name="setUsePlatformDefaultWidth--"></a><a name="usePlatformDefaultWidth()"></a><a name="useplatformdefaultwidth"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="usePlatformDefaultWidth()">usePlatformDefaultWidth</h3>
+              <h3 id="usePlatformDefaultWidth">usePlatformDefaultWidth</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#usePlatformDefaultWidth()">usePlatformDefaultWidth</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/window/PopupProperties.html#usePlatformDefaultWidth">usePlatformDefaultWidth</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Whether the width of the popup's content should be limited to the platform default, which is smaller than the screen width.</p>
         </div>
       </div>

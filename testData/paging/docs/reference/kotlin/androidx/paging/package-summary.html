@@ -114,7 +114,7 @@
       <meta itemprop="property" content="(kotlin.Function0).toObservable(kotlin.Int,kotlin.Any,androidx.paging.PagedList.BoundaryCallback,io.reactivex.Scheduler,io.reactivex.Scheduler)">
       <meta itemprop="property" content="(kotlinx.coroutines.flow.Flow).awaitNotLoading()">
       <meta itemprop="property" content="(kotlinx.coroutines.flow.Flow).cachedIn(kotlinx.coroutines.CoroutineScope)">
-      <meta itemprop="property" content="(androidx.paging.Pager).liveData()">
+      <meta itemprop="property" content="(androidx.paging.Pager).liveData">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -498,7 +498,7 @@
           <tr>
             <td><code><a href="/reference/kotlin/androidx/paging/PagingState.html">PagingState</a></code></td>
             <td>
-              <p>Snapshot state of Paging system including the loaded <code><a href="/reference/kotlin/androidx/paging/PagingState.html#pages()">pages</a></code>, the last accessed <code><a href="/reference/kotlin/androidx/paging/PagingState.html#anchorPosition()">anchorPosition</a></code>, and the <code><a href="/reference/kotlin/androidx/paging/PagingState.html#config()">config</a></code> used.</p>
+              <p>Snapshot state of Paging system including the loaded <code><a href="/reference/kotlin/androidx/paging/PagingState.html#pages">pages</a></code>, the last accessed <code><a href="/reference/kotlin/androidx/paging/PagingState.html#anchorPosition">anchorPosition</a></code>, and the <code><a href="/reference/kotlin/androidx/paging/PagingState.html#config">config</a></code> used.</p>
             </td>
           </tr>
           <tr>
@@ -552,7 +552,7 @@
           <tr>
             <td><code><a href="/reference/kotlin/androidx/paging/RemoteMediator.MediatorResult.Success.html">RemoteMediator.MediatorResult.Success</a></code></td>
             <td>
-              <p>Success signaling that <code><a href="/reference/kotlin/androidx/paging/LoadState.html">LoadState</a></code> should be set to <code><a href="/reference/kotlin/androidx/paging/LoadState.NotLoading.html">LoadState.NotLoading</a></code> if <code><a href="/reference/kotlin/androidx/paging/RemoteMediator.MediatorResult.Success.html#endOfPaginationReached()">endOfPaginationReached</a></code> is <code>true</code>, otherwise <code><a href="/reference/kotlin/androidx/paging/LoadState.html">LoadState</a></code> is kept at <code><a href="/reference/kotlin/androidx/paging/LoadState.Loading.html">LoadState.Loading</a></code> to await invalidation.</p>
+              <p>Success signaling that <code><a href="/reference/kotlin/androidx/paging/LoadState.html">LoadState</a></code> should be set to <code><a href="/reference/kotlin/androidx/paging/LoadState.NotLoading.html">LoadState.NotLoading</a></code> if <code><a href="/reference/kotlin/androidx/paging/RemoteMediator.MediatorResult.Success.html#endOfPaginationReached">endOfPaginationReached</a></code> is <code>true</code>, otherwise <code><a href="/reference/kotlin/androidx/paging/LoadState.html">LoadState</a></code> is kept at <code><a href="/reference/kotlin/androidx/paging/LoadState.Loading.html">LoadState.Loading</a></code> to await invalidation.</p>
             </td>
           </tr>
           <tr>
@@ -891,8 +891,8 @@
           <tr>
             <td><code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a>&lt;<a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a>&lt;Value&gt;&gt;</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a>&lt;Key,&nbsp;Value&gt;.<a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.Pager).liveData()">liveData</a></code></div>
-              <p>A <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> of <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code>, which mirrors the stream provided by <code><a href="/reference/kotlin/androidx/paging/Pager.html#flow()">Pager.flow</a></code>, but exposes it as a <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
+              <div><code><a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a>&lt;Key,&nbsp;Value&gt;.<a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.Pager).liveData">liveData</a></code></div>
+              <p>A <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> of <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code>, which mirrors the stream provided by <code><a href="/reference/kotlin/androidx/paging/Pager.html#flow">Pager.flow</a></code>, but exposes it as a <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
             </td>
           </tr>
         </tbody>
@@ -946,7 +946,7 @@
             <tr>
               <td><code>maxSize:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = PagedList.Config.MAX_SIZE_UNBOUNDED</code></td>
               <td>
-                <p>Maximum number of items to keep in memory, or <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Companion.html#MAX_SIZE_UNBOUNDED()">PagedList.Config.MAX_SIZE_UNBOUNDED</a></code> to disable page dropping.</p>
+                <p>Maximum number of items to keep in memory, or <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Companion.html#MAX_SIZE_UNBOUNDED">PagedList.Config.MAX_SIZE_UNBOUNDED</a></code> to disable page dropping.</p>
               </td>
             </tr>
           </tbody>
@@ -1363,7 +1363,7 @@ class MyActivity : AppCompatActivity() {
       </div>
       <pre class="api-signature no-pretty-print">fun&nbsp;&lt;T&nbsp;:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a>&gt; <a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a>&lt;T&gt;.<a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.PagingData).insertFooterItem(androidx.paging.TerminalSeparatorType,kotlin.Any)">insertFooterItem</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;terminalSeparatorType:&nbsp;<a href="/reference/kotlin/androidx/paging/TerminalSeparatorType.html">TerminalSeparatorType</a> = FULLY_COMPLETE,<br>&nbsp;&nbsp;&nbsp;&nbsp;item:&nbsp;T<br>):&nbsp;<a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a>&lt;T&gt;</pre>
       <p>Returns a <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> containing each original element, with the passed footer <code><a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.PagingData).insertFooterItem(androidx.paging.TerminalSeparatorType,kotlin.Any)">item</a></code> added to the end of the list.</p>
-      <p>The footer <code><a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.PagingData).insertFooterItem(androidx.paging.TerminalSeparatorType,kotlin.Any)">item</a></code> is added to a loaded page which marks the end of the data stream in the <code><a href="/reference/kotlin/androidx/paging/LoadType.html#APPEND">LoadType.APPEND</a></code> direction, either by returning null in <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#nextKey()">PagingSource.LoadResult.Page.nextKey</a></code>. It will be removed if the last page in the list is dropped, which can happen in the case of loaded pages exceeding <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#maxSize()">PagingConfig.maxSize</a></code>.</p>
+      <p>The footer <code><a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.PagingData).insertFooterItem(androidx.paging.TerminalSeparatorType,kotlin.Any)">item</a></code> is added to a loaded page which marks the end of the data stream in the <code><a href="/reference/kotlin/androidx/paging/LoadType.html#APPEND">LoadType.APPEND</a></code> direction, either by returning null in <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#nextKey">PagingSource.LoadResult.Page.nextKey</a></code>. It will be removed if the last page in the list is dropped, which can happen in the case of loaded pages exceeding <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#maxSize">PagingConfig.maxSize</a></code>.</p>
       <p>Note: This operation is not idempotent, calling it multiple times will continually add more footers to the end of the list, which can be useful if multiple footer items are required.</p>
       <div class="devsite-table-wrapper">
         <table class="responsive">
@@ -1420,7 +1420,7 @@ class MyActivity : AppCompatActivity() {
       </div>
       <pre class="api-signature no-pretty-print">fun&nbsp;&lt;T&nbsp;:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a>&gt; <a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a>&lt;T&gt;.<a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.PagingData).insertHeaderItem(androidx.paging.TerminalSeparatorType,kotlin.Any)">insertHeaderItem</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;terminalSeparatorType:&nbsp;<a href="/reference/kotlin/androidx/paging/TerminalSeparatorType.html">TerminalSeparatorType</a> = FULLY_COMPLETE,<br>&nbsp;&nbsp;&nbsp;&nbsp;item:&nbsp;T<br>):&nbsp;<a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a>&lt;T&gt;</pre>
       <p>Returns a <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> containing each original element, with the passed header <code><a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.PagingData).insertHeaderItem(androidx.paging.TerminalSeparatorType,kotlin.Any)">item</a></code> added to the start of the list.</p>
-      <p>The header <code><a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.PagingData).insertHeaderItem(androidx.paging.TerminalSeparatorType,kotlin.Any)">item</a></code> is added to a loaded page which marks the end of the data stream in the <code><a href="/reference/kotlin/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> direction by returning null in <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#prevKey()">PagingSource.LoadResult.Page.prevKey</a></code>. It will be removed if the first page in the list is dropped, which can happen in the case of loaded pages exceeding <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#maxSize()">PagingConfig.maxSize</a></code>.</p>
+      <p>The header <code><a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.PagingData).insertHeaderItem(androidx.paging.TerminalSeparatorType,kotlin.Any)">item</a></code> is added to a loaded page which marks the end of the data stream in the <code><a href="/reference/kotlin/androidx/paging/LoadType.html#PREPEND">LoadType.PREPEND</a></code> direction by returning null in <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#prevKey">PagingSource.LoadResult.Page.prevKey</a></code>. It will be removed if the first page in the list is dropped, which can happen in the case of loaded pages exceeding <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#maxSize">PagingConfig.maxSize</a></code>.</p>
       <p>Note: This operation is not idempotent, calling it multiple times will continually add more headers to the start of the list, which can be useful if multiple header items are required.</p>
       <div class="devsite-table-wrapper">
         <table class="responsive">
@@ -1719,7 +1719,7 @@ pagingDataStream.map { pagingData -&gt;
             <tr>
               <td><code>generator:&nbsp;<a href="https://guava.dev/releases/18.0/api/docs/com/google/common/util/concurrent/AsyncFunction.html">AsyncFunction</a>&lt;<a href="/reference/kotlin/androidx/paging/AdjacentItems.html">AdjacentItems</a>&lt;T&gt;,&nbsp;R?&gt;</code></td>
               <td>
-                <p><code><a href="https://guava.dev/releases/18.0/api/docs/com/google/common/util/concurrent/AsyncFunction.html">AsyncFunction</a></code> used to generate separator between two <code><a href="/reference/kotlin/androidx/paging/AdjacentItems.html">AdjacentItems</a></code> or the header or footer if either <code><a href="/reference/kotlin/androidx/paging/AdjacentItems.html#before()">AdjacentItems.before</a></code> or <code><a href="/reference/kotlin/androidx/paging/AdjacentItems.html#after()">AdjacentItems.after</a></code> is <code>null</code>.</p>
+                <p><code><a href="https://guava.dev/releases/18.0/api/docs/com/google/common/util/concurrent/AsyncFunction.html">AsyncFunction</a></code> used to generate separator between two <code><a href="/reference/kotlin/androidx/paging/AdjacentItems.html">AdjacentItems</a></code> or the header or footer if either <code><a href="/reference/kotlin/androidx/paging/AdjacentItems.html#before">AdjacentItems.before</a></code> or <code><a href="/reference/kotlin/androidx/paging/AdjacentItems.html#after">AdjacentItems.after</a></code> is <code>null</code>.</p>
               </td>
             </tr>
             <tr>
@@ -2860,14 +2860,14 @@ pagingDataStream.map { pagingData -&gt;
       </div>
     </div>
     <h2>Extension properties</h2>
-    <div class="api-item"><a name="(androidx.paging.Pager).getLiveData()"></a><a name="(androidx.paging.Pager).setLiveData()"></a><a name="-androidx.paging.Pager-.getLiveData--"></a><a name="-androidx.paging.Pager-.setLiveData--"></a>
+    <div class="api-item"><a name="(androidx.paging.Pager).getLiveData()"></a><a name="(androidx.paging.Pager).setLiveData()"></a><a name="-androidx.paging.Pager-.getLiveData--"></a><a name="-androidx.paging.Pager-.setLiveData--"></a><a name="(androidx.paging.Pager).liveData()"></a><a name="livedata"></a>
       <div class="api-name-block">
         <div>
-          <h3 id="(androidx.paging.Pager).liveData()">Pager.liveData</h3>
+          <h3 id="(androidx.paging.Pager).liveData">Pager.liveData</h3>
         </div>
       </div>
-      <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a>&lt;Key,&nbsp;Value&gt;.<a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.Pager).liveData()">liveData</a>:&nbsp;<a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a>&lt;<a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a>&lt;Value&gt;&gt;</pre>
-      <p>A <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> of <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code>, which mirrors the stream provided by <code><a href="/reference/kotlin/androidx/paging/Pager.html#flow()">Pager.flow</a></code>, but exposes it as a <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
+      <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a>&lt;Key,&nbsp;Value&gt;.<a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.paging.Pager).liveData">liveData</a>:&nbsp;<a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a>&lt;<a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a>&lt;Value&gt;&gt;</pre>
+      <p>A <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> of <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code>, which mirrors the stream provided by <code><a href="/reference/kotlin/androidx/paging/Pager.html#flow">Pager.flow</a></code>, but exposes it as a <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
       <p>NOTE: Instances of <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> emitted by this <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> are not re-usable and cannot be submitted multiple times. This is especially relevant because <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> will replays the latest value downstream. To ensure you get a new instance of <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> for each downstream observer, you should use the <code><a href="/reference/kotlin/androidx/paging/package-summary.html#(androidx.lifecycle.LiveData).cachedIn(androidx.lifecycle.Lifecycle)">cachedIn</a></code> operator which multicasts the <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> in a way that returns a new instance of <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> with cached data pre-loaded.</p>
     </div>
 

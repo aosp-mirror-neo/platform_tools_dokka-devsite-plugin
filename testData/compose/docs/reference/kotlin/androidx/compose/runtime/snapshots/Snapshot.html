@@ -14,10 +14,10 @@
       <meta itemprop="property" content="takeNestedSnapshot(kotlin.Function1)">
       <meta itemprop="property" content="unsafeEnter()">
       <meta itemprop="property" content="unsafeLeave(androidx.compose.runtime.snapshots.Snapshot)">
-      <meta itemprop="property" content="id()">
-      <meta itemprop="property" content="readOnly()">
-      <meta itemprop="property" content="root()">
-      <meta itemprop="property" content="PreexistingSnapshotId()">
+      <meta itemprop="property" content="id">
+      <meta itemprop="property" content="readOnly">
+      <meta itemprop="property" content="root">
+      <meta itemprop="property" content="PreexistingSnapshotId">
       <meta itemprop="property" content="global(kotlin.Function0)">
       <meta itemprop="property" content="notifyObjectsInitialized()">
       <meta itemprop="property" content="observe(kotlin.Function1,kotlin.Function1,kotlin.Function0)">
@@ -28,10 +28,10 @@
       <meta itemprop="property" content="takeSnapshot(kotlin.Function1)">
       <meta itemprop="property" content="withMutableSnapshot(kotlin.Function0)">
       <meta itemprop="property" content="withoutReadObservation(kotlin.Function0)">
-      <meta itemprop="property" content="PreexistingSnapshotId()">
-      <meta itemprop="property" content="current()">
-      <meta itemprop="property" content="isApplyObserverNotificationPending()">
-      <meta itemprop="property" content="isInSnapshot()">
+      <meta itemprop="property" content="PreexistingSnapshotId">
+      <meta itemprop="property" content="current">
+      <meta itemprop="property" content="isApplyObserverNotificationPending">
+      <meta itemprop="property" content="isInSnapshot">
       <meta itemprop="property" content="(androidx.compose.runtime.snapshots.Snapshot).asContextElement()">
       <meta itemprop="language" content="KOTLIN">
     </div>
@@ -140,8 +140,8 @@
             <tr>
               <td><code>const <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#PreexistingSnapshotId()">PreexistingSnapshotId</a> = 1</code></div>
-                <p>All new state objects initial state records should be <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#PreexistingSnapshotId()">PreexistingSnapshotId</a></code> which then allows snapshots outside the creating snapshot to access the object with its initial state.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#PreexistingSnapshotId">PreexistingSnapshotId</a> = 1</code></div>
+                <p>All new state objects initial state records should be <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#PreexistingSnapshotId">PreexistingSnapshotId</a></code> which then allows snapshots outside the creating snapshot to access the object with its initial state.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -286,7 +286,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#current()">current</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#current">current</a></code></div>
                 <p>Return the thread's active snapshot.</p>
               </td>
               <td>
@@ -296,7 +296,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#isApplyObserverNotificationPending()">isApplyObserverNotificationPending</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#isApplyObserverNotificationPending">isApplyObserverNotificationPending</a></code></div>
                 <p>Returns whether any threads are currently in the process of notifying observers about changes to the global snapshot.</p>
               </td>
               <td>
@@ -306,7 +306,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#isInSnapshot()">isInSnapshot</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#isInSnapshot">isInSnapshot</a></code></div>
                 <p>Return <code>true</code> if the thread is currently in the context of a snapshot.</p>
               </td>
               <td>
@@ -412,7 +412,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#id()">id</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#id">id</a></code></div>
                 <p>The snapshot id of the snapshot.</p>
               </td>
               <td>
@@ -422,7 +422,7 @@
             <tr>
               <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#readOnly()">readOnly</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#readOnly">readOnly</a></code></div>
                 <p>True if any change to a state object in this snapshot will throw.</p>
               </td>
               <td>
@@ -432,7 +432,7 @@
             <tr>
               <td><code>abstract <a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#root()">root</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#root">root</a></code></div>
                 <p>The root snapshot for this snapshot.</p>
               </td>
               <td>
@@ -475,18 +475,18 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Constants
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getPreexistingSnapshotId()"></a><a name="setPreexistingSnapshotId()"></a><a name="getPreexistingSnapshotId--"></a><a name="setPreexistingSnapshotId--"></a>
+        <div class="api-item"><a name="getPreexistingSnapshotId()"></a><a name="setPreexistingSnapshotId()"></a><a name="getPreexistingSnapshotId--"></a><a name="setPreexistingSnapshotId--"></a><a name="PreexistingSnapshotId()"></a><a name="preexistingsnapshotid"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="PreexistingSnapshotId()">PreexistingSnapshotId</h3>
+              <h3 id="PreexistingSnapshotId">PreexistingSnapshotId</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">const&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#PreexistingSnapshotId()">PreexistingSnapshotId</a> = 1:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
-          <p>All new state objects initial state records should be <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#PreexistingSnapshotId()">PreexistingSnapshotId</a></code> which then allows snapshots outside the creating snapshot to access the object with its initial state.</p>
+          <pre class="api-signature no-pretty-print">const&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#PreexistingSnapshotId">PreexistingSnapshotId</a> = 1:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <p>All new state objects initial state records should be <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#PreexistingSnapshotId">PreexistingSnapshotId</a></code> which then allows snapshots outside the creating snapshot to access the object with its initial state.</p>
         </div>
       </div>
     </devsite-filter >
@@ -851,43 +851,43 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCurrent()"></a><a name="setCurrent()"></a><a name="getCurrent--"></a><a name="setCurrent--"></a>
+        <div class="api-item"><a name="getCurrent()"></a><a name="setCurrent()"></a><a name="getCurrent--"></a><a name="setCurrent--"></a><a name="current()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="current()">current</h3>
+              <h3 id="current">current</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#current()">current</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#current">current</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></pre>
           <p>Return the thread's active snapshot. If no thread snapshot is active then the current global snapshot is used.</p>
         </div>
-        <div class="api-item"><a name="getIsApplyObserverNotificationPending()"></a><a name="setIsApplyObserverNotificationPending()"></a><a name="getIsApplyObserverNotificationPending--"></a><a name="setIsApplyObserverNotificationPending--"></a>
+        <div class="api-item"><a name="getIsApplyObserverNotificationPending()"></a><a name="setIsApplyObserverNotificationPending()"></a><a name="getIsApplyObserverNotificationPending--"></a><a name="setIsApplyObserverNotificationPending--"></a><a name="isApplyObserverNotificationPending()"></a><a name="isapplyobservernotificationpending"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isApplyObserverNotificationPending()">isApplyObserverNotificationPending</h3>
+              <h3 id="isApplyObserverNotificationPending">isApplyObserverNotificationPending</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#isApplyObserverNotificationPending()">isApplyObserverNotificationPending</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#isApplyObserverNotificationPending">isApplyObserverNotificationPending</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Returns whether any threads are currently in the process of notifying observers about changes to the global snapshot.</p>
         </div>
-        <div class="api-item"><a name="getIsInSnapshot()"></a><a name="setIsInSnapshot()"></a><a name="getIsInSnapshot--"></a><a name="setIsInSnapshot--"></a>
+        <div class="api-item"><a name="getIsInSnapshot()"></a><a name="setIsInSnapshot()"></a><a name="getIsInSnapshot--"></a><a name="setIsInSnapshot--"></a><a name="isInSnapshot()"></a><a name="isinsnapshot"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isInSnapshot()">isInSnapshot</h3>
+              <h3 id="isInSnapshot">isInSnapshot</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#isInSnapshot()">isInSnapshot</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#isInSnapshot">isInSnapshot</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Return <code>true</code> if the thread is currently in the context of a snapshot.</p>
         </div>
       </div>
@@ -921,7 +921,7 @@
           </div>
           <pre class="api-signature no-pretty-print">inline&nbsp;fun&nbsp;&lt;T&nbsp;:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a>?&gt; <a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">enter</a>(block:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> T):&nbsp;T</pre>
           <p>Enter the snapshot. In <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">block</a></code> all state objects have the value associated with this snapshot. The value of <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/package-summary.html#currentSnapshot()">currentSnapshot</a></code> will be this snapshot until this <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">block</a></code> returns or a nested call to <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">enter</a></code> is called. When <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">block</a></code> returns, the previous current snapshot is restored if there was one.</p>
-          <p>All changes to state objects inside <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">block</a></code> are isolated to this snapshot and are not visible to other snapshot or as global state. If this is a <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#readOnly()">readOnly</a></code> snapshot, any changes to state objects will throw an <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-state-exception/index.html">IllegalStateException</a></code>.</p>
+          <p>All changes to state objects inside <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">block</a></code> are isolated to this snapshot and are not visible to other snapshot or as global state. If this is a <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#readOnly">readOnly</a></code> snapshot, any changes to state objects will throw an <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-state-exception/index.html">IllegalStateException</a></code>.</p>
           <p>For a <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/MutableSnapshot.html">MutableSnapshot</a></code>, changes made to a snapshot inside <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">block</a></code> can be applied atomically to the global state (or to its parent snapshot if it is a nested snapshot) by calling <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/MutableSnapshot.html#apply()">MutableSnapshot.apply</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -990,7 +990,7 @@
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/runtime/ExperimentalComposeApi.html">ExperimentalComposeApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#unsafeEnter()">unsafeEnter</a>():&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a>?</pre>
           <p>Enter the snapshot, returning the previous <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></code> for leaving this snapshot later using <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#unsafeLeave(androidx.compose.runtime.snapshots.Snapshot)">unsafeLeave</a></code>. Prefer <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">enter</a></code> or <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/package-summary.html#(androidx.compose.runtime.snapshots.Snapshot).asContextElement()">asContextElement</a></code> instead of using <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#unsafeEnter()">unsafeEnter</a></code> directly to prevent mismatched <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#unsafeEnter()">unsafeEnter</a></code>/<code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#unsafeLeave(androidx.compose.runtime.snapshots.Snapshot)">unsafeLeave</a></code> calls.</p>
           <p>After returning all state objects have the value associated with this snapshot. The value of <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/package-summary.html#currentSnapshot()">currentSnapshot</a></code> will be this snapshot until <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#unsafeLeave(androidx.compose.runtime.snapshots.Snapshot)">unsafeLeave</a></code> is called with the returned <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></code> or another call to <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#unsafeEnter()">unsafeEnter</a></code> or <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#enter(kotlin.Function0)">enter</a></code> is made.</p>
-          <p>All changes to state objects until another snapshot is entered or this snapshot is left are isolated to this snapshot and are not visible to other snapshot or as global state. If this is a <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#readOnly()">readOnly</a></code> snapshot, any changes to state objects will throw an <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-state-exception/index.html">IllegalStateException</a></code>.</p>
+          <p>All changes to state objects until another snapshot is entered or this snapshot is left are isolated to this snapshot and are not visible to other snapshot or as global state. If this is a <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#readOnly">readOnly</a></code> snapshot, any changes to state objects will throw an <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-state-exception/index.html">IllegalStateException</a></code>.</p>
           <p>For a <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/MutableSnapshot.html">MutableSnapshot</a></code>, changes made to a snapshot can be applied atomically to the global state (or to its parent snapshot if it is a nested snapshot) by calling <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/MutableSnapshot.html#apply()">MutableSnapshot.apply</a></code>.</p>
         </div>
         <div class="api-item"><a name="unsafeLeave-androidx.compose.runtime.snapshots.Snapshot-"></a><a name="unsafeleave"></a>
@@ -1012,44 +1012,44 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getId()"></a><a name="setId()"></a><a name="getId--"></a><a name="setId--"></a>
+        <div class="api-item"><a name="getId()"></a><a name="setId()"></a><a name="getId--"></a><a name="setId--"></a><a name="id()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="id()">id</h3>
+              <h3 id="id">id</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#id()">id</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#id">id</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>The snapshot id of the snapshot. This is a unique number from a monotonically increasing value for each snapshot taken.</p>
         </div>
-        <div class="api-item"><a name="getReadOnly()"></a><a name="setReadOnly()"></a><a name="getReadOnly--"></a><a name="setReadOnly--"></a>
+        <div class="api-item"><a name="getReadOnly()"></a><a name="setReadOnly()"></a><a name="getReadOnly--"></a><a name="setReadOnly--"></a><a name="readOnly()"></a><a name="readonly"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="readOnly()">readOnly</h3>
+              <h3 id="readOnly">readOnly</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#readOnly()">readOnly</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#readOnly">readOnly</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>True if any change to a state object in this snapshot will throw.</p>
         </div>
-        <div class="api-item"><a name="getRoot()"></a><a name="setRoot()"></a><a name="getRoot--"></a><a name="setRoot--"></a>
+        <div class="api-item"><a name="getRoot()"></a><a name="setRoot()"></a><a name="getRoot--"></a><a name="setRoot--"></a><a name="root()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="root()">root</h3>
+              <h3 id="root">root</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#root()">root</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></pre>
-          <p>The root snapshot for this snapshot. For non-nested snapshots this is always <code>this</code>. For nested snapshot it is the parent's <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#root()">root</a></code>.</p>
+          <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#root">root</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></pre>
+          <p>The root snapshot for this snapshot. For non-nested snapshots this is always <code>this</code>. For nested snapshot it is the parent's <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html#root">root</a></code>.</p>
         </div>
       </div>
     </devsite-filter >

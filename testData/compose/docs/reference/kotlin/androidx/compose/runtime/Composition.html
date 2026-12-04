@@ -10,8 +10,8 @@
       <meta itemprop="path" content="androidx.compose.runtime">
       <meta itemprop="property" content="dispose()">
       <meta itemprop="property" content="setContent(kotlin.Function0)">
-      <meta itemprop="property" content="hasInvalidations()">
-      <meta itemprop="property" content="isDisposed()">
+      <meta itemprop="property" content="hasInvalidations">
+      <meta itemprop="property" content="isDisposed">
       <meta itemprop="property" content="(androidx.compose.runtime.Composition).observe(androidx.compose.runtime.tooling.CompositionObserver)">
       <meta itemprop="language" content="KOTLIN">
     </div>
@@ -128,7 +128,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#hasInvalidations()">hasInvalidations</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#hasInvalidations">hasInvalidations</a></code></div>
                 <p>Returns true if any pending invalidations have been scheduled.</p>
               </td>
               <td>
@@ -138,7 +138,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#isDisposed()">isDisposed</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#isDisposed">isDisposed</a></code></div>
                 <p>True if <code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#dispose()">dispose</a></code> has been called.</p>
               </td>
               <td>
@@ -256,19 +256,19 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getHasInvalidations()"></a><a name="setHasInvalidations()"></a><a name="getHasInvalidations--"></a><a name="setHasInvalidations--"></a>
+        <div class="api-item"><a name="getHasInvalidations()"></a><a name="setHasInvalidations()"></a><a name="getHasInvalidations--"></a><a name="setHasInvalidations--"></a><a name="hasInvalidations()"></a><a name="hasinvalidations"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="hasInvalidations()">hasInvalidations</h3>
+              <h3 id="hasInvalidations">hasInvalidations</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Composition.html#hasInvalidations()">hasInvalidations</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Composition.html#hasInvalidations">hasInvalidations</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Returns true if any pending invalidations have been scheduled. An invalidation is schedule if <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposeScope.html#invalidate()">RecomposeScope.invalidate</a></code> has been called on any composition scopes create for the composition.</p>
-          <p>Modifying <code><a href="/reference/kotlin/androidx/compose/runtime/MutableState.html#value()">MutableState.value</a></code> of a value produced by <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#mutableStateOf(kotlin.Any,androidx.compose.runtime.SnapshotMutationPolicy)">mutableStateOf</a></code> will automatically call <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposeScope.html#invalidate()">RecomposeScope.invalidate</a></code> for any scope that read <code><a href="/reference/kotlin/androidx/compose/runtime/State.html#value()">State.value</a></code> of the mutable state instance during composition.</p>
+          <p>Modifying <code><a href="/reference/kotlin/androidx/compose/runtime/MutableState.html#value">MutableState.value</a></code> of a value produced by <code><a href="/reference/kotlin/androidx/compose/runtime/package-summary.html#mutableStateOf(kotlin.Any,androidx.compose.runtime.SnapshotMutationPolicy)">mutableStateOf</a></code> will automatically call <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposeScope.html#invalidate()">RecomposeScope.invalidate</a></code> for any scope that read <code><a href="/reference/kotlin/androidx/compose/runtime/State.html#value">State.value</a></code> of the mutable state instance during composition.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -293,17 +293,17 @@
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getIsDisposed()"></a><a name="setIsDisposed()"></a><a name="getIsDisposed--"></a><a name="setIsDisposed--"></a>
+        <div class="api-item"><a name="getIsDisposed()"></a><a name="setIsDisposed()"></a><a name="getIsDisposed--"></a><a name="setIsDisposed--"></a><a name="isDisposed()"></a><a name="isdisposed"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isDisposed()">isDisposed</h3>
+              <h3 id="isDisposed">isDisposed</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Composition.html#isDisposed()">isDisposed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Composition.html#isDisposed">isDisposed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>True if <code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#dispose()">dispose</a></code> has been called.</p>
         </div>
       </div>

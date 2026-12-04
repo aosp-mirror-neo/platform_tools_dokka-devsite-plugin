@@ -10,13 +10,13 @@
       <meta itemprop="path" content="androidx.compose.ui.text.style">
       <meta itemprop="property" content="copy(androidx.compose.ui.text.style.LineBreak.Strategy,androidx.compose.ui.text.style.LineBreak.Strictness,androidx.compose.ui.text.style.LineBreak.WordBreak)">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="strategy()">
-      <meta itemprop="property" content="strictness()">
-      <meta itemprop="property" content="wordBreak()">
-      <meta itemprop="property" content="Heading()">
-      <meta itemprop="property" content="Paragraph()">
-      <meta itemprop="property" content="Simple()">
-      <meta itemprop="property" content="Unspecified()">
+      <meta itemprop="property" content="strategy">
+      <meta itemprop="property" content="strictness">
+      <meta itemprop="property" content="wordBreak">
+      <meta itemprop="property" content="Heading">
+      <meta itemprop="property" content="Paragraph">
+      <meta itemprop="property" content="Simple">
+      <meta itemprop="property" content="Unspecified">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -48,7 +48,7 @@
     <hr>
     <p>When soft wrap is enabled and the width of the text exceeds the width of its container, line breaks are inserted in the text to split it over multiple lines.</p>
     <p>There are a number of parameters that affect how the line breaks are inserted. For example, the breaking algorithm can be changed to one with improved readability at the cost of speed. Another example is the strictness, which in some languages determines which symbols can appear at the start of a line.</p>
-    <p><code>LineBreak</code> represents a configuration for line breaking, offering several presets for different use cases: <code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Simple()">Simple</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Heading()">Heading</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Paragraph()">Paragraph</a></code>.</p>
+    <p><code>LineBreak</code> represents a configuration for line breaking, offering several presets for different use cases: <code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Simple">Simple</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Heading">Heading</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Paragraph">Paragraph</a></code>.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.material.Text
 import androidx.compose.ui.text.TextStyle
@@ -150,7 +150,7 @@ Text(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Heading()">Heading</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Heading">Heading</a></code></div>
                 <p>Looser breaking rules, suitable for short text such as titles or narrow newspaper columns.</p>
               </td>
               <td>
@@ -162,7 +162,7 @@ Text(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Paragraph()">Paragraph</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Paragraph">Paragraph</a></code></div>
                 <p>Slower, higher quality line breaking for improved readability.</p>
               </td>
               <td>
@@ -174,7 +174,7 @@ Text(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Simple()">Simple</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Simple">Simple</a></code></div>
                 <p>Basic, fast line breaking.</p>
               </td>
               <td>
@@ -186,7 +186,7 @@ Text(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Unspecified()">Unspecified</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Unspecified">Unspecified</a></code></div>
                 <p>This represents an unset value, a usual replacement for &quot;null&quot; when a primitive value is desired.</p>
               </td>
               <td>
@@ -278,7 +278,7 @@ Text(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.Strategy.html">LineBreak.Strategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#strategy()">strategy</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#strategy">strategy</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -287,7 +287,7 @@ Text(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.Strictness.html">LineBreak.Strictness</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#strictness()">strictness</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#strictness">strictness</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -296,7 +296,7 @@ Text(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.WordBreak.html">LineBreak.WordBreak</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#wordBreak()">wordBreak</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#wordBreak">wordBreak</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -310,10 +310,10 @@ Text(
       <div class="list">
         <h2 data-title="platform-Common/All, platform-Android/JVM">Public companion properties
           <!--platform-Common/All, platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getHeading()"></a><a name="setHeading()"></a><a name="getHeading--"></a><a name="setHeading--"></a>
+        <div class="api-item"><a name="getHeading()"></a><a name="setHeading()"></a><a name="getHeading--"></a><a name="setHeading--"></a><a name="Heading()"></a><a name="heading"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Heading()">Heading</h3>
+              <h3 id="Heading">Heading</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -321,13 +321,13 @@ Text(
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Heading()">Heading</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></pre>
-          <p>Looser breaking rules, suitable for short text such as titles or narrow newspaper columns. For longer lines of text, use <code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Paragraph()">Paragraph</a></code> for improved readability.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Heading">Heading</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></pre>
+          <p>Looser breaking rules, suitable for short text such as titles or narrow newspaper columns. For longer lines of text, use <code><a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Paragraph">Paragraph</a></code> for improved readability.</p>
         </div>
-        <div class="api-item"><a name="getParagraph()"></a><a name="setParagraph()"></a><a name="getParagraph--"></a><a name="setParagraph--"></a>
+        <div class="api-item"><a name="getParagraph()"></a><a name="setParagraph()"></a><a name="getParagraph--"></a><a name="setParagraph--"></a><a name="Paragraph()"></a><a name="paragraph"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Paragraph()">Paragraph</h3>
+              <h3 id="Paragraph">Paragraph</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -335,13 +335,13 @@ Text(
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Paragraph()">Paragraph</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Paragraph">Paragraph</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></pre>
           <p>Slower, higher quality line breaking for improved readability. Suitable for larger amounts of text.</p>
         </div>
-        <div class="api-item"><a name="getSimple()"></a><a name="setSimple()"></a><a name="getSimple--"></a><a name="setSimple--"></a>
+        <div class="api-item"><a name="getSimple()"></a><a name="setSimple()"></a><a name="getSimple--"></a><a name="setSimple--"></a><a name="Simple()"></a><a name="simple"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Simple()">Simple</h3>
+              <h3 id="Simple">Simple</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -349,13 +349,13 @@ Text(
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Simple()">Simple</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Simple">Simple</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></pre>
           <p>Basic, fast line breaking. Ideal for text input fields, as it will cause minimal text reflow when editing.</p>
         </div>
-        <div class="api-item"><a name="getUnspecified()"></a><a name="setUnspecified()"></a><a name="getUnspecified--"></a><a name="setUnspecified--"></a>
+        <div class="api-item"><a name="getUnspecified()"></a><a name="setUnspecified()"></a><a name="getUnspecified--"></a><a name="setUnspecified--"></a><a name="Unspecified()"></a><a name="unspecified"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Unspecified()">Unspecified</h3>
+              <h3 id="Unspecified">Unspecified</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -363,7 +363,7 @@ Text(
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Unspecified()">Unspecified</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#Unspecified">Unspecified</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html">LineBreak</a></pre>
           <p>This represents an unset value, a usual replacement for &quot;null&quot; when a primitive value is desired.</p>
         </div>
       </div>
@@ -454,41 +454,41 @@ Text(
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getStrategy()"></a><a name="setStrategy()"></a><a name="getStrategy--"></a><a name="setStrategy--"></a>
+        <div class="api-item"><a name="getStrategy()"></a><a name="setStrategy()"></a><a name="getStrategy--"></a><a name="setStrategy--"></a><a name="strategy()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="strategy()">strategy</h3>
+              <h3 id="strategy">strategy</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#strategy()">strategy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.Strategy.html">LineBreak.Strategy</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#strategy">strategy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.Strategy.html">LineBreak.Strategy</a></pre>
         </div>
-        <div class="api-item"><a name="getStrictness()"></a><a name="setStrictness()"></a><a name="getStrictness--"></a><a name="setStrictness--"></a>
+        <div class="api-item"><a name="getStrictness()"></a><a name="setStrictness()"></a><a name="getStrictness--"></a><a name="setStrictness--"></a><a name="strictness()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="strictness()">strictness</h3>
+              <h3 id="strictness">strictness</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#strictness()">strictness</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.Strictness.html">LineBreak.Strictness</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#strictness">strictness</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.Strictness.html">LineBreak.Strictness</a></pre>
         </div>
-        <div class="api-item"><a name="getWordBreak()"></a><a name="setWordBreak()"></a><a name="getWordBreak--"></a><a name="setWordBreak--"></a>
+        <div class="api-item"><a name="getWordBreak()"></a><a name="setWordBreak()"></a><a name="getWordBreak--"></a><a name="setWordBreak--"></a><a name="wordBreak()"></a><a name="wordbreak"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="wordBreak()">wordBreak</h3>
+              <h3 id="wordBreak">wordBreak</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#wordBreak()">wordBreak</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.WordBreak.html">LineBreak.WordBreak</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.html#wordBreak">wordBreak</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/style/LineBreak.WordBreak.html">LineBreak.WordBreak</a></pre>
         </div>
       </div>
     </devsite-filter >

@@ -18,14 +18,14 @@
       <meta itemprop="property" content="removeWeakLoadStateListener(kotlin.Function2)">
       <meta itemprop="property" content="retry()">
       <meta itemprop="property" content="snapshot()">
-      <meta itemprop="property" content="config()">
-      <meta itemprop="property" content="dataSource()">
-      <meta itemprop="property" content="isDetached()">
-      <meta itemprop="property" content="isImmutable()">
-      <meta itemprop="property" content="lastKey()">
-      <meta itemprop="property" content="loadedCount()">
-      <meta itemprop="property" content="positionOffset()">
-      <meta itemprop="property" content="size()">
+      <meta itemprop="property" content="config">
+      <meta itemprop="property" content="dataSource">
+      <meta itemprop="property" content="isDetached">
+      <meta itemprop="property" content="isImmutable">
+      <meta itemprop="property" content="lastKey">
+      <meta itemprop="property" content="loadedCount">
+      <meta itemprop="property" content="positionOffset">
+      <meta itemprop="property" content="size">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -106,7 +106,7 @@
     <p>Placeholders are enabled by default, but can be disabled in two ways. They are disabled if the <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> does not count its data set in its initial load, or if <code>false</code> is passed to <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Builder.html#setEnablePlaceholders(kotlin.Boolean)">PagedList.Config.Builder.setEnablePlaceholders</a></code> when building a <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.html">PagedList.Config</a></code>.</p>
     <h3>Mutability and Snapshots</h3>
     <p>A <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> is <em>mutable</em> while loading, or ready to load from its <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code>. As loads succeed, a mutable <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> will be updated via Runnables on the main thread. You can listen to these updates with a <code><a href="/reference/kotlin/androidx/paging/PagedList.Callback.html">PagedList.Callback</a></code>. (Note that androidx.paging .PagedListAdapter will listen to these to signal RecyclerView about the updates/changes).</p>
-    <p>If a <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> attempts to load from an invalid <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code>, it will <code><a href="/reference/kotlin/androidx/paging/PagedList.html#detach()">detach</a></code> from the <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code>, meaning that it will no longer attempt to load data. It will return true from <code><a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable()">isImmutable</a></code>, and a new <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> / <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> pair must be created to load further data.</p>
+    <p>If a <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> attempts to load from an invalid <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code>, it will <code><a href="/reference/kotlin/androidx/paging/PagedList.html#detach()">detach</a></code> from the <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code>, meaning that it will no longer attempt to load data. It will return true from <code><a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable">isImmutable</a></code>, and a new <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> / <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> pair must be created to load further data.</p>
     <p>See <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> and <code><a href="/reference/kotlin/androidx/paging/LivePagedListBuilder.html">androidx.paging.LivePagedListBuilder</a></code> for how new <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code>s are created to represent changed data.</p>
     <p>A <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> snapshot is simply an immutable shallow copy of the current state of the <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> as a <code>List</code>. It will reference the same inner items, and contain the same <code>null</code> placeholders, if present.</p>
     <div class="devsite-table-wrapper">
@@ -276,56 +276,56 @@
           <tr>
             <td><code><a href="/reference/kotlin/androidx/paging/PagedList.Config.html">PagedList.Config</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#config()">config</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#config">config</a></code></div>
               <p><strong>This property is deprecated.</strong> PagedList is deprecated and has been replaced by PagingData</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="/reference/kotlin/androidx/paging/DataSource.html">DataSource</a>&lt;*,&nbsp;T&gt;</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#dataSource()">dataSource</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#dataSource">dataSource</a></code></div>
               <p><strong>This property is deprecated.</strong> DataSource is deprecated and has been replaced by PagingSource.</p>
             </td>
           </tr>
           <tr>
             <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#isDetached()">isDetached</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#isDetached">isDetached</a></code></div>
               <p><strong>This property is deprecated.</strong> PagedList is deprecated and has been replaced by PagingData</p>
             </td>
           </tr>
           <tr>
             <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable()">isImmutable</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable">isImmutable</a></code></div>
               <p><strong>This property is deprecated.</strong> PagedList is deprecated and has been replaced by PagingData</p>
             </td>
           </tr>
           <tr>
             <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a>?</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#lastKey()">lastKey</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#lastKey">lastKey</a></code></div>
               <p><strong>This property is deprecated.</strong> PagedList is deprecated and has been replaced by PagingData</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#loadedCount()">loadedCount</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#loadedCount">loadedCount</a></code></div>
               <p><strong>This property is deprecated.</strong> PagedList is deprecated and has been replaced by PagingData</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#positionOffset()">positionOffset</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#positionOffset">positionOffset</a></code></div>
               <p><strong>This property is deprecated.</strong> PagedList is deprecated and has been replaced by PagingData</p>
             </td>
           </tr>
           <tr>
             <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#size()">size</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagedList.html#size">size</a></code></div>
               <p><strong>This property is deprecated.</strong> PagedList is deprecated and has been replaced by PagingData</p>
             </td>
           </tr>
@@ -950,7 +950,7 @@
               <tr>
                 <td><code>index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                 <td>
-                  <p>Index in the loaded item list. Must be >= 0, and <<code><a href="/reference/kotlin/androidx/paging/PagedList.html#size()">size</a></code></p>
+                  <p>Index in the loaded item list. Must be >= 0, and <<code><a href="/reference/kotlin/androidx/paging/PagedList.html#size">size</a></code></p>
                 </td>
               </tr>
             </tbody>
@@ -990,7 +990,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.html#size()">size</a></code></td>
+                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.html#size">size</a></code></td>
                 <td></td>
               </tr>
             </tbody>
@@ -1193,7 +1193,7 @@
         <pre class="api-signature no-pretty-print">fun&nbsp;<span><del><a href="/reference/kotlin/androidx/paging/PagedList.html#snapshot()">snapshot</a></del></span>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;T&gt;</pre>
         <aside class="caution"><strong>This function is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Returns an immutable snapshot of the <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> in its current state.</p>
-        <p>If this <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> <code><a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable()">is immutable</a></code> due to its <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> being invalid, it will be returned.</p>
+        <p>If this <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> <code><a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable">is immutable</a></code> due to its <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> being invalid, it will be returned.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1219,13 +1219,13 @@
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getConfig()"></a><a name="setConfig()"></a><a name="getConfig--"></a><a name="setConfig--"></a>
+      <div class="api-item"><a name="getConfig()"></a><a name="setConfig()"></a><a name="getConfig--"></a><a name="setConfig--"></a><a name="config()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="config()">config</h3>
+            <h3 id="config">config</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#config()">config</a>:&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.Config.html">PagedList.Config</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#config">config</a>:&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.Config.html">PagedList.Config</a></pre>
         <aside class="caution"><strong>This property is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Return the Config used to construct this PagedList.</p>
         <div class="devsite-table-wrapper">
@@ -1250,13 +1250,13 @@
           </table>
         </div>
       </div>
-      <div class="api-item"><a name="getDataSource()"></a><a name="setDataSource()"></a><a name="getDataSource--"></a><a name="setDataSource--"></a>
+      <div class="api-item"><a name="getDataSource()"></a><a name="setDataSource()"></a><a name="getDataSource--"></a><a name="setDataSource--"></a><a name="dataSource()"></a><a name="datasource"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="dataSource()">dataSource</h3>
+            <h3 id="dataSource">dataSource</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#dataSource()">dataSource</a>:&nbsp;<a href="/reference/kotlin/androidx/paging/DataSource.html">DataSource</a>&lt;*,&nbsp;T&gt;</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#dataSource">dataSource</a>:&nbsp;<a href="/reference/kotlin/androidx/paging/DataSource.html">DataSource</a>&lt;*,&nbsp;T&gt;</pre>
         <aside class="caution"><strong>This property is deprecated.</strong><br>DataSource is deprecated and has been replaced by PagingSource. PagedList offers indirect ways of controlling fetch ('loadAround()', 'retry()') so that you should not need to access the DataSource/PagingSource.</aside>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -1280,16 +1280,16 @@
           </table>
         </div>
       </div>
-      <div class="api-item"><a name="getIsDetached()"></a><a name="setIsDetached()"></a><a name="getIsDetached--"></a><a name="setIsDetached--"></a>
+      <div class="api-item"><a name="getIsDetached()"></a><a name="setIsDetached()"></a><a name="getIsDetached--"></a><a name="setIsDetached--"></a><a name="isDetached()"></a><a name="isdetached"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="isDetached()">isDetached</h3>
+            <h3 id="isDetached">isDetached</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#isDetached()">isDetached</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+        <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#isDetached">isDetached</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
         <aside class="caution"><strong>This property is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>True if the <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> has detached the <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> it was loading from, and will no longer load new data.</p>
-        <p>A detached list is <code><a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable()">immutable</a></code>.</p>
+        <p>A detached list is <code><a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable">immutable</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1312,17 +1312,17 @@
           </table>
         </div>
       </div>
-      <div class="api-item"><a name="getIsImmutable()"></a><a name="setIsImmutable()"></a><a name="getIsImmutable--"></a><a name="setIsImmutable--"></a>
+      <div class="api-item"><a name="getIsImmutable()"></a><a name="setIsImmutable()"></a><a name="getIsImmutable--"></a><a name="setIsImmutable--"></a><a name="isImmutable()"></a><a name="isimmutable"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="isImmutable()">isImmutable</h3>
+            <h3 id="isImmutable">isImmutable</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable()">isImmutable</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#isImmutable">isImmutable</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
         <aside class="caution"><strong>This property is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Returns whether the list is immutable.</p>
         <p>Immutable lists may not become mutable again, and may safely be accessed from any thread.</p>
-        <p>In the future, this method may return true when a PagedList has completed loading from its <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code>. Currently, it is equivalent to <code><a href="/reference/kotlin/androidx/paging/PagedList.html#isDetached()">isDetached</a></code>.</p>
+        <p>In the future, this method may return true when a PagedList has completed loading from its <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code>. Currently, it is equivalent to <code><a href="/reference/kotlin/androidx/paging/PagedList.html#isDetached">isDetached</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1345,13 +1345,13 @@
           </table>
         </div>
       </div>
-      <div class="api-item"><a name="getLastKey()"></a><a name="setLastKey()"></a><a name="getLastKey--"></a><a name="setLastKey--"></a>
+      <div class="api-item"><a name="getLastKey()"></a><a name="setLastKey()"></a><a name="getLastKey--"></a><a name="setLastKey--"></a><a name="lastKey()"></a><a name="lastkey"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="lastKey()">lastKey</h3>
+            <h3 id="lastKey">lastKey</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#lastKey()">lastKey</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a>?</pre>
+        <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#lastKey">lastKey</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a>?</pre>
         <aside class="caution"><strong>This property is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Return the key for the position passed most recently to <code><a href="/reference/kotlin/androidx/paging/PagedList.html#loadAround(kotlin.Int)">loadAround</a></code>.</p>
         <p>When a PagedList is invalidated, you can pass the key returned by this function to initialize the next PagedList. This ensures (depending on load times) that the next PagedList that arrives will have data that overlaps. If you use androidx.paging.LivePagedListBuilder, it will do this for you.</p>
@@ -1377,17 +1377,17 @@
           </table>
         </div>
       </div>
-      <div class="api-item"><a name="getLoadedCount()"></a><a name="setLoadedCount()"></a><a name="getLoadedCount--"></a><a name="setLoadedCount--"></a>
+      <div class="api-item"><a name="getLoadedCount()"></a><a name="setLoadedCount()"></a><a name="getLoadedCount--"></a><a name="setLoadedCount--"></a><a name="loadedCount()"></a><a name="loadedcount"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="loadedCount()">loadedCount</h3>
+            <h3 id="loadedCount">loadedCount</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#loadedCount()">loadedCount</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#loadedCount">loadedCount</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         <aside class="caution"><strong>This property is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Returns the number of items loaded in the <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code>.</p>
-        <p>Unlike <code><a href="/reference/kotlin/androidx/paging/PagedList.html#size()">size</a></code> this counts only loaded items, not placeholders.</p>
-        <p>If placeholders are <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.html#enablePlaceholders()">disabled</a></code>, this method is equivalent to <code><a href="/reference/kotlin/androidx/paging/PagedList.html#size()">size</a></code>.</p>
+        <p>Unlike <code><a href="/reference/kotlin/androidx/paging/PagedList.html#size">size</a></code> this counts only loaded items, not placeholders.</p>
+        <p>If placeholders are <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.html#enablePlaceholders">disabled</a></code>, this method is equivalent to <code><a href="/reference/kotlin/androidx/paging/PagedList.html#size">size</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1422,35 +1422,35 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.html#size()">size</a></code></td>
+                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.html#size">size</a></code></td>
                 <td></td>
               </tr>
             </tbody>
           </table>
         </div>
       </div>
-      <div class="api-item"><a name="getPositionOffset()"></a><a name="setPositionOffset()"></a><a name="getPositionOffset--"></a><a name="setPositionOffset--"></a>
+      <div class="api-item"><a name="getPositionOffset()"></a><a name="setPositionOffset()"></a><a name="getPositionOffset--"></a><a name="setPositionOffset--"></a><a name="positionOffset()"></a><a name="positionoffset"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="positionOffset()">positionOffset</h3>
+            <h3 id="positionOffset">positionOffset</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#positionOffset()">positionOffset</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#positionOffset">positionOffset</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         <aside class="caution"><strong>This property is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Position offset of the data in the list.</p>
         <p>If the PagingSource backing this PagedList is counted, the item returned from <code>get(i)</code> has a position in the original data set of <code>i + getPositionOffset()</code>.</p>
         <p>If placeholders are enabled, this value is always <code>0</code>, since <code>get(i)</code> will return either the data in its original index, or null if it is not loaded.</p>
       </div>
-      <div class="api-item"><a name="getSize()"></a><a name="setSize()"></a><a name="getSize--"></a><a name="setSize--"></a>
+      <div class="api-item"><a name="getSize()"></a><a name="setSize()"></a><a name="getSize--"></a><a name="setSize--"></a><a name="size()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="size()">size</h3>
+            <h3 id="size">size</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#size()">size</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagedList.html#size">size</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         <aside class="caution"><strong>This property is deprecated.</strong><br>PagedList is deprecated and has been replaced by PagingData</aside>
         <p>Size of the list, including any placeholders (not-yet-loaded null padding).</p>
-        <p>To get the number of loaded items, not counting placeholders, use <code><a href="/reference/kotlin/androidx/paging/PagedList.html#loadedCount()">loadedCount</a></code>.</p>
+        <p>To get the number of loaded items, not counting placeholders, use <code><a href="/reference/kotlin/androidx/paging/PagedList.html#loadedCount">loadedCount</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1464,7 +1464,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.html#loadedCount()">loadedCount</a></code></td>
+                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.html#loadedCount">loadedCount</a></code></td>
                 <td></td>
               </tr>
             </tbody>

@@ -21,9 +21,9 @@
       <meta itemprop="property" content="recordModificationsOf(kotlin.collections.Set)">
       <meta itemprop="property" content="recordReadOf(kotlin.Any)">
       <meta itemprop="property" content="recordWriteOf(kotlin.Any)">
-      <meta itemprop="property" content="hasPendingChanges()">
-      <meta itemprop="property" content="isComposing()">
-      <meta itemprop="property" content="(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext()">
+      <meta itemprop="property" content="hasPendingChanges">
+      <meta itemprop="property" content="isComposing">
+      <meta itemprop="property" content="(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -174,7 +174,7 @@
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#prepareCompose(kotlin.Function0)">prepareCompose</a>(block:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)</code></div>
-                <p>Execute <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#prepareCompose(kotlin.Function0)">block</a></code> with <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#isComposing()">isComposing</a></code> set temporarily to <code>true</code>.</p>
+                <p>Execute <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#prepareCompose(kotlin.Function0)">block</a></code> with <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#isComposing">isComposing</a></code> set temporarily to <code>true</code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -241,7 +241,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#hasPendingChanges()">hasPendingChanges</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#hasPendingChanges">hasPendingChanges</a></code></div>
                 <p>True after <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#composeContent(kotlin.Function0)">composeContent</a></code> or <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#recompose()">recompose</a></code> has been called and <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#applyChanges()">applyChanges</a></code> is expected as the next call.</p>
               </td>
               <td>
@@ -251,7 +251,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#isComposing()">isComposing</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#isComposing">isComposing</a></code></div>
                 <p>True if the composition is actively compositing such as when actively in a call to <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#composeContent(kotlin.Function0)">composeContent</a></code> or <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#recompose()">recompose</a></code>.</p>
               </td>
               <td>
@@ -279,7 +279,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code></td>
               <td>
-                <div><code>@<a href="/reference/kotlin/androidx/compose/runtime/ExperimentalComposeApi.html">ExperimentalComposeApi</a><br><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html">ControlledComposition</a>.<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext()">recomposeCoroutineContext</a></code></div>
+                <div><code>@<a href="/reference/kotlin/androidx/compose/runtime/ExperimentalComposeApi.html">ExperimentalComposeApi</a><br><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html">ControlledComposition</a>.<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext">recomposeCoroutineContext</a></code></div>
                 <p>The <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> that should be used to perform concurrent recompositions of this <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html">ControlledComposition</a></code> when used in an environment supporting concurrent composition.</p>
               </td>
               <td>
@@ -360,7 +360,7 @@
                       <tr>
                         <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#hasInvalidations()">hasInvalidations</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#hasInvalidations">hasInvalidations</a></code></div>
                           <p>Returns true if any pending invalidations have been scheduled.</p>
                         </td>
                         <td>
@@ -370,7 +370,7 @@
                       <tr>
                         <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#isDisposed()">isDisposed</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#isDisposed">isDisposed</a></code></div>
                           <p>True if <code><a href="/reference/kotlin/androidx/compose/runtime/Composition.html#dispose()">dispose</a></code> has been called.</p>
                         </td>
                         <td>
@@ -526,7 +526,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#prepareCompose(kotlin.Function0)">prepareCompose</a>(block:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Execute <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#prepareCompose(kotlin.Function0)">block</a></code> with <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#isComposing()">isComposing</a></code> set temporarily to <code>true</code>. This allows treating invalidations reported during <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#prepareCompose(kotlin.Function0)">prepareCompose</a></code> as if they happened while composing to avoid double invalidations when propagating changes from a parent composition while before composing the child composition.</p>
+          <p>Execute <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#prepareCompose(kotlin.Function0)">block</a></code> with <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#isComposing">isComposing</a></code> set temporarily to <code>true</code>. This allows treating invalidations reported during <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#prepareCompose(kotlin.Function0)">prepareCompose</a></code> as if they happened while composing to avoid double invalidations when propagating changes from a parent composition while before composing the child composition.</p>
         </div>
         <div class="api-item"><a name="recompose--"></a><a name="recompose"></a>
           <div class="api-name-block">
@@ -649,30 +649,30 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getHasPendingChanges()"></a><a name="setHasPendingChanges()"></a><a name="getHasPendingChanges--"></a><a name="setHasPendingChanges--"></a>
+        <div class="api-item"><a name="getHasPendingChanges()"></a><a name="setHasPendingChanges()"></a><a name="getHasPendingChanges--"></a><a name="setHasPendingChanges--"></a><a name="hasPendingChanges()"></a><a name="haspendingchanges"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="hasPendingChanges()">hasPendingChanges</h3>
+              <h3 id="hasPendingChanges">hasPendingChanges</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#hasPendingChanges()">hasPendingChanges</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#hasPendingChanges">hasPendingChanges</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>True after <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#composeContent(kotlin.Function0)">composeContent</a></code> or <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#recompose()">recompose</a></code> has been called and <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#applyChanges()">applyChanges</a></code> is expected as the next call. An exception will be throw in <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#composeContent(kotlin.Function0)">composeContent</a></code> or <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#recompose()">recompose</a></code> is called while there are pending from the previous composition pending to be applied.</p>
         </div>
-        <div class="api-item"><a name="getIsComposing()"></a><a name="setIsComposing()"></a><a name="getIsComposing--"></a><a name="setIsComposing--"></a>
+        <div class="api-item"><a name="getIsComposing()"></a><a name="setIsComposing()"></a><a name="getIsComposing--"></a><a name="setIsComposing--"></a><a name="isComposing()"></a><a name="iscomposing"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isComposing()">isComposing</h3>
+              <h3 id="isComposing">isComposing</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#isComposing()">isComposing</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#isComposing">isComposing</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>True if the composition is actively compositing such as when actively in a call to <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#composeContent(kotlin.Function0)">composeContent</a></code> or <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#recompose()">recompose</a></code>.</p>
         </div>
       </div>
@@ -681,17 +681,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Extension properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="(androidx.compose.runtime.ControlledComposition).getRecomposeCoroutineContext()"></a><a name="(androidx.compose.runtime.ControlledComposition).setRecomposeCoroutineContext()"></a><a name="-androidx.compose.runtime.ControlledComposition-.getRecomposeCoroutineContext--"></a><a name="-androidx.compose.runtime.ControlledComposition-.setRecomposeCoroutineContext--"></a>
+        <div class="api-item"><a name="(androidx.compose.runtime.ControlledComposition).getRecomposeCoroutineContext()"></a><a name="(androidx.compose.runtime.ControlledComposition).setRecomposeCoroutineContext()"></a><a name="-androidx.compose.runtime.ControlledComposition-.getRecomposeCoroutineContext--"></a><a name="-androidx.compose.runtime.ControlledComposition-.setRecomposeCoroutineContext--"></a><a name="(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext()"></a><a name="recomposecoroutinecontext"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext()">ControlledComposition.recomposeCoroutineContext</h3>
+              <h3 id="(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext">ControlledComposition.recomposeCoroutineContext</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/runtime/ExperimentalComposeApi.html">ExperimentalComposeApi</a><br>val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html">ControlledComposition</a>.<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext()">recomposeCoroutineContext</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></pre>
+          <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/runtime/ExperimentalComposeApi.html">ExperimentalComposeApi</a><br>val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html">ControlledComposition</a>.<a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html#(androidx.compose.runtime.ControlledComposition).recomposeCoroutineContext">recomposeCoroutineContext</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></pre>
           <p>The <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> that should be used to perform concurrent recompositions of this <code><a href="/reference/kotlin/androidx/compose/runtime/ControlledComposition.html">ControlledComposition</a></code> when used in an environment supporting concurrent composition.</p>
           <p>See <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runRecomposeConcurrentlyAndApplyChanges(kotlin.coroutines.CoroutineContext)">Recomposer.runRecomposeConcurrentlyAndApplyChanges</a></code> as an example of configuring such an environment.</p>
         </div>

@@ -11,9 +11,9 @@
       <meta itemprop="property" content="equals(kotlin.Any)">
       <meta itemprop="property" content="hashCode()">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="points()">
-      <meta itemprop="property" content="type()">
-      <meta itemprop="property" content="weight()">
+      <meta itemprop="property" content="points">
+      <meta itemprop="property" content="type">
+      <meta itemprop="property" content="weight">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -44,8 +44,8 @@
     </devsite-filter >
     <hr>
     <p>A path segment represents a curve (line, cubic, quadratic or conic) or a command inside a fully formed <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html">Path</a></code> object.</p>
-    <p>A segment is identified by a <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html">type</a></code> which in turns defines how many <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#points()">points</a></code> are available (from 0 to 4 points, each point is represented by 2 floats) and whether the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#weight()">weight</a></code> is meaningful. Please refer to the documentation of each <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html">type</a></code> for more information.</p>
-    <p>A segment with the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Move">Move</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Close">Close</a></code> is usually represented by the singletons <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#DoneSegment()">DoneSegment</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#CloseSegment()">CloseSegment</a></code> respectively.</p>
+    <p>A segment is identified by a <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html">type</a></code> which in turns defines how many <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#points">points</a></code> are available (from 0 to 4 points, each point is represented by 2 floats) and whether the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#weight">weight</a></code> is meaningful. Please refer to the documentation of each <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html">type</a></code> for more information.</p>
+    <p>A segment with the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Move">Move</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Close">Close</a></code> is usually represented by the singletons <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#DoneSegment">DoneSegment</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#CloseSegment">CloseSegment</a></code> respectively.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -130,8 +130,8 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float-array/index.html">FloatArray</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#points()">points</a></code></div>
-                <p>An array of points (2 floats per point) describing this segment, whose                   size depends on <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type()">type</a></code>.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#points">points</a></code></div>
+                <p>An array of points (2 floats per point) describing this segment, whose                   size depends on <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type">type</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -140,7 +140,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html">PathSegment.Type</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type()">type</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type">type</a></code></div>
                 <p>The type that identifies this segment and defines the number of points.</p>
               </td>
               <td>
@@ -150,8 +150,8 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#weight()">weight</a></code></div>
-                <p>Conic weight, only valid if <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type()">type</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Conic">Type.Conic</a></code>.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#weight">weight</a></code></div>
+                <p>Conic weight, only valid if <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type">type</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Conic">Type.Conic</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -207,44 +207,44 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getPoints()"></a><a name="setPoints()"></a><a name="getPoints--"></a><a name="setPoints--"></a>
+        <div class="api-item"><a name="getPoints()"></a><a name="setPoints()"></a><a name="getPoints--"></a><a name="setPoints--"></a><a name="points()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="points()">points</h3>
+              <h3 id="points">points</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#points()">points</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float-array/index.html">FloatArray</a></pre>
-          <p>An array of points (2 floats per point) describing this segment, whose                   size depends on <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type()">type</a></code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#points">points</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float-array/index.html">FloatArray</a></pre>
+          <p>An array of points (2 floats per point) describing this segment, whose                   size depends on <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type">type</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getType()"></a><a name="setType()"></a><a name="getType--"></a><a name="setType--"></a>
+        <div class="api-item"><a name="getType()"></a><a name="setType()"></a><a name="getType--"></a><a name="setType--"></a><a name="type()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="type()">type</h3>
+              <h3 id="type">type</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type()">type</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html">PathSegment.Type</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type">type</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html">PathSegment.Type</a></pre>
           <p>The type that identifies this segment and defines the number of points.</p>
         </div>
-        <div class="api-item"><a name="getWeight()"></a><a name="setWeight()"></a><a name="getWeight--"></a><a name="setWeight--"></a>
+        <div class="api-item"><a name="getWeight()"></a><a name="setWeight()"></a><a name="getWeight--"></a><a name="setWeight--"></a><a name="weight()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="weight()">weight</h3>
+              <h3 id="weight">weight</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#weight()">weight</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
-          <p>Conic weight, only valid if <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type()">type</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Conic">Type.Conic</a></code>. See <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Conic">Type.Conic</a></code>                   for more information.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#weight">weight</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <p>Conic weight, only valid if <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.html#type">type</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Conic">Type.Conic</a></code>. See <code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathSegment.Type.html#Conic">Type.Conic</a></code>                   for more information.</p>
         </div>
       </div>
     </devsite-filter >

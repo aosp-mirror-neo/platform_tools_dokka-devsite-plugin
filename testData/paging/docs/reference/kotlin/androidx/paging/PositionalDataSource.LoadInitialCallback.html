@@ -156,7 +156,7 @@
           <pre class="prettyprint">PagingSource&lt;Int, T&gt;</pre>
         </aside>
         <p>Called to pass initial load state from a DataSource without total count, when placeholders aren't requested.</p>
-        <p><b>Note:</b> This method can only be called when placeholders are disabled (i.e., <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.LoadInitialParams.html#placeholdersEnabled()">LoadInitialParams.placeholdersEnabled</a></code> is <code>false</code>).</p>
+        <p><b>Note:</b> This method can only be called when placeholders are disabled (i.e., <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.LoadInitialParams.html#placeholdersEnabled">LoadInitialParams.placeholdersEnabled</a></code> is <code>false</code>).</p>
         <p>Call this method from <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.html#loadInitial(androidx.paging.PositionalDataSource.LoadInitialParams)">loadInitial</a></code> function to return data, if position is known but total size is not. If placeholders are requested, call the three parameter variant: <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.LoadInitialCallback.html#onResult(kotlin.collections.List,kotlin.Int)">onResult</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -197,7 +197,7 @@
           <pre class="prettyprint">PagingSource&lt;Int, T&gt;</pre>
         </aside>
         <p>Called to pass initial load state from a DataSource.</p>
-        <p>Call this method from <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.html#loadInitial(androidx.paging.PositionalDataSource.LoadInitialParams)">loadInitial</a></code> function to return data, and inform how many placeholders should be shown before and after. If counting is cheap compute (for example, if a network load returns the information regardless), it's recommended to pass the total size to the totalCount parameter. If placeholders are not requested (when <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.LoadInitialParams.html#placeholdersEnabled()">LoadInitialParams.placeholdersEnabled</a></code> is false), you can instead call <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.LoadInitialCallback.html#onResult(kotlin.collections.List,kotlin.Int,kotlin.Int)">onResult</a></code>.</p>
+        <p>Call this method from <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.html#loadInitial(androidx.paging.PositionalDataSource.LoadInitialParams)">loadInitial</a></code> function to return data, and inform how many placeholders should be shown before and after. If counting is cheap compute (for example, if a network load returns the information regardless), it's recommended to pass the total size to the totalCount parameter. If placeholders are not requested (when <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.LoadInitialParams.html#placeholdersEnabled">LoadInitialParams.placeholdersEnabled</a></code> is false), you can instead call <code><a href="/reference/kotlin/androidx/paging/PositionalDataSource.LoadInitialCallback.html#onResult(kotlin.collections.List,kotlin.Int,kotlin.Int)">onResult</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>

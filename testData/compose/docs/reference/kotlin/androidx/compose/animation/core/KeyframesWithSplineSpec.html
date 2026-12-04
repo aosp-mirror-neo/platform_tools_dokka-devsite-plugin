@@ -9,7 +9,7 @@
       <meta itemprop="name" content="KeyframesWithSplineSpec">
       <meta itemprop="path" content="androidx.compose.animation.core">
       <meta itemprop="property" content="vectorize(androidx.compose.animation.core.TwoWayConverter)">
-      <meta itemprop="property" content="config()">
+      <meta itemprop="property" content="config">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -39,7 +39,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p><code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html">KeyframesWithSplineSpec</a></code> creates a keyframe based <code><a href="/reference/kotlin/androidx/compose/animation/core/DurationBasedAnimationSpec.html">DurationBasedAnimationSpec</a></code> using the Monotone cubic Hermite spline to interpolate between the values in <code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#config()">config</a></code>.</p>
+    <p><code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html">KeyframesWithSplineSpec</a></code> creates a keyframe based <code><a href="/reference/kotlin/androidx/compose/animation/core/DurationBasedAnimationSpec.html">DurationBasedAnimationSpec</a></code> using the Monotone cubic Hermite spline to interpolate between the values in <code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#config">config</a></code>.</p>
     <p><code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html">KeyframesWithSplineSpec</a></code> is best used with 2D values such as <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code>. For example:</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.keyframesWithSpline
@@ -51,7 +51,7 @@ keyframesWithSpline {
     Offset(500f, 100f) at 100
     Offset(400f, 50f) at 150
 }</pre>
-    <p>You may however, provide a <code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#periodicBias()">periodicBias</a></code> value (between 0f and 1f) to make a periodic spline. Periodic splines adjust the initial and final velocity to be the same. This is useful to create smooth repeatable animations. Such as an infinite pulsating animation:</p>
+    <p>You may however, provide a <code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#periodicBias">periodicBias</a></code> value (between 0f and 1f) to make a periodic spline. Periodic splines adjust the initial and final velocity to be the same. This is useful to create smooth repeatable animations. Such as an infinite pulsating animation:</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
@@ -99,7 +99,7 @@ Image(
         .graphicsLayer { this.alpha = alpha },
     colorFilter = ColorFilter.tint(Color.Red)
 )</pre>
-    <p>The <code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#periodicBias()">periodicBias</a></code> value (from 0.0 to 1.0) indicates how much of the original starting and final velocity are modified to achieve periodicity:</p>
+    <p>The <code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#periodicBias">periodicBias</a></code> value (from 0.0 to 1.0) indicates how much of the original starting and final velocity are modified to achieve periodicity:</p>
     <ul>
       <li>
         <p>0f: Modifies only the starting velocity to match the final velocity</p>
@@ -253,7 +253,7 @@ keyframesWithSpline {
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.KeyframesWithSplineSpecConfig.html">KeyframesWithSplineSpec.KeyframesWithSplineSpecConfig</a>&lt;T&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#config()">config</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#config">config</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -366,17 +366,17 @@ keyframesWithSpline {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getConfig()"></a><a name="setConfig()"></a><a name="getConfig--"></a><a name="setConfig--"></a>
+        <div class="api-item"><a name="getConfig()"></a><a name="setConfig()"></a><a name="getConfig--"></a><a name="setConfig--"></a><a name="config()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="config()">config</h3>
+              <h3 id="config">config</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#config()">config</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.KeyframesWithSplineSpecConfig.html">KeyframesWithSplineSpec.KeyframesWithSplineSpecConfig</a>&lt;T&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.html#config">config</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/KeyframesWithSplineSpec.KeyframesWithSplineSpecConfig.html">KeyframesWithSplineSpec.KeyframesWithSplineSpecConfig</a>&lt;T&gt;</pre>
         </div>
       </div>
     </devsite-filter >

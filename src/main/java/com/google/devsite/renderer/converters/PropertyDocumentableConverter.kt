@@ -36,6 +36,7 @@ import com.google.devsite.components.table.KmpTableRowSummaryItem
 import com.google.devsite.components.table.TableRowSummaryItem
 import com.google.devsite.renderer.Language
 import com.google.devsite.renderer.impl.paths.FilePathProvider
+import java.util.Locale
 import org.jetbrains.dokka.model.Annotations
 import org.jetbrains.dokka.model.Annotations.Annotation
 import org.jetbrains.dokka.model.DProperty
@@ -281,7 +282,6 @@ internal class PropertyDocumentableConverter(
             }
         return DefaultPropertySignature(
             PropertySignature.Params(
-                // TODO(b/168136770): figure out path for default anchors
                 name = pathProvider.linkForReference(dri),
                 receiver =
                     when (displayLanguage) {
@@ -297,16 +297,23 @@ internal class PropertyDocumentableConverter(
     private fun DProperty.generateAnchors(): LinkedHashSet<String> {
         val callable = dri.callable!!
 
-        val getterCallable = callable.copy(name = "get${callable.name.capitalize()}")
-        val setterCallable = callable.copy(name = "set${callable.name.capitalize()}")
+        val getterCallable =
+            callable.copy(name = "get${callable.name.capitalize()}", isProperty = false)
+        val setterCallable =
+            callable.copy(name = "set${callable.name.capitalize()}", isProperty = false)
 
         return linkedSetOf(
-            // TODO(b/168136770): figure out path for default anchors
             callable.anchor(),
             getterCallable.anchor(),
             setterCallable.anchor(),
-            getterCallable.anchor(open = "-", close = "-"),
-            setterCallable.anchor(open = "-", close = "-"),
+            getterCallable.anchor(openOverride = "-", closeOverride = "-"),
+            setterCallable.anchor(openOverride = "-", closeOverride = "-"),
+            // An anchor with parens at the end used to be the id (b/267318661), maintain it to not
+            // break existing links.
+            callable.anchor(openOverride = "(", closeOverride = ")"),
+            // An all-lowercase anchor is used in android platform docs generated with legacy dokka.
+            // Include for consistency with dokka's `ExternalDocumentationLink.androidX()`.
+            callable.name.lowercase(Locale.getDefault()),
         )
     }
 

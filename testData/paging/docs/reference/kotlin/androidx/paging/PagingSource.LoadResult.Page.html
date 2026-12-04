@@ -10,13 +10,13 @@
       <meta itemprop="path" content="androidx.paging">
       <meta itemprop="property" content="iterator()">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="data()">
-      <meta itemprop="property" content="itemsAfter()">
-      <meta itemprop="property" content="itemsBefore()">
-      <meta itemprop="property" content="nextKey()">
-      <meta itemprop="property" content="prevKey()">
-      <meta itemprop="property" content="COUNT_UNDEFINED()">
-      <meta itemprop="property" content="COUNT_UNDEFINED()">
+      <meta itemprop="property" content="data">
+      <meta itemprop="property" content="itemsAfter">
+      <meta itemprop="property" content="itemsBefore">
+      <meta itemprop="property" content="nextKey">
+      <meta itemprop="property" content="prevKey">
+      <meta itemprop="property" content="COUNT_UNDEFINED">
+      <meta itemprop="property" content="COUNT_UNDEFINED">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -56,7 +56,7 @@
     </div>
     <hr>
     <p>Success result object for <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#load(androidx.paging.PagingSource.LoadParams)">PagingSource.load</a></code>.</p>
-    <p>As a convenience, iterating on this object will iterate through its loaded <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#data()">data</a></code>.</p>
+    <p>As a convenience, iterating on this object will iterate through its loaded <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#data">data</a></code>.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.paging.PagingSource
 import androidx.paging.PagingSource.LoadResult
@@ -115,7 +115,7 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
           <tr>
             <td><code>const <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#COUNT_UNDEFINED()">COUNT_UNDEFINED</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#COUNT_UNDEFINED">COUNT_UNDEFINED</a></code></div>
             </td>
           </tr>
         </tbody>
@@ -189,35 +189,35 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;Value&gt;</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#data()">data</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#data">data</a></code></div>
               <p>Loaded data</p>
             </td>
           </tr>
           <tr>
             <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsAfter()">itemsAfter</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsAfter">itemsAfter</a></code></div>
               <p>Count of items after the loaded data.</p>
             </td>
           </tr>
           <tr>
             <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsBefore()">itemsBefore</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsBefore">itemsBefore</a></code></div>
               <p>Count of items before the loaded data.</p>
             </td>
           </tr>
           <tr>
             <td><code>Key?</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#nextKey()">nextKey</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#nextKey">nextKey</a></code></div>
               <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html">Key</a></code> for next page if more data can be loaded in that direction, <code>null</code> otherwise.</p>
             </td>
           </tr>
           <tr>
             <td><code>Key?</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#prevKey()">prevKey</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#prevKey">prevKey</a></code></div>
               <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html">Key</a></code> for previous page if more data can be loaded in that direction, <code>null</code> otherwise.</p>
             </td>
           </tr>
@@ -263,13 +263,13 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
     </div>
     <div class="list">
       <h2>Constants</h2>
-      <div class="api-item"><a name="getCOUNT_UNDEFINED()"></a><a name="setCOUNT_UNDEFINED()"></a><a name="getCOUNT_UNDEFINED--"></a><a name="setCOUNT_UNDEFINED--"></a>
+      <div class="api-item"><a name="getCOUNT_UNDEFINED()"></a><a name="setCOUNT_UNDEFINED()"></a><a name="getCOUNT_UNDEFINED--"></a><a name="setCOUNT_UNDEFINED--"></a><a name="COUNT_UNDEFINED()"></a><a name="count_undefined"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="COUNT_UNDEFINED()">COUNT_UNDEFINED</h3>
+            <h3 id="COUNT_UNDEFINED">COUNT_UNDEFINED</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">const&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#COUNT_UNDEFINED()">COUNT_UNDEFINED</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">const&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#COUNT_UNDEFINED">COUNT_UNDEFINED</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
       </div>
     </div>
     <div class="list">
@@ -356,13 +356,13 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
               <tr>
                 <td><code>itemsBefore:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = COUNT_UNDEFINED</code></td>
                 <td>
-                  <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#jumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
+                  <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
                 </td>
               </tr>
               <tr>
                 <td><code>itemsAfter:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = COUNT_UNDEFINED</code></td>
                 <td>
-                  <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#jumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
+                  <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
                 </td>
               </tr>
             </tbody>
@@ -391,49 +391,49 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getData()"></a><a name="setData()"></a><a name="getData--"></a><a name="setData--"></a>
+      <div class="api-item"><a name="getData()"></a><a name="setData()"></a><a name="getData--"></a><a name="setData--"></a><a name="data()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="data()">data</h3>
+            <h3 id="data">data</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#data()">data</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;Value&gt;</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#data">data</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;Value&gt;</pre>
         <p>Loaded data</p>
       </div>
-      <div class="api-item"><a name="getItemsAfter()"></a><a name="setItemsAfter()"></a><a name="getItemsAfter--"></a><a name="setItemsAfter--"></a>
+      <div class="api-item"><a name="getItemsAfter()"></a><a name="setItemsAfter()"></a><a name="getItemsAfter--"></a><a name="setItemsAfter--"></a><a name="itemsAfter()"></a><a name="itemsafter"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="itemsAfter()">itemsAfter</h3>
+            <h3 id="itemsAfter">itemsAfter</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsAfter()">itemsAfter</a>:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
-        <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#jumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsAfter">itemsAfter</a>:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
       </div>
-      <div class="api-item"><a name="getItemsBefore()"></a><a name="setItemsBefore()"></a><a name="getItemsBefore--"></a><a name="setItemsBefore--"></a>
+      <div class="api-item"><a name="getItemsBefore()"></a><a name="setItemsBefore()"></a><a name="getItemsBefore--"></a><a name="setItemsBefore--"></a><a name="itemsBefore()"></a><a name="itemsbefore"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="itemsBefore()">itemsBefore</h3>
+            <h3 id="itemsBefore">itemsBefore</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsBefore()">itemsBefore</a>:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
-        <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#jumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsBefore">itemsBefore</a>:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
       </div>
-      <div class="api-item"><a name="getNextKey()"></a><a name="setNextKey()"></a><a name="getNextKey--"></a><a name="setNextKey--"></a>
+      <div class="api-item"><a name="getNextKey()"></a><a name="setNextKey()"></a><a name="getNextKey--"></a><a name="setNextKey--"></a><a name="nextKey()"></a><a name="nextkey"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="nextKey()">nextKey</h3>
+            <h3 id="nextKey">nextKey</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#nextKey()">nextKey</a>:&nbsp;Key?</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#nextKey">nextKey</a>:&nbsp;Key?</pre>
         <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html">Key</a></code> for next page if more data can be loaded in that direction, <code>null</code> otherwise.</p>
       </div>
-      <div class="api-item"><a name="getPrevKey()"></a><a name="setPrevKey()"></a><a name="getPrevKey--"></a><a name="setPrevKey--"></a>
+      <div class="api-item"><a name="getPrevKey()"></a><a name="setPrevKey()"></a><a name="getPrevKey--"></a><a name="setPrevKey--"></a><a name="prevKey()"></a><a name="prevkey"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="prevKey()">prevKey</h3>
+            <h3 id="prevKey">prevKey</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#prevKey()">prevKey</a>:&nbsp;Key?</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#prevKey">prevKey</a>:&nbsp;Key?</pre>
         <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html">Key</a></code> for previous page if more data can be loaded in that direction, <code>null</code> otherwise.</p>
       </div>
     </div>

@@ -9,9 +9,9 @@
       <meta itemprop="name" content="PointMode">
       <meta itemprop="path" content="androidx.compose.ui.graphics">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="Lines()">
-      <meta itemprop="property" content="Points()">
-      <meta itemprop="property" content="Polygon()">
+      <meta itemprop="property" content="Lines">
+      <meta itemprop="property" content="Points">
+      <meta itemprop="property" content="Polygon">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -60,7 +60,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Lines()">Lines</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Lines">Lines</a></code></div>
                 <p>Draw each sequence of two points as a line segment.</p>
               </td>
               <td>
@@ -70,7 +70,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Points()">Points</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Points">Points</a></code></div>
                 <p>Draw each point separately.</p>
               </td>
               <td>
@@ -80,7 +80,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Polygon()">Polygon</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Polygon">Polygon</a></code></div>
                 <p>Draw the entire sequence of point as one line.</p>
               </td>
               <td>
@@ -122,49 +122,49 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getLines()"></a><a name="setLines()"></a><a name="getLines--"></a><a name="setLines--"></a>
+        <div class="api-item"><a name="getLines()"></a><a name="setLines()"></a><a name="getLines--"></a><a name="setLines--"></a><a name="Lines()"></a><a name="lines"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Lines()">Lines</h3>
+              <h3 id="Lines">Lines</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Lines()">Lines</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Lines">Lines</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></pre>
           <p>Draw each sequence of two points as a line segment.</p>
           <p>If the number of points is odd, then the last point is ignored.</p>
-          <p>The lines are stroked as described by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> (ignoring <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>).</p>
+          <p>The lines are stroked as described by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> (ignoring <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>).</p>
         </div>
-        <div class="api-item"><a name="getPoints()"></a><a name="setPoints()"></a><a name="getPoints--"></a><a name="setPoints--"></a>
+        <div class="api-item"><a name="getPoints()"></a><a name="setPoints()"></a><a name="getPoints--"></a><a name="setPoints--"></a><a name="Points()"></a><a name="points"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Points()">Points</h3>
+              <h3 id="Points">Points</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Points()">Points</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Points">Points</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></pre>
           <p>Draw each point separately.</p>
-          <p>If the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#strokeCap()">Paint.strokeCap</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/StrokeCap.html#Round()">StrokeCap.Round</a></code>, then each point is drawn as a circle with the diameter of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#strokeWidth()">Paint.strokeWidth</a></code>, filled as described by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> (ignoring <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>).</p>
-          <p>Otherwise, each point is drawn as an axis-aligned square with sides of length <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#strokeWidth()">Paint.strokeWidth</a></code>, filled as described by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> (ignoring <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>).</p>
+          <p>If the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#strokeCap">Paint.strokeCap</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/StrokeCap.html#Round">StrokeCap.Round</a></code>, then each point is drawn as a circle with the diameter of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#strokeWidth">Paint.strokeWidth</a></code>, filled as described by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> (ignoring <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>).</p>
+          <p>Otherwise, each point is drawn as an axis-aligned square with sides of length <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#strokeWidth">Paint.strokeWidth</a></code>, filled as described by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> (ignoring <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>).</p>
         </div>
-        <div class="api-item"><a name="getPolygon()"></a><a name="setPolygon()"></a><a name="getPolygon--"></a><a name="setPolygon--"></a>
+        <div class="api-item"><a name="getPolygon()"></a><a name="setPolygon()"></a><a name="getPolygon--"></a><a name="setPolygon--"></a><a name="Polygon()"></a><a name="polygon"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Polygon()">Polygon</h3>
+              <h3 id="Polygon">Polygon</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Polygon()">Polygon</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html#Polygon">Polygon</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PointMode.html">PointMode</a></pre>
           <p>Draw the entire sequence of point as one line.</p>
-          <p>The lines are stroked as described by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> (ignoring <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>).</p>
+          <p>The lines are stroked as described by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> (ignoring <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>).</p>
         </div>
       </div>
     </devsite-filter >

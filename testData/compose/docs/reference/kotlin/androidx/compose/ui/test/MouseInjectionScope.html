@@ -18,7 +18,7 @@
       <meta itemprop="property" content="scroll(kotlin.Float,androidx.compose.ui.test.ScrollWheel)">
       <meta itemprop="property" content="updatePointerBy(androidx.compose.ui.geometry.Offset)">
       <meta itemprop="property" content="updatePointerTo(androidx.compose.ui.geometry.Offset)">
-      <meta itemprop="property" content="currentPosition()">
+      <meta itemprop="property" content="currentPosition">
       <meta itemprop="property" content="(androidx.compose.ui.test.MouseInjectionScope).animateAlong(kotlin.Function1,kotlin.Long)">
       <meta itemprop="property" content="(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">
       <meta itemprop="property" content="(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">
@@ -61,7 +61,7 @@
     <p>The receiver scope of the mouse input injection lambda from <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMouseInput(kotlin.Function1)">performMouseInput</a></code>.</p>
     <p>The functions in <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a></code> can roughly be divided into two groups: full gestures and individual mouse events. The individual mouse events are: <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#press(androidx.compose.ui.test.MouseButton)">press</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#moveTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">moveTo</a></code> and friends, <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#release(androidx.compose.ui.test.MouseButton)">release</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#cancel(kotlin.Long)">cancel</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#scroll(kotlin.Float,androidx.compose.ui.test.ScrollWheel)">scroll</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#advanceEventTime(kotlin.Long)">advanceEventTime</a></code>. Full gestures are all the other functions, like <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">MouseInjectionScope.click</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">MouseInjectionScope.doubleClick</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">MouseInjectionScope.animateTo</a></code>, etc. These are built on top of the individual events and serve as a good example on how you can build your own full gesture functions.</p>
     <p>A mouse move event can be sent with <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#moveTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">moveTo</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#moveBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">moveBy</a></code>. The mouse position can be updated with <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#updatePointerTo(androidx.compose.ui.geometry.Offset)">updatePointerTo</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#updatePointerBy(androidx.compose.ui.geometry.Offset)">updatePointerBy</a></code>, which will not send an event and only update the position internally. This can be useful if you want to send an event that is not a move event with a location other then the current location, but without sending a preceding move event. Use <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#press(androidx.compose.ui.test.MouseButton)">press</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#release(androidx.compose.ui.test.MouseButton)">release</a></code> to send button pressed and button released events. This will also send all other necessary events that keep the stream of mouse events consistent with actual mouse input, such as a hover exit event. A <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#cancel(kotlin.Long)">cancel</a></code> event can be sent at any time when at least one button is pressed. Use <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#scroll(kotlin.Float,androidx.compose.ui.test.ScrollWheel)">scroll</a></code> to send a mouse scroll event.</p>
-    <p>The entire event injection state is shared between all <code>perform.*Input</code> methods, meaning you can continue an unfinished mouse gesture in a subsequent invocation of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMouseInput(kotlin.Function1)">performMouseInput</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMultiModalInput(kotlin.Function1)">performMultiModalInput</a></code>. Note however that while the mouse's position is retained across invocation of <code>perform.*Input</code> methods, it is always manipulated in the current node's local coordinate system. That means that two subsequent invocations of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMouseInput(kotlin.Function1)">performMouseInput</a></code> on different nodes will report a different <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">currentPosition</a></code>, even though it is actually the same position on the screen.</p>
+    <p>The entire event injection state is shared between all <code>perform.*Input</code> methods, meaning you can continue an unfinished mouse gesture in a subsequent invocation of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMouseInput(kotlin.Function1)">performMouseInput</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMultiModalInput(kotlin.Function1)">performMultiModalInput</a></code>. Note however that while the mouse's position is retained across invocation of <code>perform.*Input</code> methods, it is always manipulated in the current node's local coordinate system. That means that two subsequent invocations of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMouseInput(kotlin.Function1)">performMouseInput</a></code> on different nodes will report a different <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">currentPosition</a></code>, even though it is actually the same position on the screen.</p>
     <p>All events sent by these methods are batched together and sent as a whole after <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.SemanticsNodeInteraction).performMouseInput(kotlin.Function1)">performMouseInput</a></code> has executed its code block.</p>
     <p>Example of performing a mouse click:</p>
     <pre class="prettyprint lang-kotlin">
@@ -248,7 +248,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">currentPosition</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">currentPosition</a></code></div>
                 <p>Returns the current position of the mouse.</p>
               </td>
               <td>
@@ -287,7 +287,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code>@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">animateBy</a>(delta:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;durationMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a>)</code></div>
-                <p>Move the mouse from the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">current position</a></code> by the given <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">delta</a></code>, sending a stream of move events to get an animated path of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">durationMillis</a></code> milliseconds.</p>
+                <p>Move the mouse from the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">current position</a></code> by the given <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">delta</a></code>, sending a stream of move events to get an animated path of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">durationMillis</a></code> milliseconds.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -297,7 +297,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code>@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">animateTo</a>(position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;durationMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a>)</code></div>
-                <p>Move the mouse from the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">current position</a></code> to the given <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">position</a></code>, sending a stream of move events to get an animated path of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">durationMillis</a></code> milliseconds.</p>
+                <p>Move the mouse from the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">current position</a></code> to the given <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">position</a></code>, sending a stream of move events to get an animated path of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">durationMillis</a></code> milliseconds.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -307,7 +307,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code>@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">click</a>(position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a>)</code></div>
-                <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>.</p>
+                <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -317,7 +317,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code>@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">doubleClick</a>(position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a>)</code></div>
-                <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to double-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>.</p>
+                <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to double-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -337,7 +337,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code>@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">longClick</a>(position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a>)</code></div>
-                <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to long-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>.</p>
+                <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to long-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -347,7 +347,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code>@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">rightClick</a>(position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>)</code></div>
-                <p>Secondary-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>.</p>
+                <p>Secondary-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -367,7 +367,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code>@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">tripleClick</a>(position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a>)</code></div>
-                <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to triple-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>.</p>
+                <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to triple-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -611,7 +611,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html#density()">density</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html#density">density</a></code></div>
                           <p>The logical density of the display.</p>
                         </td>
                         <td>
@@ -638,7 +638,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/unit/FontScaling.html#fontScale()">fontScale</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/unit/FontScaling.html#fontScale">fontScale</a></code></div>
                           <p>Current user preference for the scaling factor for fonts.</p>
                         </td>
                         <td>
@@ -665,7 +665,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#bottom()">bottom</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#bottom">bottom</a></code></div>
                           <p>The y-coordinate for the bottom of the node we're interacting with in px, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -675,7 +675,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#bottomCenter()">bottomCenter</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#bottomCenter">bottomCenter</a></code></div>
                           <p>The center of the bottom edge of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -685,7 +685,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#bottomLeft()">bottomLeft</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#bottomLeft">bottomLeft</a></code></div>
                           <p>The bottom left corner of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -695,7 +695,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#bottomRight()">bottomRight</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#bottomRight">bottomRight</a></code></div>
                           <p>The bottom right corner of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -705,7 +705,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center()">center</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center">center</a></code></div>
                           <p>The center of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -715,7 +715,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#centerLeft()">centerLeft</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#centerLeft">centerLeft</a></code></div>
                           <p>The center of the left edge of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -725,7 +725,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#centerRight()">centerRight</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#centerRight">centerRight</a></code></div>
                           <p>The center of the right edge of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -735,7 +735,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#centerX()">centerX</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#centerX">centerX</a></code></div>
                           <p>The x-coordinate for the center of the node we're interacting with in px, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -745,7 +745,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#centerY()">centerY</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#centerY">centerY</a></code></div>
                           <p>The y-coordinate for the center of the node we're interacting with in px, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -755,7 +755,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis()">eventPeriodMillis</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis">eventPeriodMillis</a></code></div>
                           <p>The default time between two successive events.</p>
                         </td>
                         <td>
@@ -765,7 +765,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#height()">height</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#height">height</a></code></div>
                           <p>The height of the node in px.</p>
                         </td>
                         <td>
@@ -775,7 +775,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#left()">left</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#left">left</a></code></div>
                           <p>The x-coordinate for the left edge of the node we're interacting with in px, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -785,7 +785,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#right()">right</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#right">right</a></code></div>
                           <p>The x-coordinate for the right edge of the node we're interacting with in px, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -795,7 +795,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#top()">top</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#top">top</a></code></div>
                           <p>The y-coordinate for the bottom of the node we're interacting with in px, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -805,7 +805,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#topCenter()">topCenter</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#topCenter">topCenter</a></code></div>
                           <p>The center of the top edge of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -815,7 +815,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#topLeft()">topLeft</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#topLeft">topLeft</a></code></div>
                           <p>The top left corner of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -825,7 +825,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#topRight()">topRight</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#topRight">topRight</a></code></div>
                           <p>The top right corner of the node we're interacting with, in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
                         </td>
                         <td>
@@ -835,7 +835,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewConfiguration.html">ViewConfiguration</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#viewConfiguration()">viewConfiguration</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#viewConfiguration">viewConfiguration</a></code></div>
                           <p>The <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewConfiguration.html">ViewConfiguration</a></code> in use by the <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html">SemanticsNode</a></code> from the <code><a href="/reference/kotlin/androidx/compose/ui/test/SemanticsNodeInteraction.html">SemanticsNodeInteraction</a></code> on which the input injection method is called.</p>
                         </td>
                         <td>
@@ -845,7 +845,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/IntSize.html">IntSize</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#visibleSize()">visibleSize</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#visibleSize">visibleSize</a></code></div>
                           <p>The size of the visible part of the node we're interacting with in px, i.e. its clipped bounds.</p>
                         </td>
                         <td>
@@ -855,7 +855,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#width()">width</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#width">width</a></code></div>
                           <p>The width of the node in px.</p>
                         </td>
                         <td>
@@ -902,7 +902,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                 <tr>
                   <td><code>delayMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = eventPeriodMillis</code></td>
                   <td>
-                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis()">eventPeriodMillis</a></code> by default.</p>
+                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis">eventPeriodMillis</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>
@@ -939,13 +939,13 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                 <tr>
                   <td><code>position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = currentPosition</code></td>
                   <td>
-                    <p>The new position of the mouse, in the node's local coordinate system. <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">currentPosition</a></code> by default.</p>
+                    <p>The new position of the mouse, in the node's local coordinate system. <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">currentPosition</a></code> by default.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>delayMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = eventPeriodMillis</code></td>
                   <td>
-                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis()">eventPeriodMillis</a></code> by default.</p>
+                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis">eventPeriodMillis</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>
@@ -982,13 +982,13 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                 <tr>
                   <td><code>position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = currentPosition</code></td>
                   <td>
-                    <p>The new position of the mouse, in the node's local coordinate system <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">currentPosition</a></code> by default.</p>
+                    <p>The new position of the mouse, in the node's local coordinate system <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">currentPosition</a></code> by default.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>delayMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = eventPeriodMillis</code></td>
                   <td>
-                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis()">eventPeriodMillis</a></code> by default.</p>
+                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis">eventPeriodMillis</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1029,7 +1029,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                 <tr>
                   <td><code>delayMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = eventPeriodMillis</code></td>
                   <td>
-                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis()">eventPeriodMillis</a></code> by default.</p>
+                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis">eventPeriodMillis</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1070,7 +1070,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                 <tr>
                   <td><code>delayMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = eventPeriodMillis</code></td>
                   <td>
-                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis()">eventPeriodMillis</a></code> by default.</p>
+                    <p>The time between the last sent event and this event. <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#eventPeriodMillis">eventPeriodMillis</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1201,7 +1201,7 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
                 <tr>
                   <td><code>scrollWheel:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ScrollWheel.html">ScrollWheel</a> = ScrollWheel.Vertical</code></td>
                   <td>
-                    <p>Which scroll wheel to rotate. Can be either <code><a href="/reference/kotlin/androidx/compose/ui/test/ScrollWheel.html#Vertical()">ScrollWheel.Vertical</a></code> (the default) or <code><a href="/reference/kotlin/androidx/compose/ui/test/ScrollWheel.html#Horizontal()">ScrollWheel.Horizontal</a></code>.</p>
+                    <p>Which scroll wheel to rotate. Can be either <code><a href="/reference/kotlin/androidx/compose/ui/test/ScrollWheel.html#Vertical">ScrollWheel.Vertical</a></code> (the default) or <code><a href="/reference/kotlin/androidx/compose/ui/test/ScrollWheel.html#Horizontal">ScrollWheel.Horizontal</a></code>.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1282,17 +1282,17 @@ composeTestRule.onNodeWithTag(&quot;verticalScrollable&quot;)
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCurrentPosition()"></a><a name="setCurrentPosition()"></a><a name="getCurrentPosition--"></a><a name="setCurrentPosition--"></a>
+        <div class="api-item"><a name="getCurrentPosition()"></a><a name="setCurrentPosition()"></a><a name="getCurrentPosition--"></a><a name="setCurrentPosition--"></a><a name="currentPosition()"></a><a name="currentposition"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="currentPosition()">currentPosition</h3>
+              <h3 id="currentPosition">currentPosition</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">currentPosition</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">currentPosition</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
           <p>Returns the current position of the mouse. The position is returned in the local coordinate system of the node with which we're interacting. (0, 0) is the top left corner of the node. If none of the move or updatePointer methods have been used yet, the mouse's position will be (0, 0) in the Compose host's coordinate system, which will be <code>-[topLeft]</code> in the node's local coordinate system.</p>
         </div>
       </div>
@@ -1371,7 +1371,7 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">animateBy</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;delta:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;durationMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = DefaultMouseGestureDurationMillis<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Move the mouse from the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">current position</a></code> by the given <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">delta</a></code>, sending a stream of move events to get an animated path of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">durationMillis</a></code> milliseconds.</p>
+          <p>Move the mouse from the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">current position</a></code> by the given <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">delta</a></code>, sending a stream of move events to get an animated path of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateBy(androidx.compose.ui.geometry.Offset,kotlin.Long)">durationMillis</a></code> milliseconds.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1411,7 +1411,7 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">animateTo</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;durationMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = DefaultMouseGestureDurationMillis<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Move the mouse from the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition()">current position</a></code> to the given <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">position</a></code>, sending a stream of move events to get an animated path of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">durationMillis</a></code> milliseconds. <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#moveTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">Move</a></code> the mouse to the desired start position if you want to start from a different position. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
+          <p>Move the mouse from the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#currentPosition">current position</a></code> to the given <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">position</a></code>, sending a stream of move events to get an animated path of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">durationMillis</a></code> milliseconds. <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#moveTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">Move</a></code> the mouse to the desired start position if you want to start from a different position. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).animateTo(androidx.compose.ui.geometry.Offset,kotlin.Long)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
           <p>Example of moving the mouse along a line:</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.ui.test.animateTo
@@ -1467,7 +1467,7 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">click</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center,<br>&nbsp;&nbsp;&nbsp;&nbsp;button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node. The default <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> is the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> button. There is a small 60ms delay between the press and release events to have a realistic simulation.</p>
+          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node. The default <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).click(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> is the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> button. There is a small 60ms delay between the press and release events to have a realistic simulation.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1483,13 +1483,13 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
                 <tr>
                   <td><code>position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center</code></td>
                   <td>
-                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center()">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>, clicks on the current mouse position.</p>
+                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>, clicks on the current mouse position.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary</code></td>
                   <td>
-                    <p>The button to click with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> by default.</p>
+                    <p>The button to click with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1507,7 +1507,7 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">doubleClick</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center,<br>&nbsp;&nbsp;&nbsp;&nbsp;button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to double-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node. The default <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> is the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> button.</p>
+          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to double-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node. The default <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).doubleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> is the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> button.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1523,13 +1523,13 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
                 <tr>
                   <td><code>position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center</code></td>
                   <td>
-                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center()">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>, clicks on the current mouse position.</p>
+                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>, clicks on the current mouse position.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary</code></td>
                   <td>
-                    <p>The button to click with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> by default.</p>
+                    <p>The button to click with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1575,7 +1575,7 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
                 <tr>
                   <td><code>button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary</code></td>
                   <td>
-                    <p>The button to drag with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> by default.</p>
+                    <p>The button to drag with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> by default.</p>
                   </td>
                 </tr>
                 <tr>
@@ -1599,7 +1599,7 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">longClick</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center,<br>&nbsp;&nbsp;&nbsp;&nbsp;button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to long-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node. The default <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> is the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> button.</p>
+          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to long-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node. The default <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).longClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> is the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> button.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1615,13 +1615,13 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
                 <tr>
                   <td><code>position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center</code></td>
                   <td>
-                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center()">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>, clicks on the current mouse position.</p>
+                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>, clicks on the current mouse position.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary</code></td>
                   <td>
-                    <p>The button to click with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> by default.</p>
+                    <p>The button to click with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1639,7 +1639,7 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">rightClick</a>(position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Secondary-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>. While the secondary mouse button is not necessarily the right mouse button (e.g. on left-handed mice), this method is still called <code>rightClick</code> for it's widespread use. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
+          <p>Secondary-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>. While the secondary mouse button is not necessarily the right mouse button (e.g. on left-handed mice), this method is still called <code>rightClick</code> for it's widespread use. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).rightClick(androidx.compose.ui.geometry.Offset)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1655,7 +1655,7 @@ composeTestRule.onNodeWithTag(&quot;myComponent&quot;)
                 <tr>
                   <td><code>position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center</code></td>
                   <td>
-                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center()">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>, clicks on the current mouse position.</p>
+                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>, clicks on the current mouse position.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1718,7 +1718,7 @@ composeTestRule.onNodeWithTag(&quot;horizontalScrollable&quot;)
                 <tr>
                   <td><code>scrollWheel:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ScrollWheel.html">ScrollWheel</a> = ScrollWheel.Vertical</code></td>
                   <td>
-                    <p>Which scroll wheel will be rotated. By default <code><a href="/reference/kotlin/androidx/compose/ui/test/ScrollWheel.html#Vertical()">ScrollWheel.Vertical</a></code>.</p>
+                    <p>Which scroll wheel will be rotated. By default <code><a href="/reference/kotlin/androidx/compose/ui/test/ScrollWheel.html#Vertical">ScrollWheel.Vertical</a></code>.</p>
                   </td>
                 </tr>
               </tbody>
@@ -1755,7 +1755,7 @@ composeTestRule.onNodeWithTag(&quot;horizontalScrollable&quot;)
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/test/ExperimentalTestApi.html">ExperimentalTestApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html">MouseInjectionScope</a>.<a href="/reference/kotlin/androidx/compose/ui/test/MouseInjectionScope.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">tripleClick</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center,<br>&nbsp;&nbsp;&nbsp;&nbsp;button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to triple-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node. The default <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> is the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> button.</p>
+          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> to triple-click on <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code>, or on the current mouse position if <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>. The <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">position</a></code> is in the node's local coordinate system, where (0, 0) is the top left corner of the node. The default <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#(androidx.compose.ui.test.MouseInjectionScope).tripleClick(androidx.compose.ui.geometry.Offset,androidx.compose.ui.test.MouseButton)">button</a></code> is the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> button.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1771,13 +1771,13 @@ composeTestRule.onNodeWithTag(&quot;horizontalScrollable&quot;)
                 <tr>
                   <td><code>position:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = center</code></td>
                   <td>
-                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center()">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">unspecified</a></code>, clicks on the current mouse position.</p>
+                    <p>The position where to click, in the node's local coordinate system. If omitted, the <code><a href="/reference/kotlin/androidx/compose/ui/test/InjectionScope.html#center">center</a></code> of the node will be used. If <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">unspecified</a></code>, clicks on the current mouse position.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>button:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html">MouseButton</a> = MouseButton.Primary</code></td>
                   <td>
-                    <p>The button to click with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary()">primary</a></code> by default.</p>
+                    <p>The button to click with. Uses the <code><a href="/reference/kotlin/androidx/compose/ui/test/MouseButton.html#Primary">primary</a></code> by default.</p>
                   </td>
                 </tr>
               </tbody>

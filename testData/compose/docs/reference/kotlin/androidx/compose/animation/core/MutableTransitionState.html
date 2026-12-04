@@ -8,9 +8,9 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="MutableTransitionState">
       <meta itemprop="path" content="androidx.compose.animation.core">
-      <meta itemprop="property" content="currentState()">
-      <meta itemprop="property" content="isIdle()">
-      <meta itemprop="property" content="targetState()">
+      <meta itemprop="property" content="currentState">
+      <meta itemprop="property" content="isIdle">
+      <meta itemprop="property" content="targetState">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -58,7 +58,7 @@
       </table>
     </div>
     <hr>
-    <p>MutableTransitionState contains two fields: <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState()">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState()">targetState</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState()">currentState</a></code> is initialized to the provided initialState, and can only be mutated by a <code><a href="/reference/kotlin/androidx/compose/animation/core/Transition.html">Transition</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState()">targetState</a></code> is also initialized to initialState. It can be mutated to alter the course of a transition animation that is created with the <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> using <code><a href="/reference/kotlin/androidx/compose/animation/core/rememberTransition.composable.html#rememberTransition(androidx.compose.animation.core.TransitionState,kotlin.String)">rememberTransition</a></code>. Both <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState()">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState()">targetState</a></code> are backed by a <code><a href="/reference/kotlin/androidx/compose/runtime/State.html">State</a></code> object.</p>
+    <p>MutableTransitionState contains two fields: <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState">targetState</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState">currentState</a></code> is initialized to the provided initialState, and can only be mutated by a <code><a href="/reference/kotlin/androidx/compose/animation/core/Transition.html">Transition</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState">targetState</a></code> is also initialized to initialState. It can be mutated to alter the course of a transition animation that is created with the <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> using <code><a href="/reference/kotlin/androidx/compose/animation/core/rememberTransition.composable.html#rememberTransition(androidx.compose.animation.core.TransitionState,kotlin.String)">rememberTransition</a></code>. Both <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState">targetState</a></code> are backed by a <code><a href="/reference/kotlin/androidx/compose/runtime/State.html">State</a></code> object.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.MutableTransitionState
 import androidx.compose.animation.core.Spring
@@ -183,7 +183,7 @@ fun PoppingInCard() {
             <tr>
               <td><code>open S</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState()">currentState</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState">currentState</a></code></div>
                 <p>Current state of the transition.</p>
               </td>
               <td>
@@ -193,8 +193,8 @@ fun PoppingInCard() {
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#isIdle()">isIdle</a></code></div>
-                <p><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#isIdle()">isIdle</a></code> returns whether the transition has finished running.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#isIdle">isIdle</a></code></div>
+                <p><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#isIdle">isIdle</a></code> returns whether the transition has finished running.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -203,7 +203,7 @@ fun PoppingInCard() {
             <tr>
               <td><code>open S</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState()">targetState</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState">targetState</a></code></div>
                 <p>Target state of the transition.</p>
               </td>
               <td>
@@ -236,32 +236,32 @@ fun PoppingInCard() {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a>
+        <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a><a name="currentState()"></a><a name="currentstate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="currentState()">currentState</h3>
+              <h3 id="currentState">currentState</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState()">currentState</a>:&nbsp;S</pre>
-          <p>Current state of the transition. <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState()">currentState</a></code> is initialized to the initialState that the <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> is constructed with.</p>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState">currentState</a>:&nbsp;S</pre>
+          <p>Current state of the transition. <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState">currentState</a></code> is initialized to the initialState that the <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> is constructed with.</p>
           <p>It will be updated by the Transition that is created with this <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> when the transition arrives at a new state.</p>
         </div>
-        <div class="api-item"><a name="getIsIdle()"></a><a name="setIsIdle()"></a><a name="getIsIdle--"></a><a name="setIsIdle--"></a>
+        <div class="api-item"><a name="getIsIdle()"></a><a name="setIsIdle()"></a><a name="getIsIdle--"></a><a name="setIsIdle--"></a><a name="isIdle()"></a><a name="isidle"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isIdle()">isIdle</h3>
+              <h3 id="isIdle">isIdle</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#isIdle()">isIdle</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#isIdle()">isIdle</a></code> returns whether the transition has finished running. This will return false once the <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState()">targetState</a></code> has been set to a different value than <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState()">currentState</a></code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#isIdle">isIdle</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <p><code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#isIdle">isIdle</a></code> returns whether the transition has finished running. This will return false once the <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState">targetState</a></code> has been set to a different value than <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#currentState">currentState</a></code>.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.animateColor
 import androidx.compose.animation.core.ExperimentalTransitionApi
@@ -318,19 +318,19 @@ fun ItemsSample(selectedId: Int) {
     }
 }</pre>
         </div>
-        <div class="api-item"><a name="getTargetState()"></a><a name="setTargetState()"></a><a name="getTargetState--"></a><a name="setTargetState--"></a>
+        <div class="api-item"><a name="getTargetState()"></a><a name="setTargetState()"></a><a name="getTargetState--"></a><a name="setTargetState--"></a><a name="targetState()"></a><a name="targetstate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="targetState()">targetState</h3>
+              <h3 id="targetState">targetState</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;var&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState()">targetState</a>:&nbsp;S</pre>
-          <p>Target state of the transition. <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState()">targetState</a></code> is initialized to the initialState that the <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> is constructed with.</p>
-          <p>It can be updated to a new state at any time. When that happens, the <code><a href="/reference/kotlin/androidx/compose/animation/core/Transition.html">Transition</a></code> that is created with this <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> will update its <code><a href="/reference/kotlin/androidx/compose/animation/core/Transition.html#targetState()">Transition.targetState</a></code> to the same and subsequently starts a transition animation to animate from the current values to the new target.</p>
+          <pre class="api-signature no-pretty-print">open&nbsp;var&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState">targetState</a>:&nbsp;S</pre>
+          <p>Target state of the transition. <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html#targetState">targetState</a></code> is initialized to the initialState that the <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> is constructed with.</p>
+          <p>It can be updated to a new state at any time. When that happens, the <code><a href="/reference/kotlin/androidx/compose/animation/core/Transition.html">Transition</a></code> that is created with this <code><a href="/reference/kotlin/androidx/compose/animation/core/MutableTransitionState.html">MutableTransitionState</a></code> will update its <code><a href="/reference/kotlin/androidx/compose/animation/core/Transition.html#targetState">Transition.targetState</a></code> to the same and subsequently starts a transition animation to animate from the current values to the new target.</p>
         </div>
       </div>
     </devsite-filter >

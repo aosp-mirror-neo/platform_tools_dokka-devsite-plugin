@@ -18,12 +18,12 @@
       <meta itemprop="property" content="replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">
       <meta itemprop="property" content="revertAllChanges()">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="changes()">
-      <meta itemprop="property" content="hasSelection()">
-      <meta itemprop="property" content="length()">
-      <meta itemprop="property" content="originalSelection()">
-      <meta itemprop="property" content="originalText()">
-      <meta itemprop="property" content="selection()">
+      <meta itemprop="property" content="changes">
+      <meta itemprop="property" content="hasSelection">
+      <meta itemprop="property" content="length">
+      <meta itemprop="property" content="originalSelection">
+      <meta itemprop="property" content="originalText">
+      <meta itemprop="property" content="selection">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.TextFieldBuffer).placeCursorAtEnd()">
@@ -88,7 +88,7 @@
         <p><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).selectAll()">selectAll</a></code></p>
       </li>
     </ul>
-    <p>To get one of these, and for usage samples, see <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#edit(kotlin.Function1)">TextFieldState.edit</a></code>. Every change to the buffer is tracked in a <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.ChangeList.html">ChangeList</a></code> which you can access via the <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes()">changes</a></code> property.</p>
+    <p>To get one of these, and for usage samples, see <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#edit(kotlin.Function1)">TextFieldState.edit</a></code>. Every change to the buffer is tracked in a <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.ChangeList.html">ChangeList</a></code> which you can access via the <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes">changes</a></code> property.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -196,7 +196,7 @@
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">replace</a>(start:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;end:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;text:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a>)</code></div>
-                <p>Replaces the text between <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">start</a></code> (inclusive) and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">end</a></code> (exclusive) in this value with <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">text</a></code>, and records the change in <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes()">changes</a></code>.</p>
+                <p>Replaces the text between <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">start</a></code> (inclusive) and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">end</a></code> (exclusive) in this value with <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">text</a></code>, and records the change in <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes">changes</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -242,7 +242,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.ChangeList.html">TextFieldBuffer.ChangeList</a></code></td>
               <td>
-                <div><code>@<a href="/reference/kotlin/androidx/compose/foundation/ExperimentalFoundationApi.html">ExperimentalFoundationApi</a><br><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes()">changes</a></code></div>
+                <div><code>@<a href="/reference/kotlin/androidx/compose/foundation/ExperimentalFoundationApi.html">ExperimentalFoundationApi</a><br><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes">changes</a></code></div>
                 <p>The <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.ChangeList.html">ChangeList</a></code> represents the changes made to this value and is inherently mutable.</p>
               </td>
               <td>
@@ -252,7 +252,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#hasSelection()">hasSelection</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#hasSelection">hasSelection</a></code></div>
                 <p>True if the selection range has non-zero length.</p>
               </td>
               <td>
@@ -262,7 +262,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">length</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">length</a></code></div>
                 <p>The number of characters in the text field.</p>
               </td>
               <td>
@@ -272,7 +272,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalSelection()">originalSelection</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalSelection">originalSelection</a></code></div>
                 <p>Original selection before the changes.</p>
               </td>
               <td>
@@ -282,7 +282,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalText()">originalText</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalText">originalText</a></code></div>
                 <p>Original text content of the buffer before any changes were applied.</p>
               </td>
               <td>
@@ -292,7 +292,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#selection()">selection</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#selection">selection</a></code></div>
                 <p>The selected range of characters.</p>
               </td>
               <td>
@@ -440,7 +440,7 @@
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#placeCursorAfterCharAt(kotlin.Int)">placeCursorAfterCharAt</a>(index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Places the cursor after the character at the given index.</p>
           <p>If <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#placeCursorAfterCharAt(kotlin.Int)">index</a></code> is inside a surrogate pair or other invalid run, the cursor will be placed at the nearest later index.</p>
-          <p>To place the cursor at the end of the field, after the last character, pass index <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">TextFieldBuffer.length</a></code> or call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).placeCursorAtEnd()">placeCursorAtEnd</a></code>.</p>
+          <p>To place the cursor at the end of the field, after the last character, pass index <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">TextFieldBuffer.length</a></code> or call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).placeCursorAtEnd()">placeCursorAtEnd</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -456,7 +456,7 @@
                 <tr>
                   <td><code>index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                   <td>
-                    <p>Character index to place cursor after, should be in range 0 (inclusive) to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">TextFieldBuffer.length</a></code> (exclusive).</p>
+                    <p>Character index to place cursor after, should be in range 0 (inclusive) to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">TextFieldBuffer.length</a></code> (exclusive).</p>
                   </td>
                 </tr>
               </tbody>
@@ -495,7 +495,7 @@
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#placeCursorBeforeCharAt(kotlin.Int)">placeCursorBeforeCharAt</a>(index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Places the cursor before the character at the given index.</p>
           <p>If <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#placeCursorBeforeCharAt(kotlin.Int)">index</a></code> is inside a surrogate pair or other invalid run, the cursor will be placed at the nearest earlier index.</p>
-          <p>To place the cursor at the beginning of the field, pass index 0. To place the cursor at the end of the field, after the last character, pass index <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">TextFieldBuffer.length</a></code> or call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).placeCursorAtEnd()">placeCursorAtEnd</a></code>.</p>
+          <p>To place the cursor at the beginning of the field, pass index 0. To place the cursor at the end of the field, after the last character, pass index <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">TextFieldBuffer.length</a></code> or call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).placeCursorAtEnd()">placeCursorAtEnd</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -511,7 +511,7 @@
                 <tr>
                   <td><code>index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                   <td>
-                    <p>Character index to place cursor before, should be in range 0 to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">TextFieldBuffer.length</a></code>, inclusive.</p>
+                    <p>Character index to place cursor before, should be in range 0 to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">TextFieldBuffer.length</a></code>, inclusive.</p>
                   </td>
                 </tr>
               </tbody>
@@ -548,7 +548,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">replace</a>(start:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;end:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;text:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Replaces the text between <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">start</a></code> (inclusive) and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">end</a></code> (exclusive) in this value with <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">text</a></code>, and records the change in <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes()">changes</a></code>.</p>
+          <p>Replaces the text between <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">start</a></code> (inclusive) and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">end</a></code> (exclusive) in this value with <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#replace(kotlin.Int,kotlin.Int,kotlin.CharSequence)">text</a></code>, and records the change in <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes">changes</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -622,7 +622,7 @@
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#revertAllChanges()">revertAllChanges</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Revert all changes made to this value since it was created.</p>
-          <p>After calling this method, this object will be in the same state it was when it was initially created, and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes()">changes</a></code> will be empty.</p>
+          <p>After calling this method, this object will be in the same state it was when it was initially created, and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes">changes</a></code> will be empty.</p>
         </div>
         <div class="api-item"><a name="toString--"></a><a name="tostring"></a>
           <div class="api-name-block">
@@ -642,17 +642,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getChanges()"></a><a name="setChanges()"></a><a name="getChanges--"></a><a name="setChanges--"></a>
+        <div class="api-item"><a name="getChanges()"></a><a name="setChanges()"></a><a name="getChanges--"></a><a name="setChanges--"></a><a name="changes()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="changes()">changes</h3>
+              <h3 id="changes">changes</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/foundation/ExperimentalFoundationApi.html">ExperimentalFoundationApi</a><br>val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes()">changes</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.ChangeList.html">TextFieldBuffer.ChangeList</a></pre>
+          <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/foundation/ExperimentalFoundationApi.html">ExperimentalFoundationApi</a><br>val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#changes">changes</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.ChangeList.html">TextFieldBuffer.ChangeList</a></pre>
           <p>The <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.ChangeList.html">ChangeList</a></code> represents the changes made to this value and is inherently mutable. This means that the returned <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.ChangeList.html">ChangeList</a></code> always reflects the complete list of changes made to this value at any given time, even those made after reading this property.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.foundation.text.BasicTextField
@@ -695,17 +695,17 @@ BasicTextField(state = rememberTextFieldState(), inputTransformation = {
     }
 })</pre>
         </div>
-        <div class="api-item"><a name="getHasSelection()"></a><a name="setHasSelection()"></a><a name="getHasSelection--"></a><a name="setHasSelection--"></a>
+        <div class="api-item"><a name="getHasSelection()"></a><a name="setHasSelection()"></a><a name="getHasSelection--"></a><a name="setHasSelection--"></a><a name="hasSelection()"></a><a name="hasselection"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="hasSelection()">hasSelection</h3>
+              <h3 id="hasSelection">hasSelection</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#hasSelection()">hasSelection</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#hasSelection">hasSelection</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>True if the selection range has non-zero length. If this is false, then the selection represents the cursor.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -720,67 +720,67 @@ BasicTextField(state = rememberTextFieldState(), inputTransformation = {
               </thead>
               <tbody class="list">
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#selection()">selection</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#selection">selection</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getLength()"></a><a name="setLength()"></a><a name="getLength--"></a><a name="setLength--"></a>
+        <div class="api-item"><a name="getLength()"></a><a name="setLength()"></a><a name="getLength--"></a><a name="setLength--"></a><a name="length()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="length()">length</h3>
+              <h3 id="length">length</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">length</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">length</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>The number of characters in the text field.</p>
         </div>
-        <div class="api-item"><a name="getOriginalSelection()"></a><a name="setOriginalSelection()"></a><a name="getOriginalSelection--"></a><a name="setOriginalSelection--"></a>
+        <div class="api-item"><a name="getOriginalSelection()"></a><a name="setOriginalSelection()"></a><a name="getOriginalSelection--"></a><a name="setOriginalSelection--"></a><a name="originalSelection()"></a><a name="originalselection"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="originalSelection()">originalSelection</h3>
+              <h3 id="originalSelection">originalSelection</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalSelection()">originalSelection</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalSelection">originalSelection</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
           <p>Original selection before the changes. Calling <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#revertAllChanges()">revertAllChanges</a></code> will set the selection to this value.</p>
         </div>
-        <div class="api-item"><a name="getOriginalText()"></a><a name="setOriginalText()"></a><a name="getOriginalText--"></a><a name="setOriginalText--"></a>
+        <div class="api-item"><a name="getOriginalText()"></a><a name="setOriginalText()"></a><a name="getOriginalText--"></a><a name="setOriginalText--"></a><a name="originalText()"></a><a name="originaltext"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="originalText()">originalText</h3>
+              <h3 id="originalText">originalText</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalText()">originalText</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalText">originalText</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></pre>
           <p>Original text content of the buffer before any changes were applied. Calling <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#revertAllChanges()">revertAllChanges</a></code> will set the contents of this buffer to this value.</p>
         </div>
-        <div class="api-item"><a name="getSelection()"></a><a name="setSelection()"></a><a name="getSelection--"></a><a name="setSelection--"></a>
+        <div class="api-item"><a name="getSelection()"></a><a name="setSelection()"></a><a name="getSelection--"></a><a name="setSelection--"></a><a name="selection()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="selection()">selection</h3>
+              <h3 id="selection">selection</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#selection()">selection</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
+          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#selection">selection</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
           <p>The selected range of characters.</p>
           <p>Places the selection around the given range in characters.</p>
           <p>If the start or end of TextRange fall inside surrogate pairs or other invalid runs, the values will be adjusted to the nearest earlier and later characters, respectively.</p>
-          <p>To place the start of the selection at the beginning of the field, set this value to <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#Zero()">TextRange.Zero</a></code>. To place the end of the selection at the end of the field, after the last character, pass <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">TextFieldBuffer.length</a></code>. Passing a zero-length range is the same as calling <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#placeCursorBeforeCharAt(kotlin.Int)">placeCursorBeforeCharAt</a></code>.</p>
+          <p>To place the start of the selection at the beginning of the field, set this value to <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#Zero">TextRange.Zero</a></code>. To place the end of the selection at the end of the field, after the last character, pass <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">TextFieldBuffer.length</a></code>. Passing a zero-length range is the same as calling <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#placeCursorBeforeCharAt(kotlin.Int)">placeCursorBeforeCharAt</a></code>.</p>
         </div>
       </div>
     </devsite-filter >
@@ -799,7 +799,7 @@ BasicTextField(state = rememberTextFieldState(), inputTransformation = {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a>.<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">delete</a>(start:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;end:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Delete the text between <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">start</a></code> (inclusive) and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">end</a></code> (exclusive). Pass 0 as <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">start</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">TextFieldBuffer.length</a></code> as <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">end</a></code> to delete everything in this buffer.</p>
+          <p>Delete the text between <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">start</a></code> (inclusive) and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">end</a></code> (exclusive). Pass 0 as <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">start</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">TextFieldBuffer.length</a></code> as <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).delete(kotlin.Int,kotlin.Int)">end</a></code> to delete everything in this buffer.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -866,7 +866,7 @@ BasicTextField(state = rememberTextFieldState(), inputTransformation = {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a>.<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">insert</a>(index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;text:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Insert <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">text</a></code> at the given <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">index</a></code> in this value. Pass 0 to insert <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">text</a></code> at the beginning of this buffer, and pass <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length()">TextFieldBuffer.length</a></code> to insert <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">text</a></code> at the end of this buffer.</p>
+          <p>Insert <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">text</a></code> at the given <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">index</a></code> in this value. Pass 0 to insert <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">text</a></code> at the beginning of this buffer, and pass <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#length">TextFieldBuffer.length</a></code> to insert <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldBuffer).insert(kotlin.Int,kotlin.String)">text</a></code> at the end of this buffer.</p>
           <p>This is equivalent to calling <code>replace(index, index, text)</code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">

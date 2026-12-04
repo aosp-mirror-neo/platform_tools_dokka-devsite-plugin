@@ -9,10 +9,10 @@
       <meta itemprop="name" content="FontLoadingStrategy">
       <meta itemprop="path" content="androidx.compose.ui.text.font">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="value()">
-      <meta itemprop="property" content="Async()">
-      <meta itemprop="property" content="Blocking()">
-      <meta itemprop="property" content="OptionalLocal()">
+      <meta itemprop="property" content="value">
+      <meta itemprop="property" content="Async">
+      <meta itemprop="property" content="Blocking">
+      <meta itemprop="property" content="OptionalLocal">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -63,7 +63,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">Async</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">Async</a></code></div>
                 <p>Loading this font will never block, and will load on a background thread.</p>
               </td>
               <td>
@@ -73,7 +73,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking()">Blocking</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking">Blocking</a></code></div>
                 <p>Resolving this font will always block until the font loads.</p>
               </td>
               <td>
@@ -83,7 +83,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a></code></div>
                 <p>Resolving this font is best-effort and will attempt to load from a local resource that MAY be available.</p>
               </td>
               <td>
@@ -138,7 +138,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#value()">value</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#value">value</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -152,57 +152,57 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getAsync()"></a><a name="setAsync()"></a><a name="getAsync--"></a><a name="setAsync--"></a>
+        <div class="api-item"><a name="getAsync()"></a><a name="setAsync()"></a><a name="getAsync--"></a><a name="setAsync--"></a><a name="Async()"></a><a name="async"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Async()">Async</h3>
+              <h3 id="Async">Async</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">Async</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">Async</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
           <p>Loading this font will never block, and will load on a background thread.</p>
-          <p>During loading, the app will not block but instead will find the next available font that is immediately available (<code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking()">Blocking</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a></code>). When the font finishes loading, text will reflow with the resolved typeface.</p>
+          <p>During loading, the app will not block but instead will find the next available font that is immediately available (<code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking">Blocking</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a></code>). When the font finishes loading, text will reflow with the resolved typeface.</p>
           <p>If no fallback fonts are available immediately, the platform default typeface will be used to draw text during loading.</p>
           <p>If loading fails, the failure is stored permanently, and future uses of the font will always use the fallback.</p>
-          <p>This should typically not be used for fonts that are stored on-device and needed for the first frame. Instead use <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking()">Blocking</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a></code>.</p>
+          <p>This should typically not be used for fonts that are stored on-device and needed for the first frame. Instead use <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking">Blocking</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a></code>.</p>
           <p>This should always be used for fonts that are fetched from a remote source such as over http.</p>
         </div>
-        <div class="api-item"><a name="getBlocking()"></a><a name="setBlocking()"></a><a name="getBlocking--"></a><a name="setBlocking--"></a>
+        <div class="api-item"><a name="getBlocking()"></a><a name="setBlocking()"></a><a name="getBlocking--"></a><a name="setBlocking--"></a><a name="Blocking()"></a><a name="blocking"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Blocking()">Blocking</h3>
+              <h3 id="Blocking">Blocking</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking()">Blocking</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking">Blocking</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
           <p>Resolving this font will always block until the font loads.</p>
           <p>This means that the first frame that uses this font will always display using the desired font, and text will never reflow.</p>
           <p>This should typically be used for fonts that stored on-device. It is acceptable to block the first frame of an application to read a font from disk.</p>
-          <p>This should typically not be used for fonts that are fetched from a remote source such as over http, as it will block all rendering until the font loads. Instead use <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">Async</a></code>.</p>
+          <p>This should typically not be used for fonts that are fetched from a remote source such as over http, as it will block all rendering until the font loads. Instead use <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">Async</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getOptionalLocal()"></a><a name="setOptionalLocal()"></a><a name="getOptionalLocal--"></a><a name="setOptionalLocal--"></a>
+        <div class="api-item"><a name="getOptionalLocal()"></a><a name="setOptionalLocal()"></a><a name="getOptionalLocal--"></a><a name="setOptionalLocal--"></a><a name="OptionalLocal()"></a><a name="optionallocal"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="OptionalLocal()">OptionalLocal</h3>
+              <h3 id="OptionalLocal">OptionalLocal</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
           <p>Resolving this font is best-effort and will attempt to load from a local resource that MAY be available.</p>
           <p>Resolving this font will always block until the font resolves, and text will never reflow.</p>
-          <p>An <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a></code> font describes a font that is installed locally, such as an optional system installed font. Resolution of an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a></code> font is expected to fail whenever the resource is not available, which will fallback to the next font in the <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.html">FontFamily</a></code>.</p>
-          <p>Typical usages involve following the <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a></code> font with the same font loaded from a remote <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">Async</a></code> source. It may also be followed by other <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a></code> fonts or <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking()">Blocking</a></code> fonts that have less specific styling to avoid async delay.</p>
-          <p>Apps should expect that <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">OptionalLocal</a></code> fonts will fail to load on devices where the font is not available.</p>
-          <p>This should typically not be used for fonts that are fetched from a remote source such as over http, as it will block all rendering until the font loads. Instead use <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">Async</a></code>.</p>
+          <p>An <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a></code> font describes a font that is installed locally, such as an optional system installed font. Resolution of an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a></code> font is expected to fail whenever the resource is not available, which will fallback to the next font in the <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.html">FontFamily</a></code>.</p>
+          <p>Typical usages involve following the <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a></code> font with the same font loaded from a remote <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">Async</a></code> source. It may also be followed by other <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a></code> fonts or <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking">Blocking</a></code> fonts that have less specific styling to avoid async delay.</p>
+          <p>Apps should expect that <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">OptionalLocal</a></code> fonts will fail to load on devices where the font is not available.</p>
+          <p>This should typically not be used for fonts that are fetched from a remote source such as over http, as it will block all rendering until the font loads. Instead use <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">Async</a></code>.</p>
         </div>
       </div>
     </devsite-filter >
@@ -228,17 +228,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a>
+        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a><a name="value()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="value()">value</h3>
+              <h3 id="value">value</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#value()">value</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#value">value</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         </div>
       </div>
     </devsite-filter >

@@ -8,9 +8,9 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="AndroidFont">
       <meta itemprop="path" content="androidx.compose.ui.text.font">
-      <meta itemprop="property" content="loadingStrategy()">
-      <meta itemprop="property" content="typefaceLoader()">
-      <meta itemprop="property" content="variationSettings()">
+      <meta itemprop="property" content="loadingStrategy">
+      <meta itemprop="property" content="typefaceLoader">
+      <meta itemprop="property" content="variationSettings">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -42,7 +42,7 @@
     <hr>
     <p>Font for use on Android.</p>
     <p>All <code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html">AndroidFont</a></code> produce an <code><a href="https://developer.android.com/reference/android/graphics/Typeface.html">android.graphics.Typeface</a></code> which may be used to draw text on Android. This is the main low-level API for introducing a new Font description to Compose on Android for both blocking and async load.</p>
-    <p>You may subclass this to add new types of font descriptions that may be used in <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontListFontFamily.html">FontListFontFamily</a></code>. For example, you can add a <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking()">FontLoadingStrategy.Blocking</a></code> font that returns a Typeface from a local resource not supported by an existing <code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html">Font</a></code>. Or, you can create an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">FontLoadingStrategy.Async</a></code> font that loads a font file from your server.</p>
+    <p>You may subclass this to add new types of font descriptions that may be used in <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontListFontFamily.html">FontListFontFamily</a></code>. For example, you can add a <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking">FontLoadingStrategy.Blocking</a></code> font that returns a Typeface from a local resource not supported by an existing <code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html">Font</a></code>. Or, you can create an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">FontLoadingStrategy.Async</a></code> font that loads a font file from your server.</p>
     <p>When introducing new font descriptors, it is recommended to follow the patterns of providing a public Font constructor and a private implementation class:</p>
     <ol>
       <li>
@@ -142,7 +142,7 @@
             <tr>
               <td><code>final <a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#loadingStrategy()">loadingStrategy</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#loadingStrategy">loadingStrategy</a></code></div>
                 <p>loadingStrategy this font will provide in fallback chains</p>
               </td>
               <td>
@@ -152,7 +152,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.TypefaceLoader.html">AndroidFont.TypefaceLoader</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#typefaceLoader()">typefaceLoader</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#typefaceLoader">typefaceLoader</a></code></div>
                 <p>a loader that knows how to load this <code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html">AndroidFont</a></code>, may be shared between several fonts</p>
               </td>
               <td>
@@ -162,7 +162,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontVariation.Settings.html">FontVariation.Settings</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#variationSettings()">variationSettings</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#variationSettings">variationSettings</a></code></div>
                 <p>The settings that will be applied to this font, if supported by the font.</p>
               </td>
               <td>
@@ -195,7 +195,7 @@
                       <tr>
                         <td><code>abstract <a href="/reference/kotlin/androidx/compose/ui/text/font/FontStyle.html">FontStyle</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#style()">style</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#style">style</a></code></div>
                           <p>The style of the font, normal or italic.</p>
                         </td>
                         <td>
@@ -205,7 +205,7 @@
                       <tr>
                         <td><code>abstract <a href="/reference/kotlin/androidx/compose/ui/text/font/FontWeight.html">FontWeight</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#weight()">weight</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#weight">weight</a></code></div>
                           <p>The weight of the font.</p>
                         </td>
                         <td>
@@ -285,43 +285,43 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getLoadingStrategy()"></a><a name="setLoadingStrategy()"></a><a name="getLoadingStrategy--"></a><a name="setLoadingStrategy--"></a>
+        <div class="api-item"><a name="getLoadingStrategy()"></a><a name="setLoadingStrategy()"></a><a name="getLoadingStrategy--"></a><a name="setLoadingStrategy--"></a><a name="loadingStrategy()"></a><a name="loadingstrategy"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="loadingStrategy()">loadingStrategy</h3>
+              <h3 id="loadingStrategy">loadingStrategy</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">final&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#loadingStrategy()">loadingStrategy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
+          <pre class="api-signature no-pretty-print">final&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#loadingStrategy">loadingStrategy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
           <p>loadingStrategy this font will provide in fallback chains</p>
         </div>
-        <div class="api-item"><a name="getTypefaceLoader()"></a><a name="setTypefaceLoader()"></a><a name="getTypefaceLoader--"></a><a name="setTypefaceLoader--"></a>
+        <div class="api-item"><a name="getTypefaceLoader()"></a><a name="setTypefaceLoader()"></a><a name="getTypefaceLoader--"></a><a name="setTypefaceLoader--"></a><a name="typefaceLoader()"></a><a name="typefaceloader"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="typefaceLoader()">typefaceLoader</h3>
+              <h3 id="typefaceLoader">typefaceLoader</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#typefaceLoader()">typefaceLoader</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.TypefaceLoader.html">AndroidFont.TypefaceLoader</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#typefaceLoader">typefaceLoader</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.TypefaceLoader.html">AndroidFont.TypefaceLoader</a></pre>
           <p>a loader that knows how to load this <code><a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html">AndroidFont</a></code>, may be shared between several fonts</p>
         </div>
-        <div class="api-item"><a name="getVariationSettings()"></a><a name="setVariationSettings()"></a><a name="getVariationSettings--"></a><a name="setVariationSettings--"></a>
+        <div class="api-item"><a name="getVariationSettings()"></a><a name="setVariationSettings()"></a><a name="getVariationSettings--"></a><a name="setVariationSettings--"></a><a name="variationSettings()"></a><a name="variationsettings"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="variationSettings()">variationSettings</h3>
+              <h3 id="variationSettings">variationSettings</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#variationSettings()">variationSettings</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontVariation.Settings.html">FontVariation.Settings</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/AndroidFont.html#variationSettings">variationSettings</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontVariation.Settings.html">FontVariation.Settings</a></pre>
           <p>The settings that will be applied to this font, if supported by the font.</p>
           <p>If the font does not support a <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontVariation.Setting.html">FontVariation.Setting</a></code>, it has no effect.</p>
           <p>Subclasses are required to apply these variation settings during font loading path on appropriate API levels, for example by using <code><a href="https://developer.android.com/reference/android/graphics/Typeface.Builder.html#setFontVariationSettings(kotlin.String)">Typeface.Builder.setFontVariationSettings</a></code>.</p>

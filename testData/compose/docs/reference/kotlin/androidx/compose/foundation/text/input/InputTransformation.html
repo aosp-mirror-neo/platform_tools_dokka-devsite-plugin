@@ -10,7 +10,7 @@
       <meta itemprop="path" content="androidx.compose.foundation.text.input">
       <meta itemprop="property" content="(androidx.compose.ui.semantics.SemanticsPropertyReceiver).applySemantics()">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.TextFieldBuffer).transformInput()">
-      <meta itemprop="property" content="keyboardOptions()">
+      <meta itemprop="property" content="keyboardOptions">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.TextFieldBuffer).transformInput()">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.InputTransformation).allCaps(androidx.compose.ui.text.intl.Locale)">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.InputTransformation).byValue(kotlin.Function2)">
@@ -189,7 +189,7 @@ BasicTextField(state, inputTransformation = {
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsPropertyReceiver.html">SemanticsPropertyReceiver</a>.<a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#(androidx.compose.ui.semantics.SemanticsPropertyReceiver).applySemantics()">applySemantics</a>()</code></div>
-                <p>Optional semantics configuration that can update certain characteristics of the applied TextField, e.g. <code><a href="/reference/kotlin/androidx/compose/ui/semantics/package-summary.html#(androidx.compose.ui.semantics.SemanticsPropertyReceiver).maxTextLength()">SemanticsPropertyReceiver.maxTextLength</a></code>.</p>
+                <p>Optional semantics configuration that can update certain characteristics of the applied TextField, e.g. <code><a href="/reference/kotlin/androidx/compose/ui/semantics/package-summary.html#(androidx.compose.ui.semantics.SemanticsPropertyReceiver).maxTextLength">SemanticsPropertyReceiver.maxTextLength</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -226,7 +226,7 @@ BasicTextField(state, inputTransformation = {
             <tr>
               <td><code>open <a href="/reference/kotlin/androidx/compose/foundation/text/KeyboardOptions.html">KeyboardOptions</a>?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#keyboardOptions()">keyboardOptions</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#keyboardOptions">keyboardOptions</a></code></div>
                 <p>Optional <code><a href="/reference/kotlin/androidx/compose/foundation/text/KeyboardOptions.html">KeyboardOptions</a></code> that will be used as the default keyboard options for configuring the IME.</p>
               </td>
               <td>
@@ -313,7 +313,7 @@ BasicTextField(state, inputTransformation = {
           <p>The transform operation. For more information see the documentation on <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code>.</p>
           <p>This function is scoped to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code>, a buffer that can be changed in-place to alter or reject the changes or set the selection.</p>
           <p>To reject all changes in the scoped <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code>, call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#revertAllChanges()">revertAllChanges</a></code>.</p>
-          <p>When multiple <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code>s are linked together, the <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#(androidx.compose.foundation.text.input.TextFieldBuffer).transformInput()">transformInput</a></code> function of the first transformation is invoked before the second one. Once the changes are made to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code> by the initial <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code> in the chain, the same instance of <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code> is forwarded to the subsequent transformation in the chain. Note that <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalValue()">TextFieldBuffer.originalValue</a></code> never changes while the buffer is passed along the chain. This sequence persists until the chain reaches its conclusion.</p>
+          <p>When multiple <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code>s are linked together, the <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#(androidx.compose.foundation.text.input.TextFieldBuffer).transformInput()">transformInput</a></code> function of the first transformation is invoked before the second one. Once the changes are made to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code> by the initial <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code> in the chain, the same instance of <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code> is forwarded to the subsequent transformation in the chain. Note that <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalValue">TextFieldBuffer.originalValue</a></code> never changes while the buffer is passed along the chain. This sequence persists until the chain reaches its conclusion.</p>
         </div>
       </div>
     </devsite-filter >
@@ -332,7 +332,7 @@ BasicTextField(state, inputTransformation = {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsPropertyReceiver.html">SemanticsPropertyReceiver</a>.<a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#(androidx.compose.ui.semantics.SemanticsPropertyReceiver).applySemantics()">applySemantics</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Optional semantics configuration that can update certain characteristics of the applied TextField, e.g. <code><a href="/reference/kotlin/androidx/compose/ui/semantics/package-summary.html#(androidx.compose.ui.semantics.SemanticsPropertyReceiver).maxTextLength()">SemanticsPropertyReceiver.maxTextLength</a></code>.</p>
+          <p>Optional semantics configuration that can update certain characteristics of the applied TextField, e.g. <code><a href="/reference/kotlin/androidx/compose/ui/semantics/package-summary.html#(androidx.compose.ui.semantics.SemanticsPropertyReceiver).maxTextLength">SemanticsPropertyReceiver.maxTextLength</a></code>.</p>
         </div>
         <div class="api-item"><a name="-androidx.compose.foundation.text.input.TextFieldBuffer-.transformInput--"></a><a name="transforminput"></a>
           <div class="api-name-block">
@@ -348,7 +348,7 @@ BasicTextField(state, inputTransformation = {
           <p>The transform operation. For more information see the documentation on <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code>.</p>
           <p>This function is scoped to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code>, a buffer that can be changed in-place to alter or reject the changes or set the selection.</p>
           <p>To reject all changes in the scoped <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code>, call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#revertAllChanges()">revertAllChanges</a></code>.</p>
-          <p>When multiple <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code>s are linked together, the <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#(androidx.compose.foundation.text.input.TextFieldBuffer).transformInput()">transformInput</a></code> function of the first transformation is invoked before the second one. Once the changes are made to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code> by the initial <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code> in the chain, the same instance of <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code> is forwarded to the subsequent transformation in the chain. Note that <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalValue()">TextFieldBuffer.originalValue</a></code> never changes while the buffer is passed along the chain. This sequence persists until the chain reaches its conclusion.</p>
+          <p>When multiple <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code>s are linked together, the <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#(androidx.compose.foundation.text.input.TextFieldBuffer).transformInput()">transformInput</a></code> function of the first transformation is invoked before the second one. Once the changes are made to <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code> by the initial <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html">InputTransformation</a></code> in the chain, the same instance of <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html">TextFieldBuffer</a></code> is forwarded to the subsequent transformation in the chain. Note that <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldBuffer.html#originalValue">TextFieldBuffer.originalValue</a></code> never changes while the buffer is passed along the chain. This sequence persists until the chain reaches its conclusion.</p>
         </div>
       </div>
     </devsite-filter >
@@ -356,17 +356,17 @@ BasicTextField(state, inputTransformation = {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getKeyboardOptions()"></a><a name="setKeyboardOptions()"></a><a name="getKeyboardOptions--"></a><a name="setKeyboardOptions--"></a>
+        <div class="api-item"><a name="getKeyboardOptions()"></a><a name="setKeyboardOptions()"></a><a name="getKeyboardOptions--"></a><a name="setKeyboardOptions--"></a><a name="keyboardOptions()"></a><a name="keyboardoptions"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="keyboardOptions()">keyboardOptions</h3>
+              <h3 id="keyboardOptions">keyboardOptions</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#keyboardOptions()">keyboardOptions</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/KeyboardOptions.html">KeyboardOptions</a>?</pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/InputTransformation.html#keyboardOptions">keyboardOptions</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/KeyboardOptions.html">KeyboardOptions</a>?</pre>
           <p>Optional <code><a href="/reference/kotlin/androidx/compose/foundation/text/KeyboardOptions.html">KeyboardOptions</a></code> that will be used as the default keyboard options for configuring the IME. The options passed directly to the text field composable will always override this.</p>
         </div>
       </div>

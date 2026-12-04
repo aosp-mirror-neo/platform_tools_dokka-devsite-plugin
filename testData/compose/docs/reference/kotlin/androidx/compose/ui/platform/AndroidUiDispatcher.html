@@ -9,10 +9,10 @@
       <meta itemprop="name" content="AndroidUiDispatcher">
       <meta itemprop="path" content="androidx.compose.ui.platform">
       <meta itemprop="property" content="dispatch(kotlin.coroutines.CoroutineContext,java.lang.Runnable)">
-      <meta itemprop="property" content="choreographer()">
-      <meta itemprop="property" content="frameClock()">
-      <meta itemprop="property" content="CurrentThread()">
-      <meta itemprop="property" content="Main()">
+      <meta itemprop="property" content="choreographer">
+      <meta itemprop="property" content="frameClock">
+      <meta itemprop="property" content="CurrentThread">
+      <meta itemprop="property" content="Main">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -66,7 +66,7 @@
       </table>
     </div>
     <hr>
-    <p>A <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-coroutine-dispatcher/index.html">CoroutineDispatcher</a></code> that will perform dispatch during a <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#handler()">handler</a></code> callback or <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer()">choreographer</a></code>'s animation frame stage, whichever comes first. Use <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#Main()">Main</a></code> to obtain a dispatcher for the process's main thread (i.e. the activity thread) or <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#CurrentThread()">CurrentThread</a></code> to obtain a dispatcher for the current thread.</p>
+    <p>A <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-coroutine-dispatcher/index.html">CoroutineDispatcher</a></code> that will perform dispatch during a <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#handler">handler</a></code> callback or <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer">choreographer</a></code>'s animation frame stage, whichever comes first. Use <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#Main">Main</a></code> to obtain a dispatcher for the process's main thread (i.e. the activity thread) or <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#CurrentThread">CurrentThread</a></code> to obtain a dispatcher for the current thread.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -85,8 +85,8 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#CurrentThread()">CurrentThread</a></code></div>
-                <p>The canonical <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> containing the <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code> and its <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock()">frameClock</a></code> for the calling thread.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#CurrentThread">CurrentThread</a></code></div>
+                <p>The canonical <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> containing the <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code> and its <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock">frameClock</a></code> for the calling thread.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -95,8 +95,8 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#Main()">Main</a></code></div>
-                <p>The <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> containing the <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code> and its <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock()">frameClock</a></code> for the process's main thread.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#Main">Main</a></code></div>
+                <p>The <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> containing the <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code> and its <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock">frameClock</a></code> for the process's main thread.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -150,7 +150,7 @@
             <tr>
               <td><code><a href="https://developer.android.com/reference/android/view/Choreographer.html">Choreographer</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer()">choreographer</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer">choreographer</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -159,8 +159,8 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock()">frameClock</a></code></div>
-                <p>A <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code> associated with this <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code>'s <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer()">choreographer</a></code> that may be used to await <code><a href="https://developer.android.com/reference/android/view/Choreographer.html">Choreographer</a></code> frame dispatch.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock">frameClock</a></code></div>
+                <p>A <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code> associated with this <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code>'s <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer">choreographer</a></code> that may be used to await <code><a href="https://developer.android.com/reference/android/view/Choreographer.html">Choreographer</a></code> frame dispatch.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -364,32 +364,32 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public companion properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getCurrentThread()"></a><a name="setCurrentThread()"></a><a name="getCurrentThread--"></a><a name="setCurrentThread--"></a>
+        <div class="api-item"><a name="getCurrentThread()"></a><a name="setCurrentThread()"></a><a name="getCurrentThread--"></a><a name="setCurrentThread--"></a><a name="CurrentThread()"></a><a name="currentthread"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="CurrentThread()">CurrentThread</h3>
+              <h3 id="CurrentThread">CurrentThread</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#CurrentThread()">CurrentThread</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></pre>
-          <p>The canonical <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> containing the <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code> and its <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock()">frameClock</a></code> for the calling thread. Returns <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#Main()">Main</a></code> if accessed from the process's main thread.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#CurrentThread">CurrentThread</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></pre>
+          <p>The canonical <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> containing the <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code> and its <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock">frameClock</a></code> for the calling thread. Returns <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#Main">Main</a></code> if accessed from the process's main thread.</p>
           <p>Throws <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-state-exception/index.html">IllegalStateException</a></code> if the calling thread does not have both a <code><a href="https://developer.android.com/reference/android/view/Choreographer.html">Choreographer</a></code> and an active <code><a href="https://developer.android.com/reference/android/os/Looper.html">Looper</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getMain()"></a><a name="setMain()"></a><a name="getMain--"></a><a name="setMain--"></a>
+        <div class="api-item"><a name="getMain()"></a><a name="setMain()"></a><a name="getMain--"></a><a name="setMain--"></a><a name="Main()"></a><a name="main"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Main()">Main</h3>
+              <h3 id="Main">Main</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#Main()">Main</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></pre>
-          <p>The <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> containing the <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code> and its <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock()">frameClock</a></code> for the process's main thread.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#Main">Main</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></pre>
+          <p>The <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code> containing the <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code> and its <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock">frameClock</a></code> for the process's main thread.</p>
         </div>
       </div>
     </devsite-filter >
@@ -415,30 +415,30 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getChoreographer()"></a><a name="setChoreographer()"></a><a name="getChoreographer--"></a><a name="setChoreographer--"></a>
+        <div class="api-item"><a name="getChoreographer()"></a><a name="setChoreographer()"></a><a name="getChoreographer--"></a><a name="setChoreographer--"></a><a name="choreographer()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="choreographer()">choreographer</h3>
+              <h3 id="choreographer">choreographer</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer()">choreographer</a>:&nbsp;<a href="https://developer.android.com/reference/android/view/Choreographer.html">Choreographer</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer">choreographer</a>:&nbsp;<a href="https://developer.android.com/reference/android/view/Choreographer.html">Choreographer</a></pre>
         </div>
-        <div class="api-item"><a name="getFrameClock()"></a><a name="setFrameClock()"></a><a name="getFrameClock--"></a><a name="setFrameClock--"></a>
+        <div class="api-item"><a name="getFrameClock()"></a><a name="setFrameClock()"></a><a name="getFrameClock--"></a><a name="setFrameClock--"></a><a name="frameClock()"></a><a name="frameclock"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="frameClock()">frameClock</h3>
+              <h3 id="frameClock">frameClock</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock()">frameClock</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></pre>
-          <p>A <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code> associated with this <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code>'s <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer()">choreographer</a></code> that may be used to await <code><a href="https://developer.android.com/reference/android/view/Choreographer.html">Choreographer</a></code> frame dispatch.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#frameClock">frameClock</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></pre>
+          <p>A <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code> associated with this <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html">AndroidUiDispatcher</a></code>'s <code><a href="/reference/kotlin/androidx/compose/ui/platform/AndroidUiDispatcher.html#choreographer">choreographer</a></code> that may be used to await <code><a href="https://developer.android.com/reference/android/view/Choreographer.html">Choreographer</a></code> frame dispatch.</p>
         </div>
       </div>
     </devsite-filter >

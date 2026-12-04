@@ -22,9 +22,9 @@
       <meta itemprop="property" content="(androidx.compose.ui.layout.Placeable).placeWithLayer(kotlin.Int,kotlin.Int,androidx.compose.ui.graphics.layer.GraphicsLayer,kotlin.Float)">
       <meta itemprop="property" content="(androidx.compose.ui.layout.Placeable).placeWithLayer(kotlin.Int,kotlin.Int,kotlin.Float,kotlin.Function1)">
       <meta itemprop="property" content="withMotionFrameOfReferencePlacement(kotlin.Function1)">
-      <meta itemprop="property" content="coordinates()">
-      <meta itemprop="property" content="parentLayoutDirection()">
-      <meta itemprop="property" content="parentWidth()">
+      <meta itemprop="property" content="coordinates">
+      <meta itemprop="property" content="parentLayoutDirection">
+      <meta itemprop="property" content="parentWidth">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -257,7 +257,7 @@
             <tr>
               <td><code>open <a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates()">coordinates</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates">coordinates</a></code></div>
                 <p>The <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> of this layout, if known or <code>null</code> if the layout hasn't been placed yet.</p>
               </td>
               <td>
@@ -285,7 +285,7 @@
             <tr>
               <td><code>abstract <a href="/reference/kotlin/androidx/compose/ui/unit/LayoutDirection.html">LayoutDirection</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#parentLayoutDirection()">parentLayoutDirection</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#parentLayoutDirection">parentLayoutDirection</a></code></div>
                 <p>Keeps the layout direction of the parent of the placeable that is being places using current <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html">PlacementScope</a></code>.</p>
               </td>
               <td>
@@ -295,7 +295,7 @@
             <tr>
               <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#parentWidth()">parentWidth</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#parentWidth">parentWidth</a></code></div>
                 <p>Keeps the parent layout node's width to make the automatic mirroring of the position in RTL environment.</p>
               </td>
               <td>
@@ -960,19 +960,19 @@ Box(Modifier.layout { measurable, constraints -&gt;
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCoordinates()"></a><a name="setCoordinates()"></a><a name="getCoordinates--"></a><a name="setCoordinates--"></a>
+        <div class="api-item"><a name="getCoordinates()"></a><a name="setCoordinates()"></a><a name="getCoordinates--"></a><a name="setCoordinates--"></a><a name="coordinates()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="coordinates()">coordinates</h3>
+              <h3 id="coordinates">coordinates</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates()">coordinates</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</pre>
-          <p>The <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> of this layout, if known or <code>null</code> if the layout hasn't been placed yet. <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates()">coordinates</a></code> will be <code>null</code> when determining alignment lines, preventing alignment lines from depending on absolute coordinates.</p>
-          <p>When <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates()">coordinates</a></code> is <code>null</code>, there will always be a follow-up placement call in which <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates()">coordinates</a></code> is not-<code>null</code>.</p>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates">coordinates</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</pre>
+          <p>The <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> of this layout, if known or <code>null</code> if the layout hasn't been placed yet. <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates">coordinates</a></code> will be <code>null</code> when determining alignment lines, preventing alignment lines from depending on absolute coordinates.</p>
+          <p>When <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates">coordinates</a></code> is <code>null</code>, there will always be a follow-up placement call in which <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#coordinates">coordinates</a></code> is not-<code>null</code>.</p>
           <p>If you read a position from the coordinates during the placement block the block will be automatically re-executed when the parent layout changes a position. If you don't read it the placement block execution can be skipped as an optimization.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.runtime.Composable
@@ -1055,30 +1055,30 @@ fun FirstItemHalf(modifier: Modifier = Modifier, content: @Composable () -&gt; U
       <div class="list">
         <h2 data-title="platform-Common/All">Protected properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getParentLayoutDirection()"></a><a name="setParentLayoutDirection()"></a><a name="getParentLayoutDirection--"></a><a name="setParentLayoutDirection--"></a>
+        <div class="api-item"><a name="getParentLayoutDirection()"></a><a name="setParentLayoutDirection()"></a><a name="getParentLayoutDirection--"></a><a name="setParentLayoutDirection--"></a><a name="parentLayoutDirection()"></a><a name="parentlayoutdirection"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="parentLayoutDirection()">parentLayoutDirection</h3>
+              <h3 id="parentLayoutDirection">parentLayoutDirection</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">protected&nbsp;abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#parentLayoutDirection()">parentLayoutDirection</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/unit/LayoutDirection.html">LayoutDirection</a></pre>
+          <pre class="api-signature no-pretty-print">protected&nbsp;abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#parentLayoutDirection">parentLayoutDirection</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/unit/LayoutDirection.html">LayoutDirection</a></pre>
           <p>Keeps the layout direction of the parent of the placeable that is being places using current <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html">PlacementScope</a></code>. Used to support automatic position mirroring for convenient RTL support in custom layouts.</p>
         </div>
-        <div class="api-item"><a name="getParentWidth()"></a><a name="setParentWidth()"></a><a name="getParentWidth--"></a><a name="setParentWidth--"></a>
+        <div class="api-item"><a name="getParentWidth()"></a><a name="setParentWidth()"></a><a name="getParentWidth--"></a><a name="setParentWidth--"></a><a name="parentWidth()"></a><a name="parentwidth"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="parentWidth()">parentWidth</h3>
+              <h3 id="parentWidth">parentWidth</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">protected&nbsp;abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#parentWidth()">parentWidth</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">protected&nbsp;abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#parentWidth">parentWidth</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>Keeps the parent layout node's width to make the automatic mirroring of the position in RTL environment. If the value is zero, than the <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.html">Placeable</a></code> will be be placed to the original position (position will not be mirrored).</p>
         </div>
       </div>

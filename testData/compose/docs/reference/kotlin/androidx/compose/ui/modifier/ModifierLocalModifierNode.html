@@ -9,8 +9,8 @@
       <meta itemprop="name" content="ModifierLocalModifierNode">
       <meta itemprop="path" content="androidx.compose.ui.modifier">
       <meta itemprop="property" content="provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">
-      <meta itemprop="property" content="(androidx.compose.ui.modifier.ModifierLocal).current()">
-      <meta itemprop="property" content="providedValues()">
+      <meta itemprop="property" content="(androidx.compose.ui.modifier.ModifierLocal).current">
+      <meta itemprop="property" content="providedValues">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -169,7 +169,7 @@ fun Modifier.provideLogger(logger: Logger) = this then ProvideLoggerElement(logg
             <tr>
               <td><code>open T</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocal.html">ModifierLocal</a>&lt;T&gt;.<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#(androidx.compose.ui.modifier.ModifierLocal).current()">current</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocal.html">ModifierLocal</a>&lt;T&gt;.<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#(androidx.compose.ui.modifier.ModifierLocal).current">current</a></code></div>
                 <p>Read a <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocal.html">ModifierLocal</a></code> that was provided by other modifiers to the left of this modifier, or above this modifier in the layout tree.</p>
               </td>
               <td>
@@ -179,7 +179,7 @@ fun Modifier.provideLogger(logger: Logger) = this then ProvideLoggerElement(logg
             <tr>
               <td><code>open <a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalMap.html">ModifierLocalMap</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#providedValues()">providedValues</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#providedValues">providedValues</a></code></div>
                 <p>The map of provided ModifierLocal <-> value pairs that this node is providing.</p>
               </td>
               <td>
@@ -212,7 +212,7 @@ fun Modifier.provideLogger(logger: Logger) = this then ProvideLoggerElement(logg
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html#node()">node</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html#node">node</a></code></div>
                           <p>A reference of the <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code> that holds this node's position in the node hierarchy.</p>
                         </td>
                         <td>
@@ -243,8 +243,8 @@ fun Modifier.provideLogger(logger: Logger) = this then ProvideLoggerElement(logg
             </div>
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;&lt;T&nbsp;:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a>?&gt; <a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">provide</a>(key:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocal.html">ModifierLocal</a>&lt;T&gt;,&nbsp;value:&nbsp;T):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>This method will cause this node to provide a new <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">value</a></code> for <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">key</a></code>. This can be called at any time on the UI thread, but in order to use this API, <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#providedValues()">providedValues</a></code> must be implemented and <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">key</a></code> must be a key that was included in it.</p>
-          <p>By providing this new value, any <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html">ModifierLocalModifierNode</a></code> below it in the tree will read this <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">value</a></code> when reading <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#(androidx.compose.ui.modifier.ModifierLocal).current()">current</a></code>, until another <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html">ModifierLocalModifierNode</a></code> provides a value for the same <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">key</a></code>, however, consuming <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html">ModifierLocalModifierNode</a></code>s will NOT be notified that a new value was provided.</p>
+          <p>This method will cause this node to provide a new <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">value</a></code> for <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">key</a></code>. This can be called at any time on the UI thread, but in order to use this API, <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#providedValues">providedValues</a></code> must be implemented and <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">key</a></code> must be a key that was included in it.</p>
+          <p>By providing this new value, any <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html">ModifierLocalModifierNode</a></code> below it in the tree will read this <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">value</a></code> when reading <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#(androidx.compose.ui.modifier.ModifierLocal).current">current</a></code>, until another <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html">ModifierLocalModifierNode</a></code> provides a value for the same <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">key</a></code>, however, consuming <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html">ModifierLocalModifierNode</a></code>s will NOT be notified that a new value was provided.</p>
         </div>
       </div>
     </devsite-filter >
@@ -252,30 +252,30 @@ fun Modifier.provideLogger(logger: Logger) = this then ProvideLoggerElement(logg
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="(androidx.compose.ui.modifier.ModifierLocal).getCurrent()"></a><a name="(androidx.compose.ui.modifier.ModifierLocal).setCurrent()"></a><a name="-androidx.compose.ui.modifier.ModifierLocal-.getCurrent--"></a><a name="-androidx.compose.ui.modifier.ModifierLocal-.setCurrent--"></a>
+        <div class="api-item"><a name="(androidx.compose.ui.modifier.ModifierLocal).getCurrent()"></a><a name="(androidx.compose.ui.modifier.ModifierLocal).setCurrent()"></a><a name="-androidx.compose.ui.modifier.ModifierLocal-.getCurrent--"></a><a name="-androidx.compose.ui.modifier.ModifierLocal-.setCurrent--"></a><a name="(androidx.compose.ui.modifier.ModifierLocal).current()"></a><a name="current"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="(androidx.compose.ui.modifier.ModifierLocal).current()">ModifierLocal.current</h3>
+              <h3 id="(androidx.compose.ui.modifier.ModifierLocal).current">ModifierLocal.current</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocal.html">ModifierLocal</a>&lt;T&gt;.<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#(androidx.compose.ui.modifier.ModifierLocal).current()">current</a>:&nbsp;T</pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocal.html">ModifierLocal</a>&lt;T&gt;.<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#(androidx.compose.ui.modifier.ModifierLocal).current">current</a>:&nbsp;T</pre>
           <p>Read a <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocal.html">ModifierLocal</a></code> that was provided by other modifiers to the left of this modifier, or above this modifier in the layout tree.</p>
         </div>
-        <div class="api-item"><a name="getProvidedValues()"></a><a name="setProvidedValues()"></a><a name="getProvidedValues--"></a><a name="setProvidedValues--"></a>
+        <div class="api-item"><a name="getProvidedValues()"></a><a name="setProvidedValues()"></a><a name="getProvidedValues--"></a><a name="setProvidedValues--"></a><a name="providedValues()"></a><a name="providedvalues"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="providedValues()">providedValues</h3>
+              <h3 id="providedValues">providedValues</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#providedValues()">providedValues</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalMap.html">ModifierLocalMap</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#providedValues">providedValues</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalMap.html">ModifierLocalMap</a></pre>
           <p>The map of provided ModifierLocal <-> value pairs that this node is providing. This value must be overridden if you are going to provide any values. It should be overridden as a field-backed property initialized with values for all of the keys that it will ever possibly provide.</p>
           <p>By default, this property will be set to an empty map, which means that this node will only consume <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocal.html">ModifierLocal</a></code>s and will not provide any new values.</p>
           <p>If you would like to change a value provided in the map over time, you must use the <code><a href="/reference/kotlin/androidx/compose/ui/modifier/ModifierLocalModifierNode.html#provide(androidx.compose.ui.modifier.ModifierLocal,kotlin.Any)">provide</a></code> API.</p>

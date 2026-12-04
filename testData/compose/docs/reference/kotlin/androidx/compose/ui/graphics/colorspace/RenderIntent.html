@@ -9,10 +9,10 @@
       <meta itemprop="name" content="RenderIntent">
       <meta itemprop="path" content="androidx.compose.ui.graphics.colorspace">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="Absolute()">
-      <meta itemprop="property" content="Perceptual()">
-      <meta itemprop="property" content="Relative()">
-      <meta itemprop="property" content="Saturation()">
+      <meta itemprop="property" content="Absolute">
+      <meta itemprop="property" content="Perceptual">
+      <meta itemprop="property" content="Relative">
+      <meta itemprop="property" content="Saturation">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -80,7 +80,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Absolute()">Absolute</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Absolute">Absolute</a></code></div>
                 <p>Colors that are in the destination gamut are left unchanged.</p>
               </td>
               <td>
@@ -90,7 +90,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Perceptual()">Perceptual</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Perceptual">Perceptual</a></code></div>
                 <p>Compresses the source gamut into the destination gamut.</p>
               </td>
               <td>
@@ -100,8 +100,8 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Relative()">Relative</a></code></div>
-                <p>Similar to the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Absolute()">Absolute</a></code> render intent, this render intent matches the closest color in the destination gamut but makes adjustments for the destination white point.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Relative">Relative</a></code></div>
+                <p>Similar to the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Absolute">Absolute</a></code> render intent, this render intent matches the closest color in the destination gamut but makes adjustments for the destination white point.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -110,7 +110,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Saturation()">Saturation</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Saturation">Saturation</a></code></div>
                 <p>Attempts to maintain the relative saturation of colors from the source gamut to the destination gamut, to keep highly saturated colors as saturated as possible.</p>
               </td>
               <td>
@@ -152,59 +152,59 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getAbsolute()"></a><a name="setAbsolute()"></a><a name="getAbsolute--"></a><a name="setAbsolute--"></a>
+        <div class="api-item"><a name="getAbsolute()"></a><a name="setAbsolute()"></a><a name="getAbsolute--"></a><a name="setAbsolute--"></a><a name="Absolute()"></a><a name="absolute"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Absolute()">Absolute</h3>
+              <h3 id="Absolute">Absolute</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Absolute()">Absolute</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Absolute">Absolute</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
           <p>Colors that are in the destination gamut are left unchanged. Colors that fall outside of the destination gamut are mapped to the closest possible color within the gamut of the destination color space (they are clipped).</p>
         </div>
-        <div class="api-item"><a name="getPerceptual()"></a><a name="setPerceptual()"></a><a name="getPerceptual--"></a><a name="setPerceptual--"></a>
+        <div class="api-item"><a name="getPerceptual()"></a><a name="setPerceptual()"></a><a name="getPerceptual--"></a><a name="setPerceptual--"></a><a name="Perceptual()"></a><a name="perceptual"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Perceptual()">Perceptual</h3>
+              <h3 id="Perceptual">Perceptual</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Perceptual()">Perceptual</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Perceptual">Perceptual</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
           <p>Compresses the source gamut into the destination gamut. This render intent affects all colors, inside and outside of destination gamut. The goal of this render intent is to preserve the visual relationship between colors.</p>
-          <p>This render intent is currently not implemented and behaves like <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Relative()">Relative</a></code>.</p>
+          <p>This render intent is currently not implemented and behaves like <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Relative">Relative</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getRelative()"></a><a name="setRelative()"></a><a name="getRelative--"></a><a name="setRelative--"></a>
+        <div class="api-item"><a name="getRelative()"></a><a name="setRelative()"></a><a name="getRelative--"></a><a name="setRelative--"></a><a name="Relative()"></a><a name="relative"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Relative()">Relative</h3>
+              <h3 id="Relative">Relative</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Relative()">Relative</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
-          <p>Similar to the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Absolute()">Absolute</a></code> render intent, this render intent matches the closest color in the destination gamut but makes adjustments for the destination white point.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Relative">Relative</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
+          <p>Similar to the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Absolute">Absolute</a></code> render intent, this render intent matches the closest color in the destination gamut but makes adjustments for the destination white point.</p>
         </div>
-        <div class="api-item"><a name="getSaturation()"></a><a name="setSaturation()"></a><a name="getSaturation--"></a><a name="setSaturation--"></a>
+        <div class="api-item"><a name="getSaturation()"></a><a name="setSaturation()"></a><a name="getSaturation--"></a><a name="setSaturation--"></a><a name="Saturation()"></a><a name="saturation"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Saturation()">Saturation</h3>
+              <h3 id="Saturation">Saturation</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Saturation()">Saturation</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Saturation">Saturation</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
           <p>Attempts to maintain the relative saturation of colors from the source gamut to the destination gamut, to keep highly saturated colors as saturated as possible.</p>
-          <p>This render intent is currently not implemented and behaves like <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Relative()">Relative</a></code>.</p>
+          <p>This render intent is currently not implemented and behaves like <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html#Relative">Relative</a></code>.</p>
         </div>
       </div>
     </devsite-filter >

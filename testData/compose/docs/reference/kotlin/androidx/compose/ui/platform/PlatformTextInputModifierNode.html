@@ -135,7 +135,7 @@ class PlatformTextInputModifierNodeSample : Modifier.Node(),
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html#node()">node</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html#node">node</a></code></div>
                           <p>A reference of the <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code> that holds this node's position in the node hierarchy.</p>
                         </td>
                         <td>
@@ -187,7 +187,7 @@ class PlatformTextInputModifierNodeSample : Modifier.Node(),
               <p>The system closes the connection. This behavior currently only exists on Android depending on OS version. Android platform may intermittently close the active connection to immediately start it back again. In these cases the session will not be prematurely closed, so that it can serve the follow-up requests.</p>
             </li>
           </ul>
-          <p>This function should only be called from the modifier node's <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#coroutineScope()">coroutineScope</a></code>. If it is not, the session will <em>not</em> automatically be closed if the modifier is detached.</p>
+          <p>This function should only be called from the modifier node's <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#coroutineScope">coroutineScope</a></code>. If it is not, the session will <em>not</em> automatically be closed if the modifier is detached.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusEventModifierNode

@@ -11,7 +11,7 @@
       <meta itemprop="property" content="cancel(&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CancellationException)">
       <meta itemprop="property" content="sendFrame(kotlin.Long)">
       <meta itemprop="property" content="withFrameNanos(kotlin.Function1)">
-      <meta itemprop="property" content="hasAwaiters()">
+      <meta itemprop="property" content="hasAwaiters">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -43,7 +43,7 @@
     <hr>
     <p>A simple frame clock.</p>
     <p>This implementation is intended for low-contention environments involving low total numbers of threads in a pool on the order of ~number of CPU cores available for UI recomposition work, while avoiding additional allocation where possible.</p>
-    <p><code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#onNewAwaiters()">onNewAwaiters</a></code> will be invoked whenever the number of awaiters has changed from 0 to 1. If <code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#onNewAwaiters()">onNewAwaiters</a></code> <b>fails</b> by throwing an exception it will permanently fail this <code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html">BroadcastFrameClock</a></code>; all current and future awaiters will resume with the thrown exception.</p>
+    <p><code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#onNewAwaiters">onNewAwaiters</a></code> will be invoked whenever the number of awaiters has changed from 0 to 1. If <code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#onNewAwaiters">onNewAwaiters</a></code> <b>fails</b> by throwing an exception it will permanently fail this <code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html">BroadcastFrameClock</a></code>; all current and future awaiters will resume with the thrown exception.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -135,7 +135,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#hasAwaiters()">hasAwaiters</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#hasAwaiters">hasAwaiters</a></code></div>
                 <p><code>true</code> if there are any callers of <code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> awaiting to run for a pending frame.</p>
               </td>
               <td>
@@ -249,7 +249,7 @@
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/-key/index.html">CoroutineContext.Key</a>&lt;*&gt;</code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html#key()">key</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html#key">key</a></code></div>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -333,17 +333,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getHasAwaiters()"></a><a name="setHasAwaiters()"></a><a name="getHasAwaiters--"></a><a name="setHasAwaiters--"></a>
+        <div class="api-item"><a name="getHasAwaiters()"></a><a name="setHasAwaiters()"></a><a name="getHasAwaiters--"></a><a name="setHasAwaiters--"></a><a name="hasAwaiters()"></a><a name="hasawaiters"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="hasAwaiters()">hasAwaiters</h3>
+              <h3 id="hasAwaiters">hasAwaiters</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#hasAwaiters()">hasAwaiters</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#hasAwaiters">hasAwaiters</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p><code>true</code> if there are any callers of <code><a href="/reference/kotlin/androidx/compose/runtime/BroadcastFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> awaiting to run for a pending frame.</p>
         </div>
       </div>

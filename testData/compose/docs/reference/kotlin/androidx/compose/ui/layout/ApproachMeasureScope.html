@@ -38,7 +38,7 @@
     </devsite-filter >
     <hr>
     <p><code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachMeasureScope.html">ApproachMeasureScope</a></code> provides access to lookahead results to allow <code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachLayoutModifierNode.html">ApproachLayoutModifierNode</a></code> to leverage lookahead results to define how measurements and placements approach their destination.</p>
-    <p><code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachIntrinsicMeasureScope.html#lookaheadSize()">ApproachMeasureScope.lookaheadSize</a></code> provides the target size of the layout. By knowing the target size and position, layout adjustments such as animations can be defined in <code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachLayoutModifierNode.html">ApproachLayoutModifierNode</a></code> to morph the layout gradually in both size and position to arrive at its precalculated bounds.</p>
+    <p><code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachIntrinsicMeasureScope.html#lookaheadSize">ApproachMeasureScope.lookaheadSize</a></code> provides the target size of the layout. By knowing the target size and position, layout adjustments such as animations can be defined in <code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachLayoutModifierNode.html">ApproachLayoutModifierNode</a></code> to morph the layout gradually in both size and position to arrive at its precalculated bounds.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive" id="inhmethods">
@@ -274,7 +274,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html">Constraints</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachIntrinsicMeasureScope.html#lookaheadConstraints()">lookaheadConstraints</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachIntrinsicMeasureScope.html#lookaheadConstraints">lookaheadConstraints</a></code></div>
                           <p>Constraints used to measure the layout in the lookahead pass.</p>
                         </td>
                         <td>
@@ -284,8 +284,8 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/IntSize.html">IntSize</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachIntrinsicMeasureScope.html#lookaheadSize()">lookaheadSize</a></code></div>
-                          <p>Size of the <code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachLayoutModifierNode.html">ApproachLayoutModifierNode</a></code> measured during the lookahead pass using <code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachIntrinsicMeasureScope.html#lookaheadConstraints()">lookaheadConstraints</a></code>.</p>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachIntrinsicMeasureScope.html#lookaheadSize">lookaheadSize</a></code></div>
+                          <p>Size of the <code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachLayoutModifierNode.html">ApproachLayoutModifierNode</a></code> measured during the lookahead pass using <code><a href="/reference/kotlin/androidx/compose/ui/layout/ApproachIntrinsicMeasureScope.html#lookaheadConstraints">lookaheadConstraints</a></code>.</p>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -311,7 +311,7 @@
                       <tr>
                         <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html#density()">density</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html#density">density</a></code></div>
                           <p>The logical density of the display.</p>
                         </td>
                         <td>
@@ -338,7 +338,7 @@
                       <tr>
                         <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/unit/FontScaling.html#fontScale()">fontScale</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/unit/FontScaling.html#fontScale">fontScale</a></code></div>
                           <p>Current user preference for the scaling factor for fonts.</p>
                         </td>
                         <td>
@@ -365,7 +365,7 @@
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/IntrinsicMeasureScope.html#isLookingAhead()">isLookingAhead</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/IntrinsicMeasureScope.html#isLookingAhead">isLookingAhead</a></code></div>
                           <p>This indicates whether the ongoing measurement is for lookahead pass.</p>
                         </td>
                         <td>
@@ -375,7 +375,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/LayoutDirection.html">LayoutDirection</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/IntrinsicMeasureScope.html#layoutDirection()">layoutDirection</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/IntrinsicMeasureScope.html#layoutDirection">layoutDirection</a></code></div>
                           <p>The <code><a href="/reference/kotlin/androidx/compose/ui/unit/LayoutDirection.html">LayoutDirection</a></code> of the <code>Layout</code> or <code>LayoutModifier</code> using the measure scope to measure their children.</p>
                         </td>
                         <td>

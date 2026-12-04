@@ -10,7 +10,7 @@
       <meta itemprop="path" content="androidx.compose.ui.autofill">
       <meta itemprop="property" content="performAutofill(kotlin.Int,kotlin.String)">
       <meta itemprop="property" content="plusAssign(androidx.compose.ui.autofill.AutofillNode)">
-      <meta itemprop="property" content="children()">
+      <meta itemprop="property" content="children">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -42,7 +42,7 @@
     <hr>
     <p>The autofill tree is a temporary data structure that is used before the Semantics Tree is implemented. This data structure is used by compose components to set autofill hints (via <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html">AutofillNode</a></code>s). It is also used  by the autofill framework to communicate with Compose components (by calling <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillTree.html#performAutofill(kotlin.Int,kotlin.String)">performAutofill</a></code>).</p>
     <p>The <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillTree.html">AutofillTree</a></code> will be replaced by Autofill Semantics (b/138604305).</p>
-    <p>Since this is a temporary implementation, it is implemented as a list of <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillTree.html#children()">children</a></code>, which is essentially a tree of height = 1</p>
+    <p>Since this is a temporary implementation, it is implemented as a list of <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillTree.html#children">children</a></code>, which is essentially a tree of height = 1</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -124,7 +124,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-mutable-map/index.html">MutableMap</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html">AutofillNode</a>&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillTree.html#children()">children</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillTree.html#children">children</a></code></div>
                 <p>A map which contains <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html">AutofillNode</a></code>s, where every node represents an autofillable field.</p>
               </td>
               <td>
@@ -189,17 +189,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getChildren()"></a><a name="setChildren()"></a><a name="getChildren--"></a><a name="setChildren--"></a>
+        <div class="api-item"><a name="getChildren()"></a><a name="setChildren()"></a><a name="getChildren--"></a><a name="setChildren--"></a><a name="children()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="children()">children</h3>
+              <h3 id="children">children</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillTree.html#children()">children</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-mutable-map/index.html">MutableMap</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html">AutofillNode</a>&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillTree.html#children">children</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-mutable-map/index.html">MutableMap</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html">AutofillNode</a>&gt;</pre>
           <p>A map which contains <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html">AutofillNode</a></code>s, where every node represents an autofillable field.</p>
         </div>
       </div>

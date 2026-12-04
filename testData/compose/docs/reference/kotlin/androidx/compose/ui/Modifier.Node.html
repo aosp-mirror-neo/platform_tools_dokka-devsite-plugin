@@ -12,10 +12,10 @@
       <meta itemprop="property" content="onDetach()">
       <meta itemprop="property" content="onReset()">
       <meta itemprop="property" content="sideEffect(kotlin.Function0)">
-      <meta itemprop="property" content="coroutineScope()">
-      <meta itemprop="property" content="isAttached()">
-      <meta itemprop="property" content="node()">
-      <meta itemprop="property" content="shouldAutoInvalidate()">
+      <meta itemprop="property" content="coroutineScope">
+      <meta itemprop="property" content="isAttached">
+      <meta itemprop="property" content="node">
+      <meta itemprop="property" content="shouldAutoInvalidate">
       <meta itemprop="property" content="(androidx.compose.ui.Modifier.Node).observeReads(kotlin.Function0)">
       <meta itemprop="language" content="KOTLIN">
     </div>
@@ -239,7 +239,7 @@
             <tr>
               <td><code>CoroutineScope</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#coroutineScope()">coroutineScope</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#coroutineScope">coroutineScope</a></code></div>
                 <p>A CoroutineScope that can be used to launch tasks that should run while the node is attached.</p>
               </td>
               <td>
@@ -249,7 +249,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#isAttached()">isAttached</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#isAttached">isAttached</a></code></div>
                 <p>Indicates that the node is attached to a <code><a href="/reference/kotlin/androidx/compose/ui/layout/Layout.composable.html#Layout(kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.layout.MeasurePolicy)">androidx.compose.ui.layout.Layout</a></code> which is part of the UI tree.</p>
               </td>
               <td>
@@ -259,7 +259,7 @@
             <tr>
               <td><code>final <a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#node()">node</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#node">node</a></code></div>
                 <p>A reference of the <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code> that holds this node's position in the node hierarchy.</p>
               </td>
               <td>
@@ -269,7 +269,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#shouldAutoInvalidate()">shouldAutoInvalidate</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#shouldAutoInvalidate">shouldAutoInvalidate</a></code></div>
                 <p>If this property returns <code>true</code>, then nodes will be automatically invalidated after the modifier update completes (For example, if the returned Node is a <code><a href="/reference/kotlin/androidx/compose/ui/node/DrawModifierNode.html">DrawModifierNode</a></code>, its <code><a href="/reference/kotlin/androidx/compose/ui/node/package-summary.html#(androidx.compose.ui.node.DrawModifierNode).invalidateDraw()">DrawModifierNode.invalidateDraw</a></code> function will be invoked automatically as part of auto invalidation).</p>
               </td>
               <td>
@@ -399,7 +399,7 @@ class SelectableNode : Modifier.Node() {
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/ExperimentalComposeUiApi.html">ExperimentalComposeUiApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#sideEffect(kotlin.Function0)">sideEffect</a>(effect:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>This can be called to register <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#sideEffect(kotlin.Function0)">effect</a></code> as a function to be executed after all of the changes to the tree are applied.</p>
-          <p>This API can only be called if the node <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#isAttached()">isAttached</a></code>.</p>
+          <p>This API can only be called if the node <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#isAttached">isAttached</a></code>.</p>
         </div>
       </div>
     </devsite-filter >
@@ -407,17 +407,17 @@ class SelectableNode : Modifier.Node() {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCoroutineScope()"></a><a name="setCoroutineScope()"></a><a name="getCoroutineScope--"></a><a name="setCoroutineScope--"></a>
+        <div class="api-item"><a name="getCoroutineScope()"></a><a name="setCoroutineScope()"></a><a name="getCoroutineScope--"></a><a name="setCoroutineScope--"></a><a name="coroutineScope()"></a><a name="coroutinescope"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="coroutineScope()">coroutineScope</h3>
+              <h3 id="coroutineScope">coroutineScope</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#coroutineScope()">coroutineScope</a>:&nbsp;CoroutineScope</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#coroutineScope">coroutineScope</a>:&nbsp;CoroutineScope</pre>
           <p>A CoroutineScope that can be used to launch tasks that should run while the node is attached.</p>
           <p>The scope is accessible between <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#onAttach()">onAttach</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#onDetach()">onDetach</a></code> calls, and will be cancelled after the node is detached (after <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#onDetach()">onDetach</a></code> returns).</p>
           <pre class="prettyprint lang-kotlin">
@@ -455,17 +455,17 @@ class AnimatedNode : Modifier.Node() {
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getIsAttached()"></a><a name="setIsAttached()"></a><a name="getIsAttached--"></a><a name="setIsAttached--"></a>
+        <div class="api-item"><a name="getIsAttached()"></a><a name="setIsAttached()"></a><a name="getIsAttached--"></a><a name="setIsAttached--"></a><a name="isAttached()"></a><a name="isattached"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isAttached()">isAttached</h3>
+              <h3 id="isAttached">isAttached</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#isAttached()">isAttached</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#isAttached">isAttached</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Indicates that the node is attached to a <code><a href="/reference/kotlin/androidx/compose/ui/layout/Layout.composable.html#Layout(kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.layout.MeasurePolicy)">androidx.compose.ui.layout.Layout</a></code> which is part of the UI tree. This will get set to true right before <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#onAttach()">onAttach</a></code> is called, and set to false right after <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#onDetach()">onDetach</a></code> is called.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -491,30 +491,30 @@ class AnimatedNode : Modifier.Node() {
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getNode()"></a><a name="setNode()"></a><a name="getNode--"></a><a name="setNode--"></a>
+        <div class="api-item"><a name="getNode()"></a><a name="setNode()"></a><a name="getNode--"></a><a name="setNode--"></a><a name="node()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="node()">node</h3>
+              <h3 id="node">node</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">final&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#node()">node</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></pre>
+          <pre class="api-signature no-pretty-print">final&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#node">node</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></pre>
           <p>A reference of the <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code> that holds this node's position in the node hierarchy. If the node is a delegate of another node, this will point to the root delegating node that is actually part of the node tree. Otherwise, this will point to itself.</p>
         </div>
-        <div class="api-item"><a name="getShouldAutoInvalidate()"></a><a name="setShouldAutoInvalidate()"></a><a name="getShouldAutoInvalidate--"></a><a name="setShouldAutoInvalidate--"></a>
+        <div class="api-item"><a name="getShouldAutoInvalidate()"></a><a name="setShouldAutoInvalidate()"></a><a name="getShouldAutoInvalidate--"></a><a name="setShouldAutoInvalidate--"></a><a name="shouldAutoInvalidate()"></a><a name="shouldautoinvalidate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="shouldAutoInvalidate()">shouldAutoInvalidate</h3>
+              <h3 id="shouldAutoInvalidate">shouldAutoInvalidate</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#shouldAutoInvalidate()">shouldAutoInvalidate</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html#shouldAutoInvalidate">shouldAutoInvalidate</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>If this property returns <code>true</code>, then nodes will be automatically invalidated after the modifier update completes (For example, if the returned Node is a <code><a href="/reference/kotlin/androidx/compose/ui/node/DrawModifierNode.html">DrawModifierNode</a></code>, its <code><a href="/reference/kotlin/androidx/compose/ui/node/package-summary.html#(androidx.compose.ui.node.DrawModifierNode).invalidateDraw()">DrawModifierNode.invalidateDraw</a></code> function will be invoked automatically as part of auto invalidation).</p>
           <p>This is enabled by default, and provides a convenient mechanism to schedule invalidation and apply changes made to the modifier. You may choose to set this to <code>false</code> if your modifier has auto-invalidatable properties that do not frequently require invalidation to improve performance by skipping unnecessary invalidation. If <code>autoInvalidate</code> is set to <code>false</code>, you must call the appropriate invalidate functions manually when the modifier is updated or else the updates may not be reflected in the UI appropriately.</p>
         </div>

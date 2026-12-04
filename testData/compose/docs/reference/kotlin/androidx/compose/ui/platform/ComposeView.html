@@ -11,8 +11,8 @@
       <meta itemprop="property" content="Content()">
       <meta itemprop="property" content="getAccessibilityClassName()">
       <meta itemprop="property" content="setContent(kotlin.Function0)">
-      <meta itemprop="property" content="accessibilityClassName()">
-      <meta itemprop="property" content="shouldCreateCompositionOnAttachedToWindow()">
+      <meta itemprop="property" content="accessibilityClassName">
+      <meta itemprop="property" content="shouldCreateCompositionOnAttachedToWindow">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -74,7 +74,7 @@
     </div>
     <hr>
     <p>A <code><a href="https://developer.android.com/reference/android/view/View.html">android.view.View</a></code> that can host Jetpack Compose UI content. Use <code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#setContent(kotlin.Function0)">setContent</a></code> to supply the content composable function for the view.</p>
-    <p>By default, the composition is disposed according to <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default()">ViewCompositionStrategy.Default</a></code>. Call <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#disposeComposition()">disposeComposition</a></code> to dispose of the underlying composition earlier, or if the view is never initially attached to a window. (The requirement to dispose of the composition explicitly in the event that the view is never (re)attached is temporary.)</p>
+    <p>By default, the composition is disposed according to <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default">ViewCompositionStrategy.Default</a></code>. Call <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#disposeComposition()">disposeComposition</a></code> to dispose of the underlying composition earlier, or if the view is never initially attached to a window. (The requirement to dispose of the composition explicitly in the event that the view is never (re)attached is temporary.)</p>
     <p><code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html">ComposeView</a></code> only supports being added into view hierarchies propagating <code><a href="https://developer.android.com/reference/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> and <code><a href="https://developer.android.com/reference/androidx/savedstate/SavedStateRegistryOwner.html">SavedStateRegistryOwner</a></code> via <code><a href="https://developer.android.com/reference/androidx/lifecycle/package-summary.html">androidx.lifecycle.setViewTreeLifecycleOwner</a></code> and <code><a href="https://developer.android.com/reference/androidx/savedstate/package-summary.html">androidx.savedstate.setViewTreeSavedStateRegistryOwner</a></code>. In most cases you will already have it set up correctly as <code><a href="https://developer.android.com/reference/androidx/activity/ComponentActivity.html">androidx.activity.ComponentActivity</a></code>, androidx.fragment.app.Fragment and androidx.navigation.NavController will provide the correct values.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
@@ -166,7 +166,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#accessibilityClassName()">accessibilityClassName</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#accessibilityClassName">accessibilityClassName</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -193,7 +193,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#shouldCreateCompositionOnAttachedToWindow()">shouldCreateCompositionOnAttachedToWindow</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#shouldCreateCompositionOnAttachedToWindow">shouldCreateCompositionOnAttachedToWindow</a></code></div>
                 <p>If <code>true</code>, this View's composition will be created when it becomes attached to a window for the first time.</p>
               </td>
               <td>
@@ -5341,7 +5341,7 @@
                       <tr>
                         <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#hasComposition()">hasComposition</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#hasComposition">hasComposition</a></code></div>
                           <p><code>true</code> if this View is host to an active Compose UI composition.</p>
                         </td>
                         <td>
@@ -5351,7 +5351,7 @@
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#isTransitionGroup()">isTransitionGroup</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#isTransitionGroup">isTransitionGroup</a></code></div>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -8203,17 +8203,17 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getAccessibilityClassName()"></a><a name="setAccessibilityClassName()"></a><a name="getAccessibilityClassName--"></a><a name="setAccessibilityClassName--"></a>
+        <div class="api-item"><a name="getAccessibilityClassName()"></a><a name="setAccessibilityClassName()"></a><a name="getAccessibilityClassName--"></a><a name="setAccessibilityClassName--"></a><a name="accessibilityClassName()"></a><a name="accessibilityclassname"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="accessibilityClassName()">accessibilityClassName</h3>
+              <h3 id="accessibilityClassName">accessibilityClassName</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#accessibilityClassName()">accessibilityClassName</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#accessibilityClassName">accessibilityClassName</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></pre>
         </div>
       </div>
     </devsite-filter >
@@ -8221,17 +8221,17 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Protected properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getShouldCreateCompositionOnAttachedToWindow()"></a><a name="setShouldCreateCompositionOnAttachedToWindow()"></a><a name="getShouldCreateCompositionOnAttachedToWindow--"></a><a name="setShouldCreateCompositionOnAttachedToWindow--"></a>
+        <div class="api-item"><a name="getShouldCreateCompositionOnAttachedToWindow()"></a><a name="setShouldCreateCompositionOnAttachedToWindow()"></a><a name="getShouldCreateCompositionOnAttachedToWindow--"></a><a name="setShouldCreateCompositionOnAttachedToWindow--"></a><a name="shouldCreateCompositionOnAttachedToWindow()"></a><a name="shouldcreatecompositiononattachedtowindow"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="shouldCreateCompositionOnAttachedToWindow()">shouldCreateCompositionOnAttachedToWindow</h3>
+              <h3 id="shouldCreateCompositionOnAttachedToWindow">shouldCreateCompositionOnAttachedToWindow</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">protected&nbsp;open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#shouldCreateCompositionOnAttachedToWindow()">shouldCreateCompositionOnAttachedToWindow</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">protected&nbsp;open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html#shouldCreateCompositionOnAttachedToWindow">shouldCreateCompositionOnAttachedToWindow</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>If <code>true</code>, this View's composition will be created when it becomes attached to a window for the first time. Defaults to <code>true</code>.</p>
           <p>Subclasses may choose to override this property to prevent this eager initial composition in cases where the view's content is not yet ready. Initial composition will still occur when this view is first measured.</p>
         </div>

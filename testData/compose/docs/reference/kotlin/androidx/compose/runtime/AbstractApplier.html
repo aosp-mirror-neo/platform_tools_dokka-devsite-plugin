@@ -14,8 +14,8 @@
       <meta itemprop="property" content="onClear()">
       <meta itemprop="property" content="(kotlin.collections.MutableList).remove(kotlin.Int,kotlin.Int)">
       <meta itemprop="property" content="up()">
-      <meta itemprop="property" content="current()">
-      <meta itemprop="property" content="root()">
+      <meta itemprop="property" content="current">
+      <meta itemprop="property" content="root">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -275,7 +275,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
               <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#onClear()">onClear</a>()</code></div>
-                <p>Called to perform clearing of the <code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#root()">root</a></code> when <code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#clear()">clear</a></code> is called.</p>
+                <p>Called to perform clearing of the <code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#root">root</a></code> when <code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#clear()">clear</a></code> is called.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -311,7 +311,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
             <tr>
               <td><code>open T</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#current()">current</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#current">current</a></code></div>
                 <p>The node that operations will be applied on at any given time.</p>
               </td>
               <td>
@@ -321,7 +321,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
             <tr>
               <td><code>T</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#root()">root</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#root">root</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -354,7 +354,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
                         <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
                         <td>
                           <div><code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertBottomUp(kotlin.Int,kotlin.Any)">insertBottomUp</a>(index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;instance:&nbsp;T)</code></div>
-                          <p>Indicates that <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertBottomUp(kotlin.Int,kotlin.Any)">instance</a></code> should be inserted as a child of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current()">current</a></code> at <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertBottomUp(kotlin.Int,kotlin.Any)">index</a></code>.</p>
+                          <p>Indicates that <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertBottomUp(kotlin.Int,kotlin.Any)">instance</a></code> should be inserted as a child of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current">current</a></code> at <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertBottomUp(kotlin.Int,kotlin.Any)">index</a></code>.</p>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -364,7 +364,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
                         <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
                         <td>
                           <div><code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertTopDown(kotlin.Int,kotlin.Any)">insertTopDown</a>(index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;instance:&nbsp;T)</code></div>
-                          <p>Indicates that <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertTopDown(kotlin.Int,kotlin.Any)">instance</a></code> should be inserted as a child to <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current()">current</a></code> at <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertTopDown(kotlin.Int,kotlin.Any)">index</a></code>.</p>
+                          <p>Indicates that <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertTopDown(kotlin.Int,kotlin.Any)">instance</a></code> should be inserted as a child to <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current">current</a></code> at <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#insertTopDown(kotlin.Int,kotlin.Any)">index</a></code>.</p>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -374,7 +374,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
                         <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
                         <td>
                           <div><code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#move(kotlin.Int,kotlin.Int,kotlin.Int)">move</a>(from:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;to:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;count:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>)</code></div>
-                          <p>Indicates that <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#move(kotlin.Int,kotlin.Int,kotlin.Int)">count</a></code> children of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current()">current</a></code> should be moved from index <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#move(kotlin.Int,kotlin.Int,kotlin.Int)">from</a></code> to index <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#move(kotlin.Int,kotlin.Int,kotlin.Int)">to</a></code>.</p>
+                          <p>Indicates that <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#move(kotlin.Int,kotlin.Int,kotlin.Int)">count</a></code> children of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current">current</a></code> should be moved from index <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#move(kotlin.Int,kotlin.Int,kotlin.Int)">from</a></code> to index <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#move(kotlin.Int,kotlin.Int,kotlin.Int)">to</a></code>.</p>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -404,7 +404,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
                         <td><code>abstract <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
                         <td>
                           <div><code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#remove(kotlin.Int,kotlin.Int)">remove</a>(index:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;count:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>)</code></div>
-                          <p>Indicates that the children of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current()">current</a></code> from <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#remove(kotlin.Int,kotlin.Int)">index</a></code> to <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#remove(kotlin.Int,kotlin.Int)">index</a></code> + <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#remove(kotlin.Int,kotlin.Int)">count</a></code> should be removed.</p>
+                          <p>Indicates that the children of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current">current</a></code> from <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#remove(kotlin.Int,kotlin.Int)">index</a></code> to <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#remove(kotlin.Int,kotlin.Int)">index</a></code> + <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#remove(kotlin.Int,kotlin.Int)">count</a></code> should be removed.</p>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -465,7 +465,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#down(kotlin.Any)">down</a>(node:&nbsp;T):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Indicates that the applier is getting traversed &quot;down&quot; the tree. When this gets called, <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#down(kotlin.Any)">node</a></code> is expected to be a child of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current()">current</a></code>, and after this operation, <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#down(kotlin.Any)">node</a></code> is expected to be the new <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current()">current</a></code>.</p>
+          <p>Indicates that the applier is getting traversed &quot;down&quot; the tree. When this gets called, <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#down(kotlin.Any)">node</a></code> is expected to be a child of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current">current</a></code>, and after this operation, <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#down(kotlin.Any)">node</a></code> is expected to be the new <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current">current</a></code>.</p>
         </div>
         <div class="api-item"><a name="up--"></a><a name="up"></a>
           <div class="api-name-block">
@@ -478,7 +478,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#up()">up</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Indicates that the applier is getting traversed &quot;up&quot; the tree. After this operation completes, the <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current()">current</a></code> should return the &quot;parent&quot; of the <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current()">current</a></code> node at the beginning of this operation.</p>
+          <p>Indicates that the applier is getting traversed &quot;up&quot; the tree. After this operation completes, the <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current">current</a></code> should return the &quot;parent&quot; of the <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#current">current</a></code> node at the beginning of this operation.</p>
         </div>
       </div>
     </devsite-filter >
@@ -509,7 +509,7 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">protected&nbsp;abstract&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#onClear()">onClear</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Called to perform clearing of the <code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#root()">root</a></code> when <code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#clear()">clear</a></code> is called.</p>
+          <p>Called to perform clearing of the <code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#root">root</a></code> when <code><a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#clear()">clear</a></code> is called.</p>
         </div>
         <div class="api-item"><a name="(kotlin.collections.MutableList).remove(kotlin.Int, kotlin.Int)"></a><a name="-kotlin.collections.MutableList-.remove-kotlin.Int-kotlin.Int-"></a><a name="remove"></a>
           <div class="api-name-block">
@@ -529,30 +529,30 @@ fun runApp(root: GroupNode, parent: CompositionContext) {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCurrent()"></a><a name="setCurrent()"></a><a name="getCurrent--"></a><a name="setCurrent--"></a>
+        <div class="api-item"><a name="getCurrent()"></a><a name="setCurrent()"></a><a name="getCurrent--"></a><a name="setCurrent--"></a><a name="current()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="current()">current</h3>
+              <h3 id="current">current</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;var&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#current()">current</a>:&nbsp;T</pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;var&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#current">current</a>:&nbsp;T</pre>
           <p>The node that operations will be applied on at any given time. It is expected that the value of this property will change as <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#down(kotlin.Any)">down</a></code> and <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html#up()">up</a></code> are called.</p>
         </div>
-        <div class="api-item"><a name="getRoot()"></a><a name="setRoot()"></a><a name="getRoot--"></a><a name="setRoot--"></a>
+        <div class="api-item"><a name="getRoot()"></a><a name="setRoot()"></a><a name="getRoot--"></a><a name="setRoot--"></a><a name="root()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="root()">root</h3>
+              <h3 id="root">root</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#root()">root</a>:&nbsp;T</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/AbstractApplier.html#root">root</a>:&nbsp;T</pre>
         </div>
       </div>
     </devsite-filter >

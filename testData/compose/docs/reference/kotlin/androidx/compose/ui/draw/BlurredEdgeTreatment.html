@@ -8,9 +8,9 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="BlurredEdgeTreatment">
       <meta itemprop="path" content="androidx.compose.ui.draw">
-      <meta itemprop="property" content="shape()">
-      <meta itemprop="property" content="Rectangle()">
-      <meta itemprop="property" content="Unbounded()">
+      <meta itemprop="property" content="shape">
+      <meta itemprop="property" content="Rectangle">
+      <meta itemprop="property" content="Unbounded">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -41,7 +41,7 @@
     </devsite-filter >
     <hr>
     <p>Determines the strategy used to render pixels in the blurred result that may extend beyond the bounds of the original input.</p>
-    <p><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></code> will clip the blur result to the boundaries of the original content and optionally specified <code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#shape()">shape</a></code>.</p>
+    <p><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></code> will clip the blur result to the boundaries of the original content and optionally specified <code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#shape">shape</a></code>.</p>
     <p>Sampling of pixels outside of content bounds will have the same value as the pixels at the closest edge. This is recommended for blurring content that does not contain transparent pixels and ensuring the blurred result does not extend beyond the original bounds (ex. blurring an image)</p>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -56,13 +56,13 @@
         </thead>
         <tbody class="list">
           <tr>
-            <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/TileMode.html#Clamp()">Clamp</a></code></td>
+            <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/TileMode.html#Clamp">Clamp</a></code></td>
             <td>
-              <p>Alternatively using <code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Unbounded()">BlurredEdgeTreatment.Unbounded</a></code> will not clip the blur result to the boundaries of the original content. Sampling of pixels outside of the content bounds will sample transparent black instead. This is recommended for blurring content that is intended to render outside of the original bounds and may contain transparent pixels in the original bounds (ex. blurring an arbitrary shape or text)</p>
+              <p>Alternatively using <code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Unbounded">BlurredEdgeTreatment.Unbounded</a></code> will not clip the blur result to the boundaries of the original content. Sampling of pixels outside of the content bounds will sample transparent black instead. This is recommended for blurring content that is intended to render outside of the original bounds and may contain transparent pixels in the original bounds (ex. blurring an arbitrary shape or text)</p>
             </td>
           </tr>
           <tr>
-            <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/TileMode.html#Decal()">Decal</a></code></td>
+            <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/TileMode.html#Decal">Decal</a></code></td>
             <td></td>
           </tr>
         </tbody>
@@ -86,7 +86,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Rectangle()">Rectangle</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Rectangle">Rectangle</a></code></div>
                 <p>Bounded <code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></code> that clips content bounds to a rectangular shape</p>
               </td>
               <td>
@@ -96,7 +96,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Unbounded()">Unbounded</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Unbounded">Unbounded</a></code></div>
                 <p>Do not clip the blur result to the boundaries of the original content.</p>
               </td>
               <td>
@@ -149,7 +149,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Shape.html">Shape</a>?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#shape()">shape</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#shape">shape</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -163,30 +163,30 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getRectangle()"></a><a name="setRectangle()"></a><a name="getRectangle--"></a><a name="setRectangle--"></a>
+        <div class="api-item"><a name="getRectangle()"></a><a name="setRectangle()"></a><a name="getRectangle--"></a><a name="setRectangle--"></a><a name="Rectangle()"></a><a name="rectangle"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Rectangle()">Rectangle</h3>
+              <h3 id="Rectangle">Rectangle</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Rectangle()">Rectangle</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Rectangle">Rectangle</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></pre>
           <p>Bounded <code><a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></code> that clips content bounds to a rectangular shape</p>
         </div>
-        <div class="api-item"><a name="getUnbounded()"></a><a name="setUnbounded()"></a><a name="getUnbounded--"></a><a name="setUnbounded--"></a>
+        <div class="api-item"><a name="getUnbounded()"></a><a name="setUnbounded()"></a><a name="getUnbounded--"></a><a name="setUnbounded--"></a><a name="Unbounded()"></a><a name="unbounded"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Unbounded()">Unbounded</h3>
+              <h3 id="Unbounded">Unbounded</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Unbounded()">Unbounded</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#Unbounded">Unbounded</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html">BlurredEdgeTreatment</a></pre>
           <p>Do not clip the blur result to the boundaries of the original content. Sampling of pixels outside of the content bounds will sample transparent black instead. This is recommended for blurring content that is intended to render outside of the original bounds and may contain transparent pixels in the original bounds (ex. blurring an arbitrary shape or text)</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -201,7 +201,7 @@
               </thead>
               <tbody class="list">
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/TileMode.html#Decal()">Decal</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/TileMode.html#Decal">Decal</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
@@ -232,17 +232,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getShape()"></a><a name="setShape()"></a><a name="getShape--"></a><a name="setShape--"></a>
+        <div class="api-item"><a name="getShape()"></a><a name="setShape()"></a><a name="getShape--"></a><a name="setShape--"></a><a name="shape()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="shape()">shape</h3>
+              <h3 id="shape">shape</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#shape()">shape</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Shape.html">Shape</a>?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/draw/BlurredEdgeTreatment.html#shape">shape</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Shape.html">Shape</a>?</pre>
         </div>
       </div>
     </devsite-filter >

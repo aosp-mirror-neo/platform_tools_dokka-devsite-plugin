@@ -19,12 +19,12 @@
       <meta itemprop="property" content="transformFrom(androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.graphics.Matrix)">
       <meta itemprop="property" content="transformToScreen(androidx.compose.ui.graphics.Matrix)">
       <meta itemprop="property" content="windowToLocal(androidx.compose.ui.geometry.Offset)">
-      <meta itemprop="property" content="introducesMotionFrameOfReference()">
-      <meta itemprop="property" content="isAttached()">
-      <meta itemprop="property" content="parentCoordinates()">
-      <meta itemprop="property" content="parentLayoutCoordinates()">
-      <meta itemprop="property" content="providedAlignmentLines()">
-      <meta itemprop="property" content="size()">
+      <meta itemprop="property" content="introducesMotionFrameOfReference">
+      <meta itemprop="property" content="isAttached">
+      <meta itemprop="property" content="parentCoordinates">
+      <meta itemprop="property" content="parentLayoutCoordinates">
+      <meta itemprop="property" content="providedAlignmentLines">
+      <meta itemprop="property" content="size">
       <meta itemprop="property" content="(androidx.compose.ui.layout.LayoutCoordinates).boundsInParent()">
       <meta itemprop="property" content="(androidx.compose.ui.layout.LayoutCoordinates).boundsInRoot()">
       <meta itemprop="property" content="(androidx.compose.ui.layout.LayoutCoordinates).boundsInWindow()">
@@ -82,7 +82,7 @@
               <td><code>operator <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#get(androidx.compose.ui.layout.AlignmentLine)">get</a>(alignmentLine:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">AlignmentLine</a>)</code></div>
-                <p>Returns the position in pixels of an <code><a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">alignment line</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html#Unspecified()">AlignmentLine.Unspecified</a></code> if the line is not provided.</p>
+                <p>Returns the position in pixels of an <code><a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">alignment line</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html#Unspecified">AlignmentLine.Unspecified</a></code> if the line is not provided.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -209,7 +209,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#introducesMotionFrameOfReference()">introducesMotionFrameOfReference</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#introducesMotionFrameOfReference">introducesMotionFrameOfReference</a></code></div>
                 <p>Indicates whether the corresponding Layout is expected to change its <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> in small increments (such as when its parent is a <code>Scroll</code>).</p>
               </td>
               <td>
@@ -219,7 +219,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#isAttached()">isAttached</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#isAttached">isAttached</a></code></div>
                 <p>Returns false if the corresponding layout was detached from the hierarchy.</p>
               </td>
               <td>
@@ -229,7 +229,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentCoordinates()">parentCoordinates</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentCoordinates">parentCoordinates</a></code></div>
                 <p>The coordinates of the parent layout modifier or parent layout if there is no parent layout modifier, or <code>null</code> if there is no parent.</p>
               </td>
               <td>
@@ -239,7 +239,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentLayoutCoordinates()">parentLayoutCoordinates</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentLayoutCoordinates">parentLayoutCoordinates</a></code></div>
                 <p>The coordinates of the parent layout.</p>
               </td>
               <td>
@@ -249,7 +249,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-set/index.html">Set</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">AlignmentLine</a>&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#providedAlignmentLines()">providedAlignmentLines</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#providedAlignmentLines">providedAlignmentLines</a></code></div>
                 <p>The alignment lines provided for this layout, not including inherited lines.</p>
               </td>
               <td>
@@ -259,7 +259,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/IntSize.html">IntSize</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#size()">size</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#size">size</a></code></div>
                 <p>The size of this layout in the local coordinates space.</p>
               </td>
               <td>
@@ -318,7 +318,7 @@
               <td><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>.<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#(androidx.compose.ui.layout.LayoutCoordinates).findRootCoordinates()">findRootCoordinates</a>()</code></div>
-                <p>Walks up the <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> hierarchy to find the <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> whose <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentCoordinates()">LayoutCoordinates.parentCoordinates</a></code> is <code>null</code> and returns it.</p>
+                <p>Walks up the <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> hierarchy to find the <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> whose <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentCoordinates">LayoutCoordinates.parentCoordinates</a></code> is <code>null</code> and returns it.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -383,7 +383,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">operator&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#get(androidx.compose.ui.layout.AlignmentLine)">get</a>(alignmentLine:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">AlignmentLine</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
-          <p>Returns the position in pixels of an <code><a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">alignment line</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html#Unspecified()">AlignmentLine.Unspecified</a></code> if the line is not provided.</p>
+          <p>Returns the position in pixels of an <code><a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">alignment line</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html#Unspecified">AlignmentLine.Unspecified</a></code> if the line is not provided.</p>
         </div>
         <div class="api-item"><a name="localBoundingBoxOf(androidx.compose.ui.layout.LayoutCoordinates, kotlin.Boolean)"></a><a name="localBoundingBoxOf-androidx.compose.ui.layout.LayoutCoordinates-kotlin.Boolean-"></a><a name="localboundingboxof"></a>
           <div class="api-name-block">
@@ -411,7 +411,7 @@
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#localPositionOf(androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset)">localPositionOf</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;sourceCoordinates:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;relativeToSource:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a><br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
           <p>Converts an <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#localPositionOf(androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset)">relativeToSource</a></code> in <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#localPositionOf(androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset)">sourceCoordinates</a></code> space into local coordinates. <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#localPositionOf(androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset)">sourceCoordinates</a></code> may be any <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> that belong to the same compose layout hierarchy.</p>
-          <p>By default, includes the <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> when <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#introducesMotionFrameOfReference()">introducesMotionFrameOfReference</a></code> is <code>true</code>. But you may exclude it from the calculation by using the overload that takes <code>includeMotionFrameOfReference</code> and passing it as <code>false</code>.</p>
+          <p>By default, includes the <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> when <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#introducesMotionFrameOfReference">introducesMotionFrameOfReference</a></code> is <code>true</code>. But you may exclude it from the calculation by using the overload that takes <code>includeMotionFrameOfReference</code> and passing it as <code>false</code>.</p>
         </div>
         <div class="api-item"><a name="localPositionOf(androidx.compose.ui.layout.LayoutCoordinates, androidx.compose.ui.geometry.Offset, kotlin.Boolean)"></a><a name="localPositionOf-androidx.compose.ui.layout.LayoutCoordinates-androidx.compose.ui.geometry.Offset-kotlin.Boolean-"></a><a name="localpositionof"></a>
           <div class="api-name-block">
@@ -452,7 +452,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#localToScreen(androidx.compose.ui.geometry.Offset)">localToScreen</a>(relativeToLocal:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
-          <p>Converts <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#localToScreen(androidx.compose.ui.geometry.Offset)">relativeToLocal</a></code> position within this layout into an <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> relative to the device's screen. Returns <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">Offset.Unspecified</a></code> if the conversion cannot be performed.</p>
+          <p>Converts <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#localToScreen(androidx.compose.ui.geometry.Offset)">relativeToLocal</a></code> position within this layout into an <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> relative to the device's screen. Returns <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">Offset.Unspecified</a></code> if the conversion cannot be performed.</p>
         </div>
         <div class="api-item"><a name="localToWindow-androidx.compose.ui.geometry.Offset-"></a><a name="localtowindow"></a>
           <div class="api-name-block">
@@ -478,7 +478,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#screenToLocal(androidx.compose.ui.geometry.Offset)">screenToLocal</a>(relativeToScreen:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
-          <p>Converts <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#screenToLocal(androidx.compose.ui.geometry.Offset)">relativeToScreen</a></code> relative to the device's screen's origin into an <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> relative to this layout. Returns <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">Offset.Unspecified</a></code> if the conversion cannot be performed.</p>
+          <p>Converts <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#screenToLocal(androidx.compose.ui.geometry.Offset)">relativeToScreen</a></code> relative to the device's screen's origin into an <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> relative to this layout. Returns <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">Offset.Unspecified</a></code> if the conversion cannot be performed.</p>
         </div>
         <div class="api-item"><a name="transformFrom(androidx.compose.ui.layout.LayoutCoordinates, androidx.compose.ui.graphics.Matrix)"></a><a name="transformFrom-androidx.compose.ui.layout.LayoutCoordinates-androidx.compose.ui.graphics.Matrix-"></a><a name="transformfrom"></a>
           <div class="api-name-block">
@@ -525,19 +525,19 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getIntroducesMotionFrameOfReference()"></a><a name="setIntroducesMotionFrameOfReference()"></a><a name="getIntroducesMotionFrameOfReference--"></a><a name="setIntroducesMotionFrameOfReference--"></a>
+        <div class="api-item"><a name="getIntroducesMotionFrameOfReference()"></a><a name="setIntroducesMotionFrameOfReference()"></a><a name="getIntroducesMotionFrameOfReference--"></a><a name="setIntroducesMotionFrameOfReference--"></a><a name="introducesMotionFrameOfReference()"></a><a name="introducesmotionframeofreference"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="introducesMotionFrameOfReference()">introducesMotionFrameOfReference</h3>
+              <h3 id="introducesMotionFrameOfReference">introducesMotionFrameOfReference</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#introducesMotionFrameOfReference()">introducesMotionFrameOfReference</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#introducesMotionFrameOfReference">introducesMotionFrameOfReference</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Indicates whether the corresponding Layout is expected to change its <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> in small increments (such as when its parent is a <code>Scroll</code>).</p>
-          <p>In those situations, the corresponding placed <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> will have their <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#introducesMotionFrameOfReference()">introducesMotionFrameOfReference</a></code> return <code>true</code>.</p>
+          <p>In those situations, the corresponding placed <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> will have their <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#introducesMotionFrameOfReference">introducesMotionFrameOfReference</a></code> return <code>true</code>.</p>
           <p>Custom Layouts that are expected to have similar behaviors should place their children using <code><a href="/reference/kotlin/androidx/compose/ui/layout/Placeable.PlacementScope.html#withMotionFrameOfReferencePlacement(kotlin.Function1)">Placeable.PlacementScope.withMotionFrameOfReferencePlacement</a></code>.</p>
           <p>You may then use <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#localPositionOf(androidx.compose.ui.layout.LayoutCoordinates,androidx.compose.ui.geometry.Offset)">localPositionOf</a></code> with <code>includeMotionFrameOfReference = false</code> to query a Layout's position such that it excludes all <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> introduced by those Layouts.</p>
           <p>This is typically helpful when deciding when to animate an <code><a href="/reference/kotlin/androidx/compose/ui/layout/approachLayout.modifier.html#(androidx.compose.ui.Modifier).approachLayout(kotlin.Function1,kotlin.Function2,kotlin.Function3)">approachLayout</a></code> using <code><a href="/reference/kotlin/androidx/compose/ui/layout/LookaheadScope.html">LookaheadScope</a></code> coordinates. As you probably don't want to trigger animations on small positional increments.</p>
@@ -565,69 +565,69 @@
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getIsAttached()"></a><a name="setIsAttached()"></a><a name="getIsAttached--"></a><a name="setIsAttached--"></a>
+        <div class="api-item"><a name="getIsAttached()"></a><a name="setIsAttached()"></a><a name="getIsAttached--"></a><a name="setIsAttached--"></a><a name="isAttached()"></a><a name="isattached"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isAttached()">isAttached</h3>
+              <h3 id="isAttached">isAttached</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#isAttached()">isAttached</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#isAttached">isAttached</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Returns false if the corresponding layout was detached from the hierarchy.</p>
         </div>
-        <div class="api-item"><a name="getParentCoordinates()"></a><a name="setParentCoordinates()"></a><a name="getParentCoordinates--"></a><a name="setParentCoordinates--"></a>
+        <div class="api-item"><a name="getParentCoordinates()"></a><a name="setParentCoordinates()"></a><a name="getParentCoordinates--"></a><a name="setParentCoordinates--"></a><a name="parentCoordinates()"></a><a name="parentcoordinates"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="parentCoordinates()">parentCoordinates</h3>
+              <h3 id="parentCoordinates">parentCoordinates</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentCoordinates()">parentCoordinates</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentCoordinates">parentCoordinates</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</pre>
           <p>The coordinates of the parent layout modifier or parent layout if there is no parent layout modifier, or <code>null</code> if there is no parent.</p>
         </div>
-        <div class="api-item"><a name="getParentLayoutCoordinates()"></a><a name="setParentLayoutCoordinates()"></a><a name="getParentLayoutCoordinates--"></a><a name="setParentLayoutCoordinates--"></a>
+        <div class="api-item"><a name="getParentLayoutCoordinates()"></a><a name="setParentLayoutCoordinates()"></a><a name="getParentLayoutCoordinates--"></a><a name="setParentLayoutCoordinates--"></a><a name="parentLayoutCoordinates()"></a><a name="parentlayoutcoordinates"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="parentLayoutCoordinates()">parentLayoutCoordinates</h3>
+              <h3 id="parentLayoutCoordinates">parentLayoutCoordinates</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentLayoutCoordinates()">parentLayoutCoordinates</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentLayoutCoordinates">parentLayoutCoordinates</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>?</pre>
           <p>The coordinates of the parent layout. Null if there is no parent.</p>
         </div>
-        <div class="api-item"><a name="getProvidedAlignmentLines()"></a><a name="setProvidedAlignmentLines()"></a><a name="getProvidedAlignmentLines--"></a><a name="setProvidedAlignmentLines--"></a>
+        <div class="api-item"><a name="getProvidedAlignmentLines()"></a><a name="setProvidedAlignmentLines()"></a><a name="getProvidedAlignmentLines--"></a><a name="setProvidedAlignmentLines--"></a><a name="providedAlignmentLines()"></a><a name="providedalignmentlines"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="providedAlignmentLines()">providedAlignmentLines</h3>
+              <h3 id="providedAlignmentLines">providedAlignmentLines</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#providedAlignmentLines()">providedAlignmentLines</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-set/index.html">Set</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">AlignmentLine</a>&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#providedAlignmentLines">providedAlignmentLines</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-set/index.html">Set</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/layout/AlignmentLine.html">AlignmentLine</a>&gt;</pre>
           <p>The alignment lines provided for this layout, not including inherited lines.</p>
         </div>
-        <div class="api-item"><a name="getSize()"></a><a name="setSize()"></a><a name="getSize--"></a><a name="setSize--"></a>
+        <div class="api-item"><a name="getSize()"></a><a name="setSize()"></a><a name="getSize--"></a><a name="setSize--"></a><a name="size()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="size()">size</h3>
+              <h3 id="size">size</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#size()">size</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/unit/IntSize.html">IntSize</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#size">size</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/unit/IntSize.html">IntSize</a></pre>
           <p>The size of this layout in the local coordinates space.</p>
         </div>
       </div>
@@ -686,7 +686,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>.<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#(androidx.compose.ui.layout.LayoutCoordinates).findRootCoordinates()">findRootCoordinates</a>():&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></pre>
-          <p>Walks up the <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> hierarchy to find the <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> whose <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentCoordinates()">LayoutCoordinates.parentCoordinates</a></code> is <code>null</code> and returns it. If <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#isAttached()">LayoutCoordinates.isAttached</a></code>, this will have the size of the androidx.compose.ui.platform.ComposeView.</p>
+          <p>Walks up the <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> hierarchy to find the <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a></code> whose <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#parentCoordinates">LayoutCoordinates.parentCoordinates</a></code> is <code>null</code> and returns it. If <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#isAttached">LayoutCoordinates.isAttached</a></code>, this will have the size of the androidx.compose.ui.platform.ComposeView.</p>
         </div>
         <div class="api-item"><a name="-androidx.compose.ui.layout.LayoutCoordinates-.positionInParent--"></a><a name="positioninparent"></a>
           <div class="api-name-block">
@@ -738,7 +738,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html">LayoutCoordinates</a>.<a href="/reference/kotlin/androidx/compose/ui/layout/LayoutCoordinates.html#(androidx.compose.ui.layout.LayoutCoordinates).positionOnScreen()">positionOnScreen</a>():&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
-          <p>The position of this layout on the device's screen. Returns <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">Offset.Unspecified</a></code> if the conversion cannot be performed.</p>
+          <p>The position of this layout on the device's screen. Returns <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">Offset.Unspecified</a></code> if the conversion cannot be performed.</p>
         </div>
       </div>
     </devsite-filter >

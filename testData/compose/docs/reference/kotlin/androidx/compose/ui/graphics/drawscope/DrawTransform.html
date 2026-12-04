@@ -15,8 +15,8 @@
       <meta itemprop="property" content="scale(kotlin.Float,kotlin.Float,androidx.compose.ui.geometry.Offset)">
       <meta itemprop="property" content="transform(androidx.compose.ui.graphics.Matrix)">
       <meta itemprop="property" content="translate(kotlin.Float,kotlin.Float)">
-      <meta itemprop="property" content="center()">
-      <meta itemprop="property" content="size()">
+      <meta itemprop="property" content="center">
+      <meta itemprop="property" content="size">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.drawscope.DrawTransform).inset(kotlin.Float)">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.drawscope.DrawTransform).inset(kotlin.Float,kotlin.Float)">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.drawscope.DrawTransform).rotateRad(kotlin.Float,androidx.compose.ui.geometry.Offset)">
@@ -157,7 +157,7 @@
             <tr>
               <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#center()">center</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#center">center</a></code></div>
                 <p>Convenience method to obtain the current position of the current transformation</p>
               </td>
               <td>
@@ -167,7 +167,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html">Size</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#size()">size</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#size">size</a></code></div>
                 <p>Get the current size of the CanvasTransform</p>
               </td>
               <td>
@@ -273,7 +273,7 @@
                 <tr>
                   <td><code>clipOp:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html">ClipOp</a> = ClipOp.Intersect</code></td>
                   <td>
-                    <p>Clipping operation to conduct on the given bounds, defaults to <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Intersect()">ClipOp.Intersect</a></code></p>
+                    <p>Clipping operation to conduct on the given bounds, defaults to <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Intersect">ClipOp.Intersect</a></code></p>
                   </td>
                 </tr>
               </tbody>
@@ -292,7 +292,7 @@
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#clipRect(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.ClipOp)">clipRect</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;left:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;top:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;right:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = size.width,<br>&nbsp;&nbsp;&nbsp;&nbsp;bottom:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = size.height,<br>&nbsp;&nbsp;&nbsp;&nbsp;clipOp:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html">ClipOp</a> = ClipOp.Intersect<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Reduces the clip region to the intersection of the current clip and the given rectangle indicated by the given left, top, right and bottom bounds. After this method is invoked, this clip is no longer applied.</p>
-          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Difference()">ClipOp.Difference</a></code> to subtract the provided rectangle from the current clip.</p>
+          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Difference">ClipOp.Difference</a></code> to subtract the provided rectangle from the current clip.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -557,30 +557,30 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCenter()"></a><a name="setCenter()"></a><a name="getCenter--"></a><a name="setCenter--"></a>
+        <div class="api-item"><a name="getCenter()"></a><a name="setCenter()"></a><a name="getCenter--"></a><a name="setCenter--"></a><a name="center()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="center()">center</h3>
+              <h3 id="center">center</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#center()">center</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#center">center</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
           <p>Convenience method to obtain the current position of the current transformation</p>
         </div>
-        <div class="api-item"><a name="getSize()"></a><a name="setSize()"></a><a name="getSize--"></a><a name="setSize--"></a>
+        <div class="api-item"><a name="getSize()"></a><a name="setSize()"></a><a name="getSize--"></a><a name="setSize--"></a><a name="size()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="size()">size</h3>
+              <h3 id="size">size</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#size()">size</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html">Size</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/drawscope/DrawTransform.html#size">size</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html">Size</a></pre>
           <p>Get the current size of the CanvasTransform</p>
         </div>
       </div>

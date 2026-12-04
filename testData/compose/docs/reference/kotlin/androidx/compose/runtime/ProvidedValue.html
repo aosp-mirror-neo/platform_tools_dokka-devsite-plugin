@@ -8,9 +8,9 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="ProvidedValue">
       <meta itemprop="path" content="androidx.compose.runtime">
-      <meta itemprop="property" content="canOverride()">
-      <meta itemprop="property" content="compositionLocal()">
-      <meta itemprop="property" content="value()">
+      <meta itemprop="property" content="canOverride">
+      <meta itemprop="property" content="compositionLocal">
+      <meta itemprop="property" content="value">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -40,7 +40,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>An instance to hold a value provided by <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocalProvider.composable.html#CompositionLocalProvider(kotlin.Array,kotlin.Function0)">CompositionLocalProvider</a></code> and is created by the <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidableCompositionLocal.html#provides(kotlin.Any)">ProvidableCompositionLocal.provides</a></code> infix operator. If <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#canOverride()">canOverride</a></code> is <code>false</code>, the provided value will not overwrite a potentially already existing value in the scope.</p>
+    <p>An instance to hold a value provided by <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocalProvider.composable.html#CompositionLocalProvider(kotlin.Array,kotlin.Function0)">CompositionLocalProvider</a></code> and is created by the <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidableCompositionLocal.html#provides(kotlin.Any)">ProvidableCompositionLocal.provides</a></code> infix operator. If <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#canOverride">canOverride</a></code> is <code>false</code>, the provided value will not overwrite a potentially already existing value in the scope.</p>
     <p>This value cannot be created directly. It can only be created by using one of the <code>provides</code> operators of <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidableCompositionLocal.html">ProvidableCompositionLocal</a></code>.</p>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -87,7 +87,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#canOverride()">canOverride</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#canOverride">canOverride</a></code></div>
                 <p>This value is <code>true</code> if the provided value will override any value provided above it.</p>
               </td>
               <td>
@@ -97,7 +97,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a>&lt;T&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#compositionLocal()">compositionLocal</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#compositionLocal">compositionLocal</a></code></div>
                 <p>The composition local that is provided by this value.</p>
               </td>
               <td>
@@ -107,7 +107,7 @@
             <tr>
               <td><code>T</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#value()">value</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#value">value</a></code></div>
                 <p>The value provided by the <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidableCompositionLocal.html#provides(kotlin.Any)">ProvidableCompositionLocal.provides</a></code> infix operator.</p>
               </td>
               <td>
@@ -122,17 +122,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCanOverride()"></a><a name="setCanOverride()"></a><a name="getCanOverride--"></a><a name="setCanOverride--"></a>
+        <div class="api-item"><a name="getCanOverride()"></a><a name="setCanOverride()"></a><a name="getCanOverride--"></a><a name="setCanOverride--"></a><a name="canOverride()"></a><a name="canoverride"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="canOverride()">canOverride</h3>
+              <h3 id="canOverride">canOverride</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#canOverride()">canOverride</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#canOverride">canOverride</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>This value is <code>true</code> if the provided value will override any value provided above it. This value is <code>true</code> when using <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidableCompositionLocal.html#provides(kotlin.Any)">ProvidableCompositionLocal.provides</a></code> but <code>false</code> when using <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidableCompositionLocal.html#providesDefault(kotlin.Any)">ProvidableCompositionLocal.providesDefault</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -158,30 +158,30 @@
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getCompositionLocal()"></a><a name="setCompositionLocal()"></a><a name="getCompositionLocal--"></a><a name="setCompositionLocal--"></a>
+        <div class="api-item"><a name="getCompositionLocal()"></a><a name="setCompositionLocal()"></a><a name="getCompositionLocal--"></a><a name="setCompositionLocal--"></a><a name="compositionLocal()"></a><a name="compositionlocal"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="compositionLocal()">compositionLocal</h3>
+              <h3 id="compositionLocal">compositionLocal</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#compositionLocal()">compositionLocal</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a>&lt;T&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#compositionLocal">compositionLocal</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a>&lt;T&gt;</pre>
           <p>The composition local that is provided by this value. This is the left-hand side of the <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidableCompositionLocal.html#provides(kotlin.Any)">ProvidableCompositionLocal.provides</a></code> infix operator.</p>
         </div>
-        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a>
+        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a><a name="value()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="value()">value</h3>
+              <h3 id="value">value</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#value()">value</a>:&nbsp;T</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ProvidedValue.html#value">value</a>:&nbsp;T</pre>
           <p>The value provided by the <code><a href="/reference/kotlin/androidx/compose/runtime/ProvidableCompositionLocal.html#provides(kotlin.Any)">ProvidableCompositionLocal.provides</a></code> infix operator. This is the right-hand side of the operator.</p>
         </div>
       </div>

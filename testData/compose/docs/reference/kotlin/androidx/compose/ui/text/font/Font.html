@@ -8,11 +8,11 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="Font">
       <meta itemprop="path" content="androidx.compose.ui.text.font">
-      <meta itemprop="property" content="loadingStrategy()">
-      <meta itemprop="property" content="style()">
-      <meta itemprop="property" content="weight()">
-      <meta itemprop="property" content="MaximumAsyncTimeoutMillis()">
-      <meta itemprop="property" content="MaximumAsyncTimeoutMillis()">
+      <meta itemprop="property" content="loadingStrategy">
+      <meta itemprop="property" content="style">
+      <meta itemprop="property" content="weight">
+      <meta itemprop="property" content="MaximumAsyncTimeoutMillis">
+      <meta itemprop="property" content="MaximumAsyncTimeoutMillis">
       <meta itemprop="property" content="(androidx.compose.ui.text.font.Font).toFontFamily()">
       <meta itemprop="language" content="KOTLIN">
     </div>
@@ -130,8 +130,8 @@
             <tr>
               <td><code>const <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#MaximumAsyncTimeoutMillis()">MaximumAsyncTimeoutMillis</a></code></div>
-                <p>This is the global timeout for fetching an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">FontLoadingStrategy.Async</a></code> font.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#MaximumAsyncTimeoutMillis">MaximumAsyncTimeoutMillis</a></code></div>
+                <p>This is the global timeout for fetching an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">FontLoadingStrategy.Async</a></code> font.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -158,7 +158,7 @@
             <tr>
               <td><code>open <a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#loadingStrategy()">loadingStrategy</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#loadingStrategy">loadingStrategy</a></code></div>
                 <p>Loading strategy for this font.</p>
               </td>
               <td>
@@ -168,7 +168,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontStyle.html">FontStyle</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#style()">style</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#style">style</a></code></div>
                 <p>The style of the font, normal or italic.</p>
               </td>
               <td>
@@ -178,7 +178,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontWeight.html">FontWeight</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#weight()">weight</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#weight">weight</a></code></div>
                 <p>The weight of the font.</p>
               </td>
               <td>
@@ -221,18 +221,18 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Constants
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getMaximumAsyncTimeoutMillis()"></a><a name="setMaximumAsyncTimeoutMillis()"></a><a name="getMaximumAsyncTimeoutMillis--"></a><a name="setMaximumAsyncTimeoutMillis--"></a>
+        <div class="api-item"><a name="getMaximumAsyncTimeoutMillis()"></a><a name="setMaximumAsyncTimeoutMillis()"></a><a name="getMaximumAsyncTimeoutMillis--"></a><a name="setMaximumAsyncTimeoutMillis--"></a><a name="MaximumAsyncTimeoutMillis()"></a><a name="maximumasynctimeoutmillis"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="MaximumAsyncTimeoutMillis()">MaximumAsyncTimeoutMillis</h3>
+              <h3 id="MaximumAsyncTimeoutMillis">MaximumAsyncTimeoutMillis</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">const&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#MaximumAsyncTimeoutMillis()">MaximumAsyncTimeoutMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
-          <p>This is the global timeout for fetching an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">FontLoadingStrategy.Async</a></code> font.</p>
+          <pre class="api-signature no-pretty-print">const&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#MaximumAsyncTimeoutMillis">MaximumAsyncTimeoutMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
+          <p>This is the global timeout for fetching an <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">FontLoadingStrategy.Async</a></code> font.</p>
           <p>This defines the &quot;loading&quot; window for a font. After this timeout, a font load may no longer trigger text reflow and is considered &quot;resolved.&quot;</p>
           <p>Each async font is given separate loading window and goes through these states:</p>
           <pre class="prettyprint">(initial) -&gt; (loading with timeout) -&gt; (resolved)</pre>
@@ -256,43 +256,43 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getLoadingStrategy()"></a><a name="setLoadingStrategy()"></a><a name="getLoadingStrategy--"></a><a name="setLoadingStrategy--"></a>
+        <div class="api-item"><a name="getLoadingStrategy()"></a><a name="setLoadingStrategy()"></a><a name="getLoadingStrategy--"></a><a name="setLoadingStrategy--"></a><a name="loadingStrategy()"></a><a name="loadingstrategy"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="loadingStrategy()">loadingStrategy</h3>
+              <h3 id="loadingStrategy">loadingStrategy</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#loadingStrategy()">loadingStrategy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#loadingStrategy">loadingStrategy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html">FontLoadingStrategy</a></pre>
           <p>Loading strategy for this font.</p>
         </div>
-        <div class="api-item"><a name="getStyle()"></a><a name="setStyle()"></a><a name="getStyle--"></a><a name="setStyle--"></a>
+        <div class="api-item"><a name="getStyle()"></a><a name="setStyle()"></a><a name="getStyle--"></a><a name="setStyle--"></a><a name="style()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="style()">style</h3>
+              <h3 id="style">style</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#style()">style</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontStyle.html">FontStyle</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#style">style</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontStyle.html">FontStyle</a></pre>
           <p>The style of the font, normal or italic. The system uses this to match a font to a font request that is given in a <code><a href="/reference/kotlin/androidx/compose/ui/text/SpanStyle.html">androidx.compose.ui.text.SpanStyle</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getWeight()"></a><a name="setWeight()"></a><a name="getWeight--"></a><a name="setWeight--"></a>
+        <div class="api-item"><a name="getWeight()"></a><a name="setWeight()"></a><a name="getWeight--"></a><a name="setWeight--"></a><a name="weight()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="weight()">weight</h3>
+              <h3 id="weight">weight</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#weight()">weight</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontWeight.html">FontWeight</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/Font.html#weight">weight</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontWeight.html">FontWeight</a></pre>
           <p>The weight of the font. The system uses this to match a font to a font request that is given in a <code><a href="/reference/kotlin/androidx/compose/ui/text/SpanStyle.html">androidx.compose.ui.text.SpanStyle</a></code>.</p>
         </div>
       </div>

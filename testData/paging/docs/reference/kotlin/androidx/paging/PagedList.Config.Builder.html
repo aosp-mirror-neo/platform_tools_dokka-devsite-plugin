@@ -321,13 +321,13 @@
         <p>The max size specified here best effort, not a guarantee. In practice, if <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Builder.html#setMaxSize(kotlin.Int)">maxSize</a></code> is many times the page size, the number of items held by the <code><a href="/reference/kotlin/androidx/paging/PagedList.html">PagedList</a></code> will not grow above this number. Exceptions are made as necessary to guarantee:</p>
         <ul>
           <li>
-            <p>Pages are never dropped until there are more than two pages loaded. Note that a <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> may not be held strictly to <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.html#pageSize()">requested pageSize</a></code>, so two pages may be larger than expected.</p>
+            <p>Pages are never dropped until there are more than two pages loaded. Note that a <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> may not be held strictly to <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.html#pageSize">requested pageSize</a></code>, so two pages may be larger than expected.</p>
           </li>
           <li>
             <p>Pages are never dropped if they are within a prefetch window (defined to be <code>pageSize + (2 * prefetchDistance)</code>) of the most recent load.</p>
           </li>
         </ul>
-        <p>If not set, defaults to <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Companion.html#MAX_SIZE_UNBOUNDED()">PagedList.Config.Companion.MAX_SIZE_UNBOUNDED</a></code>, which disables page dropping.</p>
+        <p>If not set, defaults to <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Companion.html#MAX_SIZE_UNBOUNDED">PagedList.Config.Companion.MAX_SIZE_UNBOUNDED</a></code>, which disables page dropping.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -343,7 +343,7 @@
               <tr>
                 <td><code>maxSize:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;2) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                 <td>
-                  <p>Maximum number of items to keep in memory, or <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Companion.html#MAX_SIZE_UNBOUNDED()">PagedList.Config.Companion.MAX_SIZE_UNBOUNDED</a></code> to disable page dropping.</p>
+                  <p>Maximum number of items to keep in memory, or <code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Companion.html#MAX_SIZE_UNBOUNDED">PagedList.Config.Companion.MAX_SIZE_UNBOUNDED</a></code> to disable page dropping.</p>
                 </td>
               </tr>
             </tbody>
@@ -383,11 +383,11 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Companion.html#MAX_SIZE_UNBOUNDED()">MAX_SIZE_UNBOUNDED</a></code></td>
+                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.Config.Companion.html#MAX_SIZE_UNBOUNDED">MAX_SIZE_UNBOUNDED</a></code></td>
                 <td></td>
               </tr>
               <tr>
-                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.Config.html#maxSize()">maxSize</a></code></td>
+                <td><code><a href="/reference/kotlin/androidx/paging/PagedList.Config.html#maxSize">maxSize</a></code></td>
                 <td></td>
               </tr>
             </tbody>

@@ -9,9 +9,9 @@
       <meta itemprop="name" content="TestLifecycleOwner">
       <meta itemprop="path" content="androidx.lifecycle.testing">
       <meta itemprop="property" content="handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">
-      <meta itemprop="property" content="currentState()">
-      <meta itemprop="property" content="lifecycle()">
-      <meta itemprop="property" content="observerCount()">
+      <meta itemprop="property" content="currentState">
+      <meta itemprop="property" content="lifecycle">
+      <meta itemprop="property" content="observerCount">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -32,8 +32,8 @@
       <pre>class <a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html">TestLifecycleOwner</a> : <a href="/reference/kotlin/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></pre>
     </p>
     <hr>
-    <p>Create a <code><a href="/reference/kotlin/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> that allows changing the state via the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a></code> method or <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState()">currentState</a></code> property.</p>
-    <p>Under the hood, this uses a <code><a href="/reference/kotlin/androidx/lifecycle/LifecycleRegistry.html">LifecycleRegistry</a></code>. However, it uses <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-main-coroutine-dispatcher/immediate.html">Dispatchers.Main.immediate</a></code> as the default <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#coroutineDispatcher()">coroutineDispatcher</a></code> to ensure that all mutations to the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState()">current state</a></code> are run on that dispatcher, no matter what thread you mutate the state from.</p>
+    <p>Create a <code><a href="/reference/kotlin/androidx/lifecycle/LifecycleOwner.html">LifecycleOwner</a></code> that allows changing the state via the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a></code> method or <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a></code> property.</p>
+    <p>Under the hood, this uses a <code><a href="/reference/kotlin/androidx/lifecycle/LifecycleRegistry.html">LifecycleRegistry</a></code>. However, it uses <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-main-coroutine-dispatcher/immediate.html">Dispatchers.Main.immediate</a></code> as the default <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#coroutineDispatcher">coroutineDispatcher</a></code> to ensure that all mutations to the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">current state</a></code> are run on that dispatcher, no matter what thread you mutate the state from.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -71,7 +71,7 @@
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
             <td>
               <div><code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a>(event:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a>)</code></div>
-              <p>Update the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState()">currentState</a></code> by moving it to the state directly after the given <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">event</a></code>.</p>
+              <p>Update the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a></code> by moving it to the state directly after the given <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">event</a></code>.</p>
             </td>
           </tr>
         </tbody>
@@ -92,21 +92,21 @@
           <tr>
             <td><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState()">currentState</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a></code></div>
               <p>The current <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></code> of this owner.</p>
             </td>
           </tr>
           <tr>
             <td><code>open <a href="/reference/kotlin/androidx/lifecycle/LifecycleRegistry.html">LifecycleRegistry</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#lifecycle()">lifecycle</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#lifecycle">lifecycle</a></code></div>
               <p>Returns the Lifecycle of the provider.</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#observerCount()">observerCount</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#observerCount">observerCount</a></code></div>
               <p>Get the number of observers.</p>
             </td>
           </tr>
@@ -154,27 +154,27 @@
           </div>
         </div>
         <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">handleLifecycleEvent</a>(event:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-        <p>Update the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState()">currentState</a></code> by moving it to the state directly after the given <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">event</a></code>. This is safe to call on any thread.</p>
+        <p>Update the <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a></code> by moving it to the state directly after the given <code><a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#handleLifecycleEvent(androidx.lifecycle.Lifecycle.Event)">event</a></code>. This is safe to call on any thread.</p>
       </div>
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a>
+      <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a><a name="currentState()"></a><a name="currentstate"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="currentState()">currentState</h3>
+            <h3 id="currentState">currentState</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState()">currentState</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></pre>
+        <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#currentState">currentState</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></pre>
         <p>The current <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></code> of this owner. This is safe to mutate on any thread.</p>
       </div>
-      <div class="api-item"><a name="getLifecycle()"></a><a name="setLifecycle()"></a><a name="getLifecycle--"></a><a name="setLifecycle--"></a>
+      <div class="api-item"><a name="getLifecycle()"></a><a name="setLifecycle()"></a><a name="getLifecycle--"></a><a name="setLifecycle--"></a><a name="lifecycle()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="lifecycle()">lifecycle</h3>
+            <h3 id="lifecycle">lifecycle</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#lifecycle()">lifecycle</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/LifecycleRegistry.html">LifecycleRegistry</a></pre>
+        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#lifecycle">lifecycle</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/LifecycleRegistry.html">LifecycleRegistry</a></pre>
         <p>Returns the Lifecycle of the provider.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -198,13 +198,13 @@
           </table>
         </div>
       </div>
-      <div class="api-item"><a name="getObserverCount()"></a><a name="setObserverCount()"></a><a name="getObserverCount--"></a><a name="setObserverCount--"></a>
+      <div class="api-item"><a name="getObserverCount()"></a><a name="setObserverCount()"></a><a name="getObserverCount--"></a><a name="setObserverCount--"></a><a name="observerCount()"></a><a name="observercount"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="observerCount()">observerCount</h3>
+            <h3 id="observerCount">observerCount</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#observerCount()">observerCount</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/testing/TestLifecycleOwner.html#observerCount">observerCount</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         <p>Get the number of observers.</p>
       </div>
     </div>

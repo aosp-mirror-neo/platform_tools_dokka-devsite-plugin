@@ -14,8 +14,8 @@
       <meta itemprop="property" content="hashCode()">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.drawscope.DrawScope).onDraw()">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="brush()">
-      <meta itemprop="property" content="intrinsicSize()">
+      <meta itemprop="property" content="brush">
+      <meta itemprop="property" content="intrinsicSize">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -63,7 +63,7 @@
       </table>
     </div>
     <hr>
-    <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code> implementation used to fill the provided bounds with the specified <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Brush.html">Brush</a></code>. The intrinsic size of this <code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code> is determined by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Brush.html#intrinsicSize()">Brush.intrinsicSize</a></code></p>
+    <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code> implementation used to fill the provided bounds with the specified <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Brush.html">Brush</a></code>. The intrinsic size of this <code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code> is determined by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Brush.html#intrinsicSize">Brush.intrinsicSize</a></code></p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -200,7 +200,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Brush.html">Brush</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/BrushPainter.html#brush()">brush</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/BrushPainter.html#brush">brush</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -209,7 +209,7 @@
             <tr>
               <td><code>open <a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html">Size</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/BrushPainter.html#intrinsicSize()">intrinsicSize</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/BrushPainter.html#intrinsicSize">intrinsicSize</a></code></div>
                 <p>Return the intrinsic size of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code>.</p>
               </td>
               <td>
@@ -376,30 +376,30 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getBrush()"></a><a name="setBrush()"></a><a name="getBrush--"></a><a name="setBrush--"></a>
+        <div class="api-item"><a name="getBrush()"></a><a name="setBrush()"></a><a name="getBrush--"></a><a name="setBrush--"></a><a name="brush()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="brush()">brush</h3>
+              <h3 id="brush">brush</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/painter/BrushPainter.html#brush()">brush</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Brush.html">Brush</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/painter/BrushPainter.html#brush">brush</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Brush.html">Brush</a></pre>
         </div>
-        <div class="api-item"><a name="getIntrinsicSize()"></a><a name="setIntrinsicSize()"></a><a name="getIntrinsicSize--"></a><a name="setIntrinsicSize--"></a>
+        <div class="api-item"><a name="getIntrinsicSize()"></a><a name="setIntrinsicSize()"></a><a name="getIntrinsicSize--"></a><a name="setIntrinsicSize--"></a><a name="intrinsicSize()"></a><a name="intrinsicsize"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="intrinsicSize()">intrinsicSize</h3>
+              <h3 id="intrinsicSize">intrinsicSize</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/painter/BrushPainter.html#intrinsicSize()">intrinsicSize</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html">Size</a></pre>
-          <p>Return the intrinsic size of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code>. If the there is no intrinsic size (i.e. filling bounds with an arbitrary color) return <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html#Unspecified()">Size.Unspecified</a></code>. If there is no intrinsic size in a single dimension, return <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html">Size</a></code> with <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/-companion/-na-n.html">Float.NaN</a></code> in the desired dimension. If a <code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code> does not have an intrinsic size, it will always draw within the full bounds of the destination</p>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/painter/BrushPainter.html#intrinsicSize">intrinsicSize</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html">Size</a></pre>
+          <p>Return the intrinsic size of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code>. If the there is no intrinsic size (i.e. filling bounds with an arbitrary color) return <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html#Unspecified">Size.Unspecified</a></code>. If there is no intrinsic size in a single dimension, return <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Size.html">Size</a></code> with <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/-companion/-na-n.html">Float.NaN</a></code> in the desired dimension. If a <code><a href="/reference/kotlin/androidx/compose/ui/graphics/painter/Painter.html">Painter</a></code> does not have an intrinsic size, it will always draw within the full bounds of the destination</p>
         </div>
       </div>
     </devsite-filter >

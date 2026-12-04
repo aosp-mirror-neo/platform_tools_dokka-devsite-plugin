@@ -10,10 +10,10 @@
       <meta itemprop="path" content="androidx.compose.ui.autofill">
       <meta itemprop="property" content="equals(kotlin.Any)">
       <meta itemprop="property" content="hashCode()">
-      <meta itemprop="property" content="autofillTypes()">
-      <meta itemprop="property" content="boundingBox()">
-      <meta itemprop="property" content="id()">
-      <meta itemprop="property" content="onFill()">
+      <meta itemprop="property" content="autofillTypes">
+      <meta itemprop="property" content="boundingBox">
+      <meta itemprop="property" content="id">
+      <meta itemprop="property" content="onFill">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -43,7 +43,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>Every autofillable composable will have an <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html">AutofillNode</a></code>. (An autofill node will be created for every semantics node that adds autofill properties). This node is used to request/cancel autofill, and it holds the <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill()">onFill</a></code> lambda which is called by the autofill framework.</p>
+    <p>Every autofillable composable will have an <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html">AutofillNode</a></code>. (An autofill node will be created for every semantics node that adds autofill properties). This node is used to request/cancel autofill, and it holds the <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill">onFill</a></code> lambda which is called by the autofill framework.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -123,7 +123,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillType.html">AutofillType</a>&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#autofillTypes()">autofillTypes</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#autofillTypes">autofillTypes</a></code></div>
                 <p>A list of autofill types for this node.</p>
               </td>
               <td>
@@ -133,7 +133,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/geometry/Rect.html">Rect</a>?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#boundingBox()">boundingBox</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#boundingBox">boundingBox</a></code></div>
                 <p>The screen coordinates of the composable being autofilled.</p>
               </td>
               <td>
@@ -143,7 +143,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#id()">id</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#id">id</a></code></div>
                 <p>A virtual id that is automatically generated for each node.</p>
               </td>
               <td>
@@ -153,7 +153,7 @@
             <tr>
               <td><code>((<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill()">onFill</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill">onFill</a></code></div>
                 <p>The callback that is called by the autofill framework to perform autofill.</p>
               </td>
               <td>
@@ -194,7 +194,7 @@
                 <tr>
                   <td><code>autofillTypes:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillType.html">AutofillType</a>&gt; = listOf()</code></td>
                   <td>
-                    <p>A list of autofill types for this node. These types are conveyed to the autofill framework and it is used to call <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill()">onFill</a></code> with the appropriate value. If you don't set this property, the autofill framework will use heuristics to guess the type. This property is a list because some fields can have multiple types. For instance, userid in a login form can either be a username or an email address. TODO(b/138731416): Check with the autofill service team if the order matters, and how duplicate types are handled.</p>
+                    <p>A list of autofill types for this node. These types are conveyed to the autofill framework and it is used to call <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill">onFill</a></code> with the appropriate value. If you don't set this property, the autofill framework will use heuristics to guess the type. This property is a list because some fields can have multiple types. For instance, userid in a login form can either be a username or an email address. TODO(b/138731416): Check with the autofill service team if the order matters, and how duplicate types are handled.</p>
                   </td>
                 </tr>
                 <tr>
@@ -249,56 +249,56 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getAutofillTypes()"></a><a name="setAutofillTypes()"></a><a name="getAutofillTypes--"></a><a name="setAutofillTypes--"></a>
+        <div class="api-item"><a name="getAutofillTypes()"></a><a name="setAutofillTypes()"></a><a name="getAutofillTypes--"></a><a name="setAutofillTypes--"></a><a name="autofillTypes()"></a><a name="autofilltypes"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="autofillTypes()">autofillTypes</h3>
+              <h3 id="autofillTypes">autofillTypes</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#autofillTypes()">autofillTypes</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillType.html">AutofillType</a>&gt;</pre>
-          <p>A list of autofill types for this node. These types are conveyed to the autofill framework and it is used to call <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill()">onFill</a></code> with the appropriate value. If you don't set this property, the autofill framework will use heuristics to guess the type. This property is a list because some fields can have multiple types. For instance, userid in a login form can either be a username or an email address. TODO(b/138731416): Check with the autofill service team if the order matters, and how duplicate types are handled.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#autofillTypes">autofillTypes</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillType.html">AutofillType</a>&gt;</pre>
+          <p>A list of autofill types for this node. These types are conveyed to the autofill framework and it is used to call <code><a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill">onFill</a></code> with the appropriate value. If you don't set this property, the autofill framework will use heuristics to guess the type. This property is a list because some fields can have multiple types. For instance, userid in a login form can either be a username or an email address. TODO(b/138731416): Check with the autofill service team if the order matters, and how duplicate types are handled.</p>
         </div>
-        <div class="api-item"><a name="getBoundingBox()"></a><a name="setBoundingBox()"></a><a name="getBoundingBox--"></a><a name="setBoundingBox--"></a>
+        <div class="api-item"><a name="getBoundingBox()"></a><a name="setBoundingBox()"></a><a name="getBoundingBox--"></a><a name="setBoundingBox--"></a><a name="boundingBox()"></a><a name="boundingbox"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="boundingBox()">boundingBox</h3>
+              <h3 id="boundingBox">boundingBox</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#boundingBox()">boundingBox</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Rect.html">Rect</a>?</pre>
+          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#boundingBox">boundingBox</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Rect.html">Rect</a>?</pre>
           <p>The screen coordinates of the composable being autofilled. This data is used by the autofill framework to decide where to show the autofill popup.</p>
         </div>
-        <div class="api-item"><a name="getId()"></a><a name="setId()"></a><a name="getId--"></a><a name="setId--"></a>
+        <div class="api-item"><a name="getId()"></a><a name="setId()"></a><a name="getId--"></a><a name="setId--"></a><a name="id()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="id()">id</h3>
+              <h3 id="id">id</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#id()">id</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#id">id</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>A virtual id that is automatically generated for each node.</p>
         </div>
-        <div class="api-item"><a name="getOnFill()"></a><a name="setOnFill()"></a><a name="getOnFill--"></a><a name="setOnFill--"></a>
+        <div class="api-item"><a name="getOnFill()"></a><a name="setOnFill()"></a><a name="getOnFill--"></a><a name="setOnFill--"></a><a name="onFill()"></a><a name="onfill"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="onFill()">onFill</h3>
+              <h3 id="onFill">onFill</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill()">onFill</a>:&nbsp;((<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/autofill/AutofillNode.html#onFill">onFill</a>:&nbsp;((<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</pre>
           <p>The callback that is called by the autofill framework to perform autofill.</p>
         </div>
       </div>

@@ -10,8 +10,8 @@
       <meta itemprop="path" content="androidx.compose.ui.test">
       <meta itemprop="property" content="cancelAndRecreateRecomposer()">
       <meta itemprop="property" content="runTest(kotlin.Function1)">
-      <meta itemprop="property" content="activity()">
-      <meta itemprop="property" content="test()">
+      <meta itemprop="property" content="activity">
+      <meta itemprop="property" content="test">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -41,7 +41,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>A test environment that can <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#runTest(kotlin.Function1)">run tests</a></code> using the <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#test()">test receiver scope</a></code>. Note that some of the properties and methods on <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#test()">test</a></code> will only work during the call to <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#runTest(kotlin.Function1)">runTest</a></code>, as they require that the environment has been set up.</p>
+    <p>A test environment that can <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#runTest(kotlin.Function1)">run tests</a></code> using the <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#test">test receiver scope</a></code>. Note that some of the properties and methods on <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#test">test</a></code> will only work during the call to <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#runTest(kotlin.Function1)">runTest</a></code>, as they require that the environment has been set up.</p>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>
@@ -143,7 +143,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">AndroidComposeUiTest</a>&lt;A&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#test()">test</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#test">test</a></code></div>
                 <p>The receiver scope of the test passed to <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#runTest(kotlin.Function1)">runTest</a></code>.</p>
               </td>
               <td>
@@ -171,7 +171,7 @@
             <tr>
               <td><code>abstract A?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#activity()">activity</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#activity">activity</a></code></div>
                 <p>Returns the current host activity of type <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html">A</a></code>.</p>
               </td>
               <td>
@@ -262,17 +262,17 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getTest()"></a><a name="setTest()"></a><a name="getTest--"></a><a name="setTest--"></a>
+        <div class="api-item"><a name="getTest()"></a><a name="setTest()"></a><a name="getTest--"></a><a name="setTest--"></a><a name="test()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="test()">test</h3>
+              <h3 id="test">test</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#test()">test</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">AndroidComposeUiTest</a>&lt;A&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#test">test</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">AndroidComposeUiTest</a>&lt;A&gt;</pre>
           <p>The receiver scope of the test passed to <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#runTest(kotlin.Function1)">runTest</a></code>. Note that some of the properties and methods will only work during the call to <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#runTest(kotlin.Function1)">runTest</a></code>, as they require that the environment has been set up.</p>
         </div>
       </div>
@@ -281,17 +281,17 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Protected properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getActivity()"></a><a name="setActivity()"></a><a name="getActivity--"></a><a name="setActivity--"></a>
+        <div class="api-item"><a name="getActivity()"></a><a name="setActivity()"></a><a name="getActivity--"></a><a name="setActivity--"></a><a name="activity()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="activity()">activity</h3>
+              <h3 id="activity">activity</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">protected&nbsp;abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#activity()">activity</a>:&nbsp;A?</pre>
+          <pre class="api-signature no-pretty-print">protected&nbsp;abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html#activity">activity</a>:&nbsp;A?</pre>
           <p>Returns the current host activity of type <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTestEnvironment.html">A</a></code>. If no such activity is available, for example if you've navigated to a different activity and the original host has now been destroyed, this will return <code>null</code>.</p>
         </div>
       </div>

@@ -8,9 +8,9 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="PagingSource.LoadParams">
       <meta itemprop="path" content="androidx.paging">
-      <meta itemprop="property" content="key()">
-      <meta itemprop="property" content="loadSize()">
-      <meta itemprop="property" content="placeholdersEnabled()">
+      <meta itemprop="property" content="key">
+      <meta itemprop="property" content="loadSize">
+      <meta itemprop="property" content="placeholdersEnabled">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -115,22 +115,22 @@
           <tr>
             <td><code>abstract Key?</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#key()">key</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#key">key</a></code></div>
               <p>Key for the page to be loaded.</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#loadSize()">loadSize</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#loadSize">loadSize</a></code></div>
               <p>Requested number of items to load.</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#placeholdersEnabled()">placeholdersEnabled</a></code></div>
-              <p>From <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#enablePlaceholders()">PagingConfig.enablePlaceholders</a></code>, true if placeholders are enabled and the load request for this <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html">LoadParams</a></code> should populate <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsBefore()">LoadResult.Page.itemsBefore</a></code> and <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsAfter()">LoadResult.Page.itemsAfter</a></code> if possible.</p>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#placeholdersEnabled">placeholdersEnabled</a></code></div>
+              <p>From <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#enablePlaceholders">PagingConfig.enablePlaceholders</a></code>, true if placeholders are enabled and the load request for this <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html">LoadParams</a></code> should populate <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsBefore">LoadResult.Page.itemsBefore</a></code> and <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsAfter">LoadResult.Page.itemsAfter</a></code> if possible.</p>
             </td>
           </tr>
         </tbody>
@@ -138,16 +138,16 @@
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getKey()"></a><a name="setKey()"></a><a name="getKey--"></a><a name="setKey--"></a>
+      <div class="api-item"><a name="getKey()"></a><a name="setKey()"></a><a name="getKey--"></a><a name="setKey--"></a><a name="key()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="key()">key</h3>
+            <h3 id="key">key</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#key()">key</a>:&nbsp;Key?</pre>
+        <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#key">key</a>:&nbsp;Key?</pre>
         <p>Key for the page to be loaded.</p>
-        <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#key()">key</a></code> can be <code>null</code> only if this <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html">LoadParams</a></code> is <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.Refresh.html">Refresh</a></code>, and either no <code>initialKey</code> is provided to the <code><a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a></code> or <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#getRefreshKey(androidx.paging.PagingState)">PagingSource.getRefreshKey</a></code> from the previous <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> returns <code>null</code>.</p>
-        <p>The value of <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#key()">key</a></code> is dependent on the type of <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html">LoadParams</a></code>:</p>
+        <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#key">key</a></code> can be <code>null</code> only if this <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html">LoadParams</a></code> is <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.Refresh.html">Refresh</a></code>, and either no <code>initialKey</code> is provided to the <code><a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a></code> or <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#getRefreshKey(androidx.paging.PagingState)">PagingSource.getRefreshKey</a></code> from the previous <code><a href="/reference/kotlin/androidx/paging/PagingSource.html">PagingSource</a></code> returns <code>null</code>.</p>
+        <p>The value of <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#key">key</a></code> is dependent on the type of <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html">LoadParams</a></code>:</p>
         <ul>
           <li>
             <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.Refresh.html">Refresh</a></code></p>
@@ -161,31 +161,31 @@
             </li>
           </ul>
           <li>
-            <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.Prepend.html">Prepend</a></code> - <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#prevKey()">LoadResult.Page.prevKey</a></code> of the loaded page at the front of the list.</p>
+            <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.Prepend.html">Prepend</a></code> - <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#prevKey">LoadResult.Page.prevKey</a></code> of the loaded page at the front of the list.</p>
           </li>
           <li>
-            <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.Append.html">Append</a></code> - <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#nextKey()">LoadResult.Page.nextKey</a></code> of the loaded page at the end of the list.</p>
+            <p><code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.Append.html">Append</a></code> - <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#nextKey">LoadResult.Page.nextKey</a></code> of the loaded page at the end of the list.</p>
           </li>
         </ul>
       </div>
-      <div class="api-item"><a name="getLoadSize()"></a><a name="setLoadSize()"></a><a name="getLoadSize--"></a><a name="setLoadSize--"></a>
+      <div class="api-item"><a name="getLoadSize()"></a><a name="setLoadSize()"></a><a name="getLoadSize--"></a><a name="setLoadSize--"></a><a name="loadSize()"></a><a name="loadsize"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="loadSize()">loadSize</h3>
+            <h3 id="loadSize">loadSize</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#loadSize()">loadSize</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#loadSize">loadSize</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         <p>Requested number of items to load.</p>
         <p>Note: It is valid for <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#load(androidx.paging.PagingSource.LoadParams)">PagingSource.load</a></code> to return a <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.html">LoadResult</a></code> that has a different number of items than the requested load size.</p>
       </div>
-      <div class="api-item"><a name="getPlaceholdersEnabled()"></a><a name="setPlaceholdersEnabled()"></a><a name="getPlaceholdersEnabled--"></a><a name="setPlaceholdersEnabled--"></a>
+      <div class="api-item"><a name="getPlaceholdersEnabled()"></a><a name="setPlaceholdersEnabled()"></a><a name="getPlaceholdersEnabled--"></a><a name="setPlaceholdersEnabled--"></a><a name="placeholdersEnabled()"></a><a name="placeholdersenabled"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="placeholdersEnabled()">placeholdersEnabled</h3>
+            <h3 id="placeholdersEnabled">placeholdersEnabled</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#placeholdersEnabled()">placeholdersEnabled</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-        <p>From <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#enablePlaceholders()">PagingConfig.enablePlaceholders</a></code>, true if placeholders are enabled and the load request for this <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html">LoadParams</a></code> should populate <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsBefore()">LoadResult.Page.itemsBefore</a></code> and <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsAfter()">LoadResult.Page.itemsAfter</a></code> if possible.</p>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html#placeholdersEnabled">placeholdersEnabled</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+        <p>From <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#enablePlaceholders">PagingConfig.enablePlaceholders</a></code>, true if placeholders are enabled and the load request for this <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadParams.html">LoadParams</a></code> should populate <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsBefore">LoadResult.Page.itemsBefore</a></code> and <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html#itemsAfter">LoadResult.Page.itemsAfter</a></code> if possible.</p>
       </div>
     </div>
 

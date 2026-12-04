@@ -11,8 +11,8 @@
       <meta itemprop="property" content="equals(kotlin.Any)">
       <meta itemprop="property" content="hashCode()">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="color()">
-      <meta itemprop="property" content="rippleAlpha()">
+      <meta itemprop="property" content="color">
+      <meta itemprop="property" content="rippleAlpha">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -42,7 +42,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>Configuration for <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#ripple(kotlin.Boolean,androidx.compose.ui.unit.Dp,androidx.compose.ui.graphics.Color)">ripple</a></code> appearance, provided using <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#LocalRippleConfiguration()">LocalRippleConfiguration</a></code>. In most cases the default values should be used, for custom design system use cases you should instead build your own custom ripple using createRippleModifierNode. To disable the ripple, provide <code>null</code> using <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#LocalRippleConfiguration()">LocalRippleConfiguration</a></code>.</p>
+    <p>Configuration for <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#ripple(kotlin.Boolean,androidx.compose.ui.unit.Dp,androidx.compose.ui.graphics.Color)">ripple</a></code> appearance, provided using <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#LocalRippleConfiguration">LocalRippleConfiguration</a></code>. In most cases the default values should be used, for custom design system use cases you should instead build your own custom ripple using createRippleModifierNode. To disable the ripple, provide <code>null</code> using <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#LocalRippleConfiguration">LocalRippleConfiguration</a></code>.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -131,7 +131,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/material3/RippleConfiguration.html#color()">color</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/material3/RippleConfiguration.html#color">color</a></code></div>
                 <p>the color override for the ripple.</p>
               </td>
               <td>
@@ -141,7 +141,7 @@
             <tr>
               <td><code>RippleAlpha?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/material3/RippleConfiguration.html#rippleAlpha()">rippleAlpha</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/material3/RippleConfiguration.html#rippleAlpha">rippleAlpha</a></code></div>
                 <p>the RippleAlpha override for this ripple.</p>
               </td>
               <td>
@@ -182,7 +182,7 @@
                 <tr>
                   <td><code>color:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a> = Color.Unspecified</code></td>
                   <td>
-                    <p>the color override for the ripple. If <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Color.Unspecified</a></code>, then the default color from the theme will be used instead. Note that if the ripple has a color explicitly set with the parameter on <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#ripple(kotlin.Boolean,androidx.compose.ui.unit.Dp,androidx.compose.ui.graphics.Color)">ripple</a></code>, that will always be used instead of this value.</p>
+                    <p>the color override for the ripple. If <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Color.Unspecified</a></code>, then the default color from the theme will be used instead. Note that if the ripple has a color explicitly set with the parameter on <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#ripple(kotlin.Boolean,androidx.compose.ui.unit.Dp,androidx.compose.ui.graphics.Color)">ripple</a></code>, that will always be used instead of this value.</p>
                   </td>
                 </tr>
                 <tr>
@@ -243,30 +243,30 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getColor()"></a><a name="setColor()"></a><a name="getColor--"></a><a name="setColor--"></a>
+        <div class="api-item"><a name="getColor()"></a><a name="setColor()"></a><a name="getColor--"></a><a name="setColor--"></a><a name="color()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="color()">color</h3>
+              <h3 id="color">color</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RippleConfiguration.html#color()">color</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
-          <p>the color override for the ripple. If <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Color.Unspecified</a></code>, then the default color from the theme will be used instead. Note that if the ripple has a color explicitly set with the parameter on <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#ripple(kotlin.Boolean,androidx.compose.ui.unit.Dp,androidx.compose.ui.graphics.Color)">ripple</a></code>, that will always be used instead of this value.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RippleConfiguration.html#color">color</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <p>the color override for the ripple. If <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Color.Unspecified</a></code>, then the default color from the theme will be used instead. Note that if the ripple has a color explicitly set with the parameter on <code><a href="/reference/kotlin/androidx/compose/material3/package-summary.html#ripple(kotlin.Boolean,androidx.compose.ui.unit.Dp,androidx.compose.ui.graphics.Color)">ripple</a></code>, that will always be used instead of this value.</p>
         </div>
-        <div class="api-item"><a name="getRippleAlpha()"></a><a name="setRippleAlpha()"></a><a name="getRippleAlpha--"></a><a name="setRippleAlpha--"></a>
+        <div class="api-item"><a name="getRippleAlpha()"></a><a name="setRippleAlpha()"></a><a name="getRippleAlpha--"></a><a name="setRippleAlpha--"></a><a name="rippleAlpha()"></a><a name="ripplealpha"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="rippleAlpha()">rippleAlpha</h3>
+              <h3 id="rippleAlpha">rippleAlpha</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RippleConfiguration.html#rippleAlpha()">rippleAlpha</a>:&nbsp;RippleAlpha?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RippleConfiguration.html#rippleAlpha">rippleAlpha</a>:&nbsp;RippleAlpha?</pre>
           <p>the RippleAlpha override for this ripple. If null, then the default alpha will be used instead.</p>
         </div>
       </div>

@@ -9,8 +9,8 @@
       <meta itemprop="name" content="PathFillType">
       <meta itemprop="path" content="androidx.compose.ui.graphics">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="EvenOdd()">
-      <meta itemprop="property" content="NonZero()">
+      <meta itemprop="property" content="EvenOdd">
+      <meta itemprop="property" content="NonZero">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -41,7 +41,7 @@
     </devsite-filter >
     <hr>
     <p>Determines the winding rule that decides how the interior of a <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html">Path</a></code> is calculated.</p>
-    <p>This enum is used by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html#fillType()">Path.fillType</a></code> property.</p>
+    <p>This enum is used by the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html#fillType">Path.fillType</a></code> property.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -60,7 +60,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html">PathFillType</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html#EvenOdd()">EvenOdd</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html#EvenOdd">EvenOdd</a></code></div>
                 <p>The interior is defined by an odd number of edge crossings.</p>
               </td>
               <td>
@@ -70,7 +70,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html">PathFillType</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html#NonZero()">NonZero</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html#NonZero">NonZero</a></code></div>
                 <p>The interior is defined by a non-zero sum of signed edge crossings.</p>
               </td>
               <td>
@@ -112,32 +112,32 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getEvenOdd()"></a><a name="setEvenOdd()"></a><a name="getEvenOdd--"></a><a name="setEvenOdd--"></a>
+        <div class="api-item"><a name="getEvenOdd()"></a><a name="setEvenOdd()"></a><a name="getEvenOdd--"></a><a name="setEvenOdd--"></a><a name="EvenOdd()"></a><a name="evenodd"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="EvenOdd()">EvenOdd</h3>
+              <h3 id="EvenOdd">EvenOdd</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html#EvenOdd()">EvenOdd</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html">PathFillType</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html#EvenOdd">EvenOdd</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html">PathFillType</a></pre>
           <p>The interior is defined by an odd number of edge crossings.</p>
           <p>For a given point, the point is considered to be on the inside of the path if a line drawn from the point to infinity crosses an odd number of lines.</p>
           <p>See: <a href="https://en.wikipedia.org/wiki/Even-odd_rule">https://en.wikipedia.org/wiki/Even-odd_rule</a></p>
         </div>
-        <div class="api-item"><a name="getNonZero()"></a><a name="setNonZero()"></a><a name="getNonZero--"></a><a name="setNonZero--"></a>
+        <div class="api-item"><a name="getNonZero()"></a><a name="setNonZero()"></a><a name="getNonZero--"></a><a name="setNonZero--"></a><a name="NonZero()"></a><a name="nonzero"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="NonZero()">NonZero</h3>
+              <h3 id="NonZero">NonZero</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html#NonZero()">NonZero</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html">PathFillType</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html#NonZero">NonZero</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/PathFillType.html">PathFillType</a></pre>
           <p>The interior is defined by a non-zero sum of signed edge crossings.</p>
           <p>For a given point, the point is considered to be on the inside of the path if a line drawn from the point to infinity crosses lines going clockwise around the point a different number of times than it crosses lines going counter-clockwise around that point.</p>
           <p>See: <a href="https://en.wikipedia.org/wiki/Nonzero-rule">https://en.wikipedia.org/wiki/Nonzero-rule</a></p>

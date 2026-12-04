@@ -122,9 +122,9 @@ LaunchedEffect(animatedAlpha) {
       <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.html">Modifier</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/graphicsLayer.modifier.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">graphicsLayer</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;scaleX:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 1.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;scaleY:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 1.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;alpha:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 1.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;translationX:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;translationY:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;shadowElevation:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;rotationX:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;rotationY:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;rotationZ:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f,<br>&nbsp;&nbsp;&nbsp;&nbsp;cameraDistance:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = DefaultCameraDistance,<br>&nbsp;&nbsp;&nbsp;&nbsp;transformOrigin:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/TransformOrigin.html">TransformOrigin</a> = TransformOrigin.Center,<br>&nbsp;&nbsp;&nbsp;&nbsp;shape:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Shape.html">Shape</a> = RectangleShape,<br>&nbsp;&nbsp;&nbsp;&nbsp;clip:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = false,<br>&nbsp;&nbsp;&nbsp;&nbsp;renderEffect:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/RenderEffect.html">RenderEffect</a>? = null,<br>&nbsp;&nbsp;&nbsp;&nbsp;ambientShadowColor:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a> = DefaultShadowColor,<br>&nbsp;&nbsp;&nbsp;&nbsp;spotShadowColor:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a> = DefaultShadowColor,<br>&nbsp;&nbsp;&nbsp;&nbsp;compositingStrategy:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html">CompositingStrategy</a> = CompositingStrategy.Auto<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.html">Modifier</a></pre>
       <p>A <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Element.html">Modifier.Element</a></code> that makes content draw into a draw layer. The draw layer can be invalidated separately from parents. A <code><a href="/reference/kotlin/androidx/compose/ui/graphics/graphicsLayer.modifier.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">graphicsLayer</a></code> should be used when the content updates independently from anything above it to minimize the invalidated content.</p>
       <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/graphicsLayer.modifier.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">graphicsLayer</a></code> can also be used to apply effects to content, such as scaling (<code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">scaleX</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">scaleY</a></code>), rotation (<code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">rotationX</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">rotationY</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">rotationZ</a></code>), opacity (<code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">alpha</a></code>), shadow (<code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">shadowElevation</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">shape</a></code>), clipping (<code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">clip</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">shape</a></code>), as well as altering the result of the layer with <code><a href="/reference/kotlin/androidx/compose/ui/graphics/RenderEffect.html">RenderEffect</a></code>. Shadow color and ambient colors can be modified by configuring the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">spotShadowColor</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">ambientShadowColor</a></code> respectively.</p>
-      <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html">CompositingStrategy</a></code> determines whether or not the contents of this layer are rendered into an offscreen buffer. This is useful in order to optimize alpha usages with <code><a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html#ModulateAlpha()">CompositingStrategy.ModulateAlpha</a></code> which will skip the overhead of an offscreen buffer but can generate different rendering results depending on whether or not the contents of the layer are overlapping. Similarly leveraging <code><a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html#Offscreen()">CompositingStrategy.Offscreen</a></code> is useful in situations where creating an offscreen buffer is preferred usually in conjunction with <code><a href="/reference/kotlin/androidx/compose/ui/graphics/BlendMode.html">BlendMode</a></code> usage.</p>
+      <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html">CompositingStrategy</a></code> determines whether or not the contents of this layer are rendered into an offscreen buffer. This is useful in order to optimize alpha usages with <code><a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html#ModulateAlpha">CompositingStrategy.ModulateAlpha</a></code> which will skip the overhead of an offscreen buffer but can generate different rendering results depending on whether or not the contents of the layer are overlapping. Similarly leveraging <code><a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html#Offscreen">CompositingStrategy.Offscreen</a></code> is useful in situations where creating an offscreen buffer is preferred usually in conjunction with <code><a href="/reference/kotlin/androidx/compose/ui/graphics/BlendMode.html">BlendMode</a></code> usage.</p>
       <p>Note that if you provide a non-zero <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">shadowElevation</a></code> and if the passed <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.Modifier).graphicsLayer(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.TransformOrigin,androidx.compose.ui.graphics.Shape,kotlin.Boolean,androidx.compose.ui.graphics.RenderEffect,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.CompositingStrategy)">shape</a></code> is concave the shadow will not be drawn on Android versions less than 10.</p>
-      <p>Also note that alpha values less than 1.0f will have their contents implicitly clipped to their bounds unless <code><a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html#ModulateAlpha()">CompositingStrategy.ModulateAlpha</a></code> is specified. This is because an intermediate compositing layer is created to render contents into first before being drawn into the destination with the desired alpha. This layer is sized to the bounds of the composable this modifier is configured on, and contents outside of these bounds are omitted.</p>
+      <p>Also note that alpha values less than 1.0f will have their contents implicitly clipped to their bounds unless <code><a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html#ModulateAlpha">CompositingStrategy.ModulateAlpha</a></code> is specified. This is because an intermediate compositing layer is created to render contents into first before being drawn into the destination with the desired alpha. This layer is sized to the bounds of the composable this modifier is configured on, and contents outside of these bounds are omitted.</p>
       <p>If the layer parameters are backed by a <code><a href="/reference/kotlin/androidx/compose/runtime/State.html">androidx.compose.runtime.State</a></code> or an animated value prefer an overload with a lambda block on <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html">GraphicsLayerScope</a></code> as reading a state inside the block will only cause the layer properties update without triggering recomposition and relayout.</p>
       <pre class="prettyprint lang-kotlin">
 import androidx.compose.material.Text
@@ -179,103 +179,103 @@ Canvas(
             <tr>
               <td><code>scaleX:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 1.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#scaleX()">GraphicsLayerScope.scaleX</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#scaleX">GraphicsLayerScope.scaleX</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>scaleY:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 1.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#scaleY()">GraphicsLayerScope.scaleY</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#scaleY">GraphicsLayerScope.scaleY</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>alpha:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 1.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#alpha()">GraphicsLayerScope.alpha</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#alpha">GraphicsLayerScope.alpha</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>translationX:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#translationX()">GraphicsLayerScope.translationX</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#translationX">GraphicsLayerScope.translationX</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>translationY:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#translationY()">GraphicsLayerScope.translationY</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#translationY">GraphicsLayerScope.translationY</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>shadowElevation:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#shadowElevation()">GraphicsLayerScope.shadowElevation</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#shadowElevation">GraphicsLayerScope.shadowElevation</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>rotationX:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#rotationX()">GraphicsLayerScope.rotationX</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#rotationX">GraphicsLayerScope.rotationX</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>rotationY:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#rotationY()">GraphicsLayerScope.rotationY</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#rotationY">GraphicsLayerScope.rotationY</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>rotationZ:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#rotationZ()">GraphicsLayerScope.rotationZ</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#rotationZ">GraphicsLayerScope.rotationZ</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>cameraDistance:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = DefaultCameraDistance</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#cameraDistance()">GraphicsLayerScope.cameraDistance</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#cameraDistance">GraphicsLayerScope.cameraDistance</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>transformOrigin:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/TransformOrigin.html">TransformOrigin</a> = TransformOrigin.Center</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#transformOrigin()">GraphicsLayerScope.transformOrigin</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#transformOrigin">GraphicsLayerScope.transformOrigin</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>shape:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Shape.html">Shape</a> = RectangleShape</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#shape()">GraphicsLayerScope.shape</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#shape">GraphicsLayerScope.shape</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>clip:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = false</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#clip()">GraphicsLayerScope.clip</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#clip">GraphicsLayerScope.clip</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>renderEffect:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/RenderEffect.html">RenderEffect</a>? = null</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#renderEffect()">GraphicsLayerScope.renderEffect</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#renderEffect">GraphicsLayerScope.renderEffect</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>ambientShadowColor:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a> = DefaultShadowColor</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#ambientShadowColor()">GraphicsLayerScope.ambientShadowColor</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#ambientShadowColor">GraphicsLayerScope.ambientShadowColor</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>spotShadowColor:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a> = DefaultShadowColor</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#spotShadowColor()">GraphicsLayerScope.spotShadowColor</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#spotShadowColor">GraphicsLayerScope.spotShadowColor</a></code></p>
               </td>
             </tr>
             <tr>
               <td><code>compositingStrategy:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/CompositingStrategy.html">CompositingStrategy</a> = CompositingStrategy.Auto</code></td>
               <td>
-                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#compositingStrategy()">GraphicsLayerScope.compositingStrategy</a></code></p>
+                <p>see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/GraphicsLayerScope.html#compositingStrategy">GraphicsLayerScope.compositingStrategy</a></code></p>
               </td>
             </tr>
           </tbody>

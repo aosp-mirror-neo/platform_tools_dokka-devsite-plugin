@@ -406,7 +406,7 @@ internal class FilePathProviderTest(private val displayLanguage: Language) :
                 )
             val reference = pathProviderForModule(module).forReference(dri)
             assertThat(reference.name).isEqualTo("hoistedVal")
-            assertThat(reference.url.urlSuffix()).isEqualTo("$name.html#hoistedVal()")
+            assertThat(reference.url.urlSuffix()).isEqualTo("$name.html#hoistedVal")
         }
     }
 
@@ -487,8 +487,8 @@ internal class FilePathProviderTest(private val displayLanguage: Language) :
         // All properties are hoisted in Kotlin
         val expected =
             when (displayLanguage) {
-                Language.JAVA -> "Foo.FooCompanion.html#$propertyName()"
-                Language.KOTLIN -> "Foo.html#$propertyName()"
+                Language.JAVA -> "Foo.FooCompanion.html#$propertyName"
+                Language.KOTLIN -> "Foo.html#$propertyName"
             }
         assertThat(reference.url.urlSuffix()).isEqualTo(expected)
     }

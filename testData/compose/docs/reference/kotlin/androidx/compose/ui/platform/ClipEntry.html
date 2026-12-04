@@ -8,8 +8,8 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="ClipEntry">
       <meta itemprop="path" content="androidx.compose.ui.platform">
-      <meta itemprop="property" content="clipData()">
-      <meta itemprop="property" content="clipMetadata()">
+      <meta itemprop="property" content="clipData">
+      <meta itemprop="property" content="clipMetadata">
       <meta itemprop="property" content="(androidx.compose.ui.platform.ClipEntry).firstUriOrNull()">
       <meta itemprop="language" content="KOTLIN">
     </div>
@@ -84,7 +84,7 @@
             <tr>
               <td><code><a href="https://developer.android.com/reference/android/content/ClipData.html">ClipData</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipData()">clipData</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipData">clipData</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></div>
@@ -93,7 +93,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipMetadata.html">ClipMetadata</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipMetadata()">clipMetadata</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipMetadata">clipMetadata</a></code></div>
                 <p>Returns a <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipMetadata.html">ClipMetadata</a></code> which describes the contents of this <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html">ClipEntry</a></code>.</p>
               </td>
               <td>
@@ -156,22 +156,22 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM, platform-Common/All">Public properties
           <!--platform-Android/JVM, platform-Common/All--></h2>
-        <div class="api-item"><a name="getClipData()"></a><a name="setClipData()"></a><a name="getClipData--"></a><a name="setClipData--"></a>
+        <div class="api-item"><a name="getClipData()"></a><a name="setClipData()"></a><a name="getClipData--"></a><a name="setClipData--"></a><a name="clipData()"></a><a name="clipdata"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="clipData()">clipData</h3>
+              <h3 id="clipData">clipData</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipData()">clipData</a>:&nbsp;<a href="https://developer.android.com/reference/android/content/ClipData.html">ClipData</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipData">clipData</a>:&nbsp;<a href="https://developer.android.com/reference/android/content/ClipData.html">ClipData</a></pre>
         </div>
-        <div class="api-item"><a name="getClipMetadata()"></a><a name="setClipMetadata()"></a><a name="getClipMetadata--"></a><a name="setClipMetadata--"></a>
+        <div class="api-item"><a name="getClipMetadata()"></a><a name="setClipMetadata()"></a><a name="getClipMetadata--"></a><a name="setClipMetadata--"></a><a name="clipMetadata()"></a><a name="clipmetadata"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="clipMetadata()">clipMetadata</h3>
+              <h3 id="clipMetadata">clipMetadata</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -179,7 +179,7 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipMetadata()">clipMetadata</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ClipMetadata.html">ClipMetadata</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipMetadata">clipMetadata</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ClipMetadata.html">ClipMetadata</a></pre>
           <p>Returns a <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipMetadata.html">ClipMetadata</a></code> which describes the contents of this <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html">ClipEntry</a></code>. This is an ideal way to check whether to accept or reject what may be pasted from the clipboard without explicitly reading the content.</p>
           <p>Calling this function does not trigger any content access warnings on any platform.</p>
         </div>
@@ -202,7 +202,7 @@
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/ExperimentalComposeUiApi.html">ExperimentalComposeUiApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html">ClipEntry</a>.<a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#(androidx.compose.ui.platform.ClipEntry).firstUriOrNull()">firstUriOrNull</a>():&nbsp;<a href="https://developer.android.com/reference/android/net/Uri.html">Uri</a>?</pre>
           <p>Returns the first non-null <code><a href="https://developer.android.com/reference/android/net/Uri.html">Uri</a></code> from the list of <code><a href="https://developer.android.com/reference/android/content/ClipData.Item.html">ClipData.Item</a></code>s in this <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html">ClipEntry</a></code>.</p>
           <p>ClipEntry can contain single or multiple <code><a href="https://developer.android.com/reference/android/content/ClipData.Item.html">ClipData.Item</a></code>s. This function is useful when you are only interested in processing just a single <code><a href="https://developer.android.com/reference/android/net/Uri.html">Uri</a></code> item inside the <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html">ClipEntry</a></code>.</p>
-          <p>It's advised that you consider checking all the items inside <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipData()">ClipEntry.clipData</a></code> to thoroughly process a given <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html">ClipEntry</a></code>.</p>
+          <p>It's advised that you consider checking all the items inside <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html#clipData">ClipEntry.clipData</a></code> to thoroughly process a given <code><a href="/reference/kotlin/androidx/compose/ui/platform/ClipEntry.html">ClipEntry</a></code>.</p>
         </div>
       </div>
     </devsite-filter >

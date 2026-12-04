@@ -91,7 +91,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Rgb.html">Rgb</a></code></td>
               <td>
-                <p>An RGB color space is an additive color space using the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb()">RGB</a></code> color model (a color is therefore represented by a tuple of 3 numbers).</p>
+                <p>An RGB color space is an additive color space using the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb">RGB</a></code> color model (a color is therefore represented by a tuple of 3 numbers).</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -195,7 +195,7 @@
         </div>
       </div>
       <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/package-summary.html#(androidx.compose.ui.graphics.colorspace.ColorSpace).adapt(androidx.compose.ui.graphics.colorspace.WhitePoint,androidx.compose.ui.graphics.colorspace.Adaptation)">adapt</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;whitePoint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/WhitePoint.html">WhitePoint</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;adaptation:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Adaptation.html">Adaptation</a> = Adaptation.Bradford<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
-      <p>Performs the chromatic adaptation of a color space from its native white point to the specified white point. If the specified color space does not have an <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb()">RGB</a></code> color model, or if the color space already has the target white point, the color space is returned unmodified.</p>
+      <p>Performs the chromatic adaptation of a color space from its native white point to the specified white point. If the specified color space does not have an <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb">RGB</a></code> color model, or if the color space already has the target white point, the color space is returned unmodified.</p>
       <p>The chromatic adaptation is performed using the von Kries method described in the documentation of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Adaptation.html">Adaptation</a></code>.</p>
       <div class="devsite-table-wrapper">
         <table class="responsive">
@@ -276,7 +276,7 @@
         </div>
       </div>
       <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/package-summary.html#(androidx.compose.ui.graphics.colorspace.ColorSpace).connect(androidx.compose.ui.graphics.colorspace.ColorSpace,androidx.compose.ui.graphics.colorspace.RenderIntent)">connect</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;destination:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a> = ColorSpaces.Srgb,<br>&nbsp;&nbsp;&nbsp;&nbsp;intent:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a> = RenderIntent.Perceptual<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html">Connector</a></pre>
-      <p>Connects two color spaces to allow conversion from the source color space to the destination color space. If the source and destination color spaces do not have the same profile connection space (CIE XYZ with the same white point), they are chromatically adapted to use the CIE standard illuminant <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Illuminant.html#D50()">D50</a></code> as needed.</p>
+      <p>Connects two color spaces to allow conversion from the source color space to the destination color space. If the source and destination color spaces do not have the same profile connection space (CIE XYZ with the same white point), they are chromatically adapted to use the CIE standard illuminant <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Illuminant.html#D50">D50</a></code> as needed.</p>
       <p>If the source and destination are the same, an optimized connector is returned to avoid unnecessary computations and loss of precision.</p>
       <div class="devsite-table-wrapper">
         <table class="responsive">

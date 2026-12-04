@@ -8,7 +8,7 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="CompositionLocal">
       <meta itemprop="path" content="androidx.compose.runtime">
-      <meta itemprop="property" content="current()">
+      <meta itemprop="property" content="current">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -87,7 +87,7 @@ import androidx.compose.runtime.Composable
 fun SomeScreen() {
     UserPhoto()
 }</pre>
-    <p>Finally, a component that wishes to consume the <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a></code> value can use the <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html#current()">current</a></code> property of the <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a></code> key which returns the current value of the <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a></code>, and subscribes the component to changes of it.</p>
+    <p>Finally, a component that wishes to consume the <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a></code> value can use the <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html#current">current</a></code> property of the <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a></code> key which returns the current value of the <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html">CompositionLocal</a></code>, and subscribes the component to changes of it.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.runtime.Composable
 
@@ -114,7 +114,7 @@ fun UserPhoto() {
             <tr>
               <td><code>T</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html#current()">current</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html#current">current</a></code></div>
                 <p>Return the value provided by the nearest <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocalProvider.composable.html#CompositionLocalProvider(kotlin.Array,kotlin.Function0)">CompositionLocalProvider</a></code> component that invokes, directly or indirectly, the composable function that uses this property.</p>
               </td>
               <td>
@@ -129,17 +129,17 @@ fun UserPhoto() {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCurrent()"></a><a name="setCurrent()"></a><a name="getCurrent--"></a><a name="setCurrent--"></a>
+        <div class="api-item"><a name="getCurrent()"></a><a name="setCurrent()"></a><a name="getCurrent--"></a><a name="setCurrent--"></a><a name="current()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="current()">current</h3>
+              <h3 id="current">current</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html#current()">current</a>:&nbsp;T</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/CompositionLocal.html#current">current</a>:&nbsp;T</pre>
           <p>Return the value provided by the nearest <code><a href="/reference/kotlin/androidx/compose/runtime/CompositionLocalProvider.composable.html#CompositionLocalProvider(kotlin.Array,kotlin.Function0)">CompositionLocalProvider</a></code> component that invokes, directly or indirectly, the composable function that uses this property.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.runtime.Composable

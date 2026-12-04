@@ -105,11 +105,7 @@ internal class EnumValueDocumentableConverter(
     // TODO(KMP, b/256172699)
     internal fun DEnumEntry.signature(): PropertySignature {
         return DefaultPropertySignature(
-            PropertySignature.Params(
-                // TODO(b/168136770): figure out path for default anchors
-                name = pathProvider.linkForReference(dri),
-                receiver = null,
-            )
+            PropertySignature.Params(name = pathProvider.linkForReference(dri), receiver = null)
         )
     }
 

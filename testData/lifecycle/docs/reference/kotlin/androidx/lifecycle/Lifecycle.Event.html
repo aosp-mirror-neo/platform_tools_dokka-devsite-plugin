@@ -10,8 +10,8 @@
       <meta itemprop="path" content="androidx.lifecycle">
       <meta itemprop="property" content="valueOf(kotlin.String)">
       <meta itemprop="property" content="values()">
-      <meta itemprop="property" content="entries()">
-      <meta itemprop="property" content="targetState()">
+      <meta itemprop="property" content="entries">
+      <meta itemprop="property" content="targetState">
       <meta itemprop="property" content="downFrom(androidx.lifecycle.Lifecycle.State)">
       <meta itemprop="property" content="downTo(androidx.lifecycle.Lifecycle.State)">
       <meta itemprop="property" content="upFrom(androidx.lifecycle.Lifecycle.State)">
@@ -199,14 +199,14 @@
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">EnumEntries</a>&lt;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a>&gt;</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html#entries()">entries</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html#entries">entries</a></code></div>
               <p>Returns an immutable <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">kotlin.enums.EnumEntries</a></code> list containing the constants of this enum type, in the order they're declared.</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html#targetState()">targetState</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html#targetState">targetState</a></code></div>
               <p>Returns the new <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></code> of a <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code> that just reported this <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a></code>.</p>
             </td>
           </tr>
@@ -532,22 +532,22 @@
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getEntries()"></a><a name="setEntries()"></a><a name="getEntries--"></a><a name="setEntries--"></a>
+      <div class="api-item"><a name="getEntries()"></a><a name="setEntries()"></a><a name="getEntries--"></a><a name="setEntries--"></a><a name="entries()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="entries()">entries</h3>
+            <h3 id="entries">entries</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html#entries()">entries</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">EnumEntries</a>&lt;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a>&gt;</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html#entries">entries</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">EnumEntries</a>&lt;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a>&gt;</pre>
         <p>Returns an immutable <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">kotlin.enums.EnumEntries</a></code> list containing the constants of this enum type, in the order they're declared.</p>
       </div>
-      <div class="api-item"><a name="getTargetState()"></a><a name="setTargetState()"></a><a name="getTargetState--"></a><a name="setTargetState--"></a>
+      <div class="api-item"><a name="getTargetState()"></a><a name="setTargetState()"></a><a name="getTargetState--"></a><a name="setTargetState--"></a><a name="targetState()"></a><a name="targetstate"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="targetState()">targetState</h3>
+            <h3 id="targetState">targetState</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html#targetState()">targetState</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html#targetState">targetState</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></pre>
         <p>Returns the new <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></code> of a <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code> that just reported this <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.Event.html">Lifecycle.Event</a></code>.</p>
         <p>Throws <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-argument-exception/index.html">IllegalArgumentException</a></code> if called on .ON_ANY, as it is a special value used by <code><a href="/reference/kotlin/androidx/lifecycle/OnLifecycleEvent.html">OnLifecycleEvent</a></code> and not a real lifecycle event.</p>
         <div class="devsite-table-wrapper">

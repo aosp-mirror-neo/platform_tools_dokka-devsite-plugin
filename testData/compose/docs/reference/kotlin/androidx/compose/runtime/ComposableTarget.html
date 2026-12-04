@@ -8,7 +8,7 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="ComposableTarget">
       <meta itemprop="path" content="androidx.compose.runtime">
-      <meta itemprop="property" content="applier()">
+      <meta itemprop="property" content="applier">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -39,7 +39,7 @@
     </devsite-filter >
     <hr>
     <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a></code> function is declared to expect an applier with the name <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#ComposableTarget(kotlin.String)">applier</a></code>. The <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#ComposableTarget(kotlin.String)">applier</a></code> name can be an arbitrary string but is expected to be a fully qualified name of a class that is annotated by <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTargetMarker.html">ComposableTargetMarker</a></code> containing a descriptive name to be used in diagnostic messages.</p>
-    <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#ComposableTarget(kotlin.String)">applier</a></code> name is used in diagnostic messages but, if it refers to a marked annotation, <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTargetMarker.html#description()">ComposableTargetMarker.description</a></code> is used instead of the class name.</p>
+    <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#ComposableTarget(kotlin.String)">applier</a></code> name is used in diagnostic messages but, if it refers to a marked annotation, <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTargetMarker.html#description">ComposableTargetMarker.description</a></code> is used instead of the class name.</p>
     <p>The Compose compiler plugin can, in most cases, infer this or an equivalent <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableInferredTarget.html">ComposableInferredTarget</a></code>, for composable functions. For example, if a composable function calls another composable function then both must be of the same group of composable functions (that is, have declared or inferred the same <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#ComposableTarget(kotlin.String)">applier</a></code> value). This means that, if the function called is already determined to be in a group, them the function that calls it must also be in the same group. If two functions are called of different groups then the Compose compiler plugin will generate an diagnostic message describing which group was received and which group was expected.</p>
     <p>The grouping of composable functions corresponds to the instance of <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html">Applier</a></code> that is required to be used by the <code><a href="/reference/kotlin/androidx/compose/runtime/Composer.html">Composer</a></code> to apply changes to the composition. The <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html">Applier</a></code> is checked at runtime to ensure the <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html">Applier</a></code> that is expected by a composable function is the one supplied at runtime. This annotation, and the corresponding validation performed by the Compose compiler plugin, can detect mismatches at compile time, and issue a diagnostic message when calling a <code><a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a></code> function will result in the <code><a href="/reference/kotlin/androidx/compose/runtime/Applier.html">Applier</a></code> check failing.</p>
     <p>In most cases this annotation can be inferred. However, this annotation is required for <code><a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a></code> functions that call <code><a href="/reference/kotlin/androidx/compose/runtime/ComposeNode.composable.html#ComposeNode(kotlin.Function0,kotlin.Function1)">ComposeNode</a></code> directly, for abstract methods, such as interfaces functions (which do not contain a body from which the plugin can infer the annotation), when using a composable lambda in sub-composition, or when a composable lambda is stored in a class field or global variable.</p>
@@ -87,7 +87,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#applier()">applier</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#applier">applier</a></code></div>
                 <p>The applier name used during composable call checking.</p>
               </td>
               <td>
@@ -141,17 +141,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getApplier()"></a><a name="setApplier()"></a><a name="getApplier--"></a><a name="setApplier--"></a>
+        <div class="api-item"><a name="getApplier()"></a><a name="setApplier()"></a><a name="getApplier--"></a><a name="setApplier--"></a><a name="applier()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="applier()">applier</h3>
+              <h3 id="applier">applier</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#applier()">applier</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/ComposableTarget.html#applier">applier</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></pre>
           <p>The applier name used during composable call checking. This is usually inferred by the compiler. This can be an arbitrary string value but is expected to be a fully qualified name of a class that is marked with <code><a href="/reference/kotlin/androidx/compose/runtime/ComposableTargetMarker.html">ComposableTargetMarker</a></code>.</p>
         </div>
       </div>

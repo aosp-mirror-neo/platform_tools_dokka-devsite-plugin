@@ -19,9 +19,9 @@
       <meta itemprop="property" content="removeOnPagesUpdatedListener(kotlin.Function0)">
       <meta itemprop="property" content="retry()">
       <meta itemprop="property" content="snapshot()">
-      <meta itemprop="property" content="loadStateFlow()">
-      <meta itemprop="property" content="onPagesUpdatedFlow()">
-      <meta itemprop="property" content="size()">
+      <meta itemprop="property" content="loadStateFlow">
+      <meta itemprop="property" content="onPagesUpdatedFlow">
+      <meta itemprop="property" content="size">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -102,7 +102,7 @@
             <td><code>operator T?</code></td>
             <td>
               <div><code>@<a href="https://developer.android.com/reference/androidx/annotation/MainThread.html">MainThread</a><br><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#get(kotlin.Int)">get</a>(index:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;0) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>)</code></div>
-              <p>Returns the presented item at the specified position, notifying Paging of the item access to trigger any loads necessary to fulfill <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#prefetchDistance()">prefetchDistance</a></code>.</p>
+              <p>Returns the presented item at the specified position, notifying Paging of the item access to trigger any loads necessary to fulfill <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#prefetchDistance">prefetchDistance</a></code>.</p>
             </td>
           </tr>
           <tr>
@@ -172,21 +172,21 @@
           <tr>
             <td><code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html">StateFlow</a>&lt;<a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a>?&gt;</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#loadStateFlow()">loadStateFlow</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#loadStateFlow">loadStateFlow</a></code></div>
               <p>A hot <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> of <code><a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a></code> that emits a snapshot whenever the loading state of the current <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> changes.</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>&gt;</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#onPagesUpdatedFlow()">onPagesUpdatedFlow</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#onPagesUpdatedFlow">onPagesUpdatedFlow</a></code></div>
               <p>A hot <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> that emits after the pages presented to the UI are updated, even if the actual items presented don't change.</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#size()">size</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#size">size</a></code></div>
             </td>
           </tr>
         </tbody>
@@ -222,7 +222,7 @@
                       <p>flow collection on a <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> for Loads, LoadStateUpdate etc.</p>
                     </li>
                     <li>
-                      <p>emitting <code><a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a></code> to the <code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#loadStateFlow()">loadStateFlow</a></code></p>
+                      <p>emitting <code><a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a></code> to the <code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#loadStateFlow">loadStateFlow</a></code></p>
                     </li>
                     <li>
                       <p>invoking LoadState and PageUpdate listeners</p>
@@ -387,7 +387,7 @@ adapter.addLoadStateListener {
           </div>
         </div>
         <pre class="api-signature no-pretty-print">@<a href="https://developer.android.com/reference/androidx/annotation/MainThread.html">MainThread</a><br>operator&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#get(kotlin.Int)">get</a>(index:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;0) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>):&nbsp;T?</pre>
-        <p>Returns the presented item at the specified position, notifying Paging of the item access to trigger any loads necessary to fulfill <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#prefetchDistance()">prefetchDistance</a></code>.</p>
+        <p>Returns the presented item at the specified position, notifying Paging of the item access to trigger any loads necessary to fulfill <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#prefetchDistance">prefetchDistance</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -673,13 +673,13 @@ class MyActivity : AppCompatActivity() {
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getLoadStateFlow()"></a><a name="setLoadStateFlow()"></a><a name="getLoadStateFlow--"></a><a name="setLoadStateFlow--"></a>
+      <div class="api-item"><a name="getLoadStateFlow()"></a><a name="setLoadStateFlow()"></a><a name="getLoadStateFlow--"></a><a name="setLoadStateFlow--"></a><a name="loadStateFlow()"></a><a name="loadstateflow"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="loadStateFlow()">loadStateFlow</h3>
+            <h3 id="loadStateFlow">loadStateFlow</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#loadStateFlow()">loadStateFlow</a>:&nbsp;<a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html">StateFlow</a>&lt;<a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a>?&gt;</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#loadStateFlow">loadStateFlow</a>:&nbsp;<a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/index.html">StateFlow</a>&lt;<a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a>?&gt;</pre>
         <p>A hot <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> of <code><a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a></code> that emits a snapshot whenever the loading state of the current <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> changes.</p>
         <p>This flow is conflated. It buffers the last update to <code><a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a></code> and immediately delivers the current load states on collection, unless this <code><a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html">PagingDataPresenter</a></code> has not been hooked up to a <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> yet, and thus has no state to emit.</p>
         <pre class="prettyprint lang-kotlin">
@@ -703,13 +703,13 @@ lifecycleScope.launch {
         }
 }</pre>
       </div>
-      <div class="api-item"><a name="getOnPagesUpdatedFlow()"></a><a name="setOnPagesUpdatedFlow()"></a><a name="getOnPagesUpdatedFlow--"></a><a name="setOnPagesUpdatedFlow--"></a>
+      <div class="api-item"><a name="getOnPagesUpdatedFlow()"></a><a name="setOnPagesUpdatedFlow()"></a><a name="getOnPagesUpdatedFlow--"></a><a name="setOnPagesUpdatedFlow--"></a><a name="onPagesUpdatedFlow()"></a><a name="onpagesupdatedflow"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="onPagesUpdatedFlow()">onPagesUpdatedFlow</h3>
+            <h3 id="onPagesUpdatedFlow">onPagesUpdatedFlow</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#onPagesUpdatedFlow()">onPagesUpdatedFlow</a>:&nbsp;<a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>&gt;</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#onPagesUpdatedFlow">onPagesUpdatedFlow</a>:&nbsp;<a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>&gt;</pre>
         <p>A hot <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> that emits after the pages presented to the UI are updated, even if the actual items presented don't change.</p>
         <p>An update is triggered from one of the following:</p>
         <ul>
@@ -725,13 +725,13 @@ lifecycleScope.launch {
         </ul>
         <p>Note: This is a <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-shared-flow/index.html">SharedFlow</a></code> configured to replay 0 items with a buffer of size 64. If a collector lags behind page updates, it may trigger multiple times for each intermediate update that was presented while your collector was still working. To avoid this behavior, you can <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/conflate.html">conflate</a></code> this <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> so that you only receive the latest update, which is useful in cases where you are simply updating UI and don't care about tracking the exact number of page updates.</p>
       </div>
-      <div class="api-item"><a name="getSize()"></a><a name="setSize()"></a><a name="getSize--"></a><a name="setSize--"></a>
+      <div class="api-item"><a name="getSize()"></a><a name="setSize()"></a><a name="getSize--"></a><a name="setSize--"></a><a name="size()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="size()">size</h3>
+            <h3 id="size">size</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#size()">size</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataPresenter.html#size">size</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>

@@ -10,8 +10,8 @@
       <meta itemprop="path" content="androidx.compose.foundation">
       <meta itemprop="property" content="applyToFling(androidx.compose.ui.unit.Velocity,kotlin.coroutines.SuspendFunction1)">
       <meta itemprop="property" content="applyToScroll(androidx.compose.ui.geometry.Offset,androidx.compose.ui.input.nestedscroll.NestedScrollSource,kotlin.Function1)">
-      <meta itemprop="property" content="effectModifier()">
-      <meta itemprop="property" content="isInProgress()">
+      <meta itemprop="property" content="effectModifier">
+      <meta itemprop="property" content="isInProgress">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -44,7 +44,7 @@
     <p>An OverscrollEffect represents a visual effect that displays when the edges of a scrolling container have been reached with a scroll or fling. For the default platform effect that should be used in most cases, see <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/ScrollableDefaults.html#overscrollEffect()">androidx.compose.foundation.gestures.ScrollableDefaults.overscrollEffect</a></code>.</p>
     <p>OverscrollEffect conceptually 'decorates' scroll / fling events: consuming some of the delta or velocity before and/or after the event is consumed by the scrolling container. <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToScroll(androidx.compose.ui.geometry.Offset,androidx.compose.ui.input.nestedscroll.NestedScrollSource,kotlin.Function1)">applyToScroll</a></code> applies overscroll to a scroll event, and <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToFling(androidx.compose.ui.unit.Velocity,kotlin.coroutines.SuspendFunction1)">applyToFling</a></code> applies overscroll to a fling.</p>
     <p>Higher level components such as <code><a href="/reference/kotlin/androidx/compose/foundation/lazy/LazyColumn.composable.html#LazyColumn(androidx.compose.ui.Modifier,androidx.compose.foundation.lazy.LazyListState,androidx.compose.foundation.layout.PaddingValues,kotlin.Boolean,androidx.compose.foundation.layout.Arrangement.Vertical,androidx.compose.ui.Alignment.Horizontal,androidx.compose.foundation.gestures.FlingBehavior,kotlin.Boolean,kotlin.Function1)">androidx.compose.foundation.lazy.LazyColumn</a></code> will automatically configure an OverscrollEffect for you. To use a custom OverscrollEffect you first need to provide it with scroll and/or fling events - usually by providing it to a <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/scrollable.modifier.html#(androidx.compose.ui.Modifier).scrollable(androidx.compose.foundation.gestures.ScrollableState,androidx.compose.foundation.gestures.Orientation,kotlin.Boolean,kotlin.Boolean,androidx.compose.foundation.gestures.FlingBehavior,androidx.compose.foundation.interaction.MutableInteractionSource)">androidx.compose.foundation.gestures.scrollable</a></code>. Then you can draw the effect on top of the scrolling content using <code><a href="/reference/kotlin/androidx/compose/foundation/overscroll.modifier.html#(androidx.compose.ui.Modifier).overscroll(androidx.compose.foundation.OverscrollEffect)">Modifier.overscroll</a></code>.</p>
-    <p>Note: this API is currently experimental and liable to change. The overall behavioral characteristics of <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToScroll(androidx.compose.ui.geometry.Offset,androidx.compose.ui.input.nestedscroll.NestedScrollSource,kotlin.Function1)">applyToScroll</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToFling(androidx.compose.ui.unit.Velocity,kotlin.coroutines.SuspendFunction1)">applyToFling</a></code> are unlikely to change, but the relationship and layering between the stateful part of overscroll and the <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#effectModifier()">effectModifier</a></code> is likely to be changed in the future. This should not have a large impact on custom overscroll implementations, but it may require you to separate parts of the implementation into different parts that implement different interfaces. Fewer changes are expected if you are not implementing a custom OverscrollEffect, but instead are just calling <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToFling(androidx.compose.ui.unit.Velocity,kotlin.coroutines.SuspendFunction1)">applyToFling</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToScroll(androidx.compose.ui.geometry.Offset,androidx.compose.ui.input.nestedscroll.NestedScrollSource,kotlin.Function1)">applyToScroll</a></code> on an existing instance.</p>
+    <p>Note: this API is currently experimental and liable to change. The overall behavioral characteristics of <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToScroll(androidx.compose.ui.geometry.Offset,androidx.compose.ui.input.nestedscroll.NestedScrollSource,kotlin.Function1)">applyToScroll</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToFling(androidx.compose.ui.unit.Velocity,kotlin.coroutines.SuspendFunction1)">applyToFling</a></code> are unlikely to change, but the relationship and layering between the stateful part of overscroll and the <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#effectModifier">effectModifier</a></code> is likely to be changed in the future. This should not have a large impact on custom overscroll implementations, but it may require you to separate parts of the implementation into different parts that implement different interfaces. Fewer changes are expected if you are not implementing a custom OverscrollEffect, but instead are just calling <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToFling(androidx.compose.ui.unit.Velocity,kotlin.coroutines.SuspendFunction1)">applyToFling</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#applyToScroll(androidx.compose.ui.geometry.Offset,androidx.compose.ui.input.nestedscroll.NestedScrollSource,kotlin.Function1)">applyToScroll</a></code> on an existing instance.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
@@ -230,7 +230,7 @@ Box(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.html">Modifier</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#effectModifier()">effectModifier</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#effectModifier">effectModifier</a></code></div>
                 <p>A <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.html">Modifier</a></code> that will draw this OverscrollEffect</p>
               </td>
               <td>
@@ -240,7 +240,7 @@ Box(
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#isInProgress()">isInProgress</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#isInProgress">isInProgress</a></code></div>
                 <p>Whether this OverscrollEffect is currently displaying overscroll.</p>
               </td>
               <td>
@@ -574,30 +574,30 @@ Box(
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getEffectModifier()"></a><a name="setEffectModifier()"></a><a name="getEffectModifier--"></a><a name="setEffectModifier--"></a>
+        <div class="api-item"><a name="getEffectModifier()"></a><a name="setEffectModifier()"></a><a name="getEffectModifier--"></a><a name="setEffectModifier--"></a><a name="effectModifier()"></a><a name="effectmodifier"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="effectModifier()">effectModifier</h3>
+              <h3 id="effectModifier">effectModifier</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#effectModifier()">effectModifier</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.html">Modifier</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#effectModifier">effectModifier</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/Modifier.html">Modifier</a></pre>
           <p>A <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.html">Modifier</a></code> that will draw this OverscrollEffect</p>
         </div>
-        <div class="api-item"><a name="getIsInProgress()"></a><a name="setIsInProgress()"></a><a name="getIsInProgress--"></a><a name="setIsInProgress--"></a>
+        <div class="api-item"><a name="getIsInProgress()"></a><a name="setIsInProgress()"></a><a name="getIsInProgress--"></a><a name="setIsInProgress--"></a><a name="isInProgress()"></a><a name="isinprogress"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isInProgress()">isInProgress</h3>
+              <h3 id="isInProgress">isInProgress</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#isInProgress()">isInProgress</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/OverscrollEffect.html#isInProgress">isInProgress</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Whether this OverscrollEffect is currently displaying overscroll.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">

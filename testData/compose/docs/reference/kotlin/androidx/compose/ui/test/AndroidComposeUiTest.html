@@ -8,7 +8,7 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="AndroidComposeUiTest">
       <meta itemprop="path" content="androidx.compose.ui.test">
-      <meta itemprop="property" content="activity()">
+      <meta itemprop="property" content="activity">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -38,9 +38,9 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>Variant of <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html">ComposeUiTest</a></code> for when you want to have access to the current <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity()">activity</a></code> of type <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">A</a></code>. The activity might not always be available, for example if the test navigates to another activity. In such cases, <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity()">activity</a></code> will return <code>null</code>.</p>
+    <p>Variant of <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html">ComposeUiTest</a></code> for when you want to have access to the current <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity">activity</a></code> of type <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">A</a></code>. The activity might not always be available, for example if the test navigates to another activity. In such cases, <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity">activity</a></code> will return <code>null</code>.</p>
     <p>An instance of <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">AndroidComposeUiTest</a></code> can be obtained by calling <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#runAndroidComposeUiTest(kotlin.coroutines.CoroutineContext,kotlin.Function1)">runAndroidComposeUiTest</a></code>, the argument to which will have it as the receiver scope.</p>
-    <p>Note that any Compose content can be found and tested, regardless if it is hosted by <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity()">activity</a></code> or not. What is important, is that the content is set <em>during</em> the lambda passed to <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#runAndroidComposeUiTest(kotlin.coroutines.CoroutineContext,kotlin.Function1)">runAndroidComposeUiTest</a></code> (not before, and not after), and that the activity that is actually hosting the Compose content is in resumed state.</p>
+    <p>Note that any Compose content can be found and tested, regardless if it is hosted by <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity">activity</a></code> or not. What is important, is that the content is set <em>during</em> the lambda passed to <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#runAndroidComposeUiTest(kotlin.coroutines.CoroutineContext,kotlin.Function1)">runAndroidComposeUiTest</a></code> (not before, and not after), and that the activity that is actually hosting the Compose content is in resumed state.</p>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>
@@ -80,7 +80,7 @@
             <tr>
               <td><code>A?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity()">activity</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity">activity</a></code></div>
                 <p>Returns the current activity of type <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">A</a></code> used in this <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html">ComposeUiTest</a></code>.</p>
               </td>
               <td>
@@ -258,7 +258,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#density()">density</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#density">density</a></code></div>
                           <p>Current device screen's density.</p>
                         </td>
                         <td>
@@ -268,7 +268,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html">MainTestClock</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock()">mainClock</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock">mainClock</a></code></div>
                           <p>Clock that drives frames and recompositions in compose tests.</p>
                         </td>
                         <td>
@@ -288,19 +288,19 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getActivity()"></a><a name="setActivity()"></a><a name="getActivity--"></a><a name="setActivity--"></a>
+        <div class="api-item"><a name="getActivity()"></a><a name="setActivity()"></a><a name="getActivity--"></a><a name="setActivity--"></a><a name="activity()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="activity()">activity</h3>
+              <h3 id="activity">activity</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity()">activity</a>:&nbsp;A?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity">activity</a>:&nbsp;A?</pre>
           <p>Returns the current activity of type <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">A</a></code> used in this <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html">ComposeUiTest</a></code>. If no such activity is available, for example if you've navigated to a different activity and the original host has now been destroyed, this will return <code>null</code>.</p>
-          <p>Note that you should never hold on to a reference to the Activity, always use <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity()">activity</a></code> to interact with the Activity.</p>
+          <p>Note that you should never hold on to a reference to the Activity, always use <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity">activity</a></code> to interact with the Activity.</p>
         </div>
       </div>
     </devsite-filter >

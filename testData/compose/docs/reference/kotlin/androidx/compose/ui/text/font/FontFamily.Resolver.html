@@ -131,14 +131,14 @@
           <p>This method will suspend until:</p>
           <ol>
             <li>
-              <p>All <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">FontLoadingStrategy.Async</a></code> fonts that are reachable have completed loading, or failed to load</p>
+              <p>All <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">FontLoadingStrategy.Async</a></code> fonts that are reachable have completed loading, or failed to load</p>
             </li>
             <li>
               <p>All reachable fonts in the fallback chain have been loaded and inserted into the cache</p>
             </li>
           </ol>
-          <p>After returning, all fonts with <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">FontLoadingStrategy.Async</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal()">FontLoadingStrategy.OptionalLocal</a></code> will be permanently cached. In contrast to <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.Resolver.html#resolve(androidx.compose.ui.text.font.FontFamily,androidx.compose.ui.text.font.FontWeight,androidx.compose.ui.text.font.FontStyle,androidx.compose.ui.text.font.FontSynthesis)">resolve</a></code> this method will throw when a reachable <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async()">FontLoadingStrategy.Async</a></code> font fails to resolve.</p>
-          <p>All fonts with <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking()">FontLoadingStrategy.Blocking</a></code> will be cached with normal eviction rules.</p>
+          <p>After returning, all fonts with <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">FontLoadingStrategy.Async</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#OptionalLocal">FontLoadingStrategy.OptionalLocal</a></code> will be permanently cached. In contrast to <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.Resolver.html#resolve(androidx.compose.ui.text.font.FontFamily,androidx.compose.ui.text.font.FontWeight,androidx.compose.ui.text.font.FontStyle,androidx.compose.ui.text.font.FontSynthesis)">resolve</a></code> this method will throw when a reachable <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Async">FontLoadingStrategy.Async</a></code> font fails to resolve.</p>
+          <p>All fonts with <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontLoadingStrategy.html#Blocking">FontLoadingStrategy.Blocking</a></code> will be cached with normal eviction rules.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -211,7 +211,7 @@
                 <tr>
                   <td><code>fontFamily:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.html">FontFamily</a>? = null</code></td>
                   <td>
-                    <p>family to resolve. If <code>null</code> will use <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.html#Default()">FontFamily.Default</a></code></p>
+                    <p>family to resolve. If <code>null</code> will use <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.html#Default">FontFamily.Default</a></code></p>
                   </td>
                 </tr>
                 <tr>

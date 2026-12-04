@@ -48,7 +48,7 @@
       <meta itemprop="property" content="setStrictModePolicy(androidx.fragment.app.strictmode.FragmentStrictMode.Policy)">
       <meta itemprop="property" content="toString()">
       <meta itemprop="property" content="unregisterFragmentLifecycleCallbacks(androidx.fragment.app.FragmentManager.FragmentLifecycleCallbacks)">
-      <meta itemprop="property" content="POP_BACK_STACK_INCLUSIVE()">
+      <meta itemprop="property" content="POP_BACK_STACK_INCLUSIVE">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -123,7 +123,7 @@
           <tr>
             <td><code>const <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE()">POP_BACK_STACK_INCLUSIVE</a> = 1</code></div>
+              <div><code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE">POP_BACK_STACK_INCLUSIVE</a> = 1</code></div>
               <p>Flag for <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#popBackStack(java.lang.String,int)">popBackStack</a></code> and <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#popBackStack(int,int)">popBackStack</a></code>: If set, and the name or ID of a back stack entry has been supplied, then all matching entries will be consumed until one that doesn't match is found or the bottom of the stack is reached.</p>
             </td>
           </tr>
@@ -448,10 +448,10 @@
     </div>
     <div class="list">
       <h2>Constants</h2>
-      <div class="api-item"><a name="getPOP_BACK_STACK_INCLUSIVE()"></a><a name="setPOP_BACK_STACK_INCLUSIVE()"></a><a name="getPOP_BACK_STACK_INCLUSIVE--"></a><a name="setPOP_BACK_STACK_INCLUSIVE--"></a>
+      <div class="api-item"><a name="getPOP_BACK_STACK_INCLUSIVE()"></a><a name="setPOP_BACK_STACK_INCLUSIVE()"></a><a name="getPOP_BACK_STACK_INCLUSIVE--"></a><a name="setPOP_BACK_STACK_INCLUSIVE--"></a><a name="POP_BACK_STACK_INCLUSIVE()"></a><a name="pop_back_stack_inclusive"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="POP_BACK_STACK_INCLUSIVE()">POP_BACK_STACK_INCLUSIVE</h3>
+            <h3 id="POP_BACK_STACK_INCLUSIVE">POP_BACK_STACK_INCLUSIVE</h3>
           </div>
           <div id="metadata-info-block">
             <div id="version-metadata">
@@ -459,7 +459,7 @@
             </div>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">const&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE()">POP_BACK_STACK_INCLUSIVE</a> = 1:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">const&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE">POP_BACK_STACK_INCLUSIVE</a> = 1:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         <p>Flag for <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#popBackStack(java.lang.String,int)">popBackStack</a></code> and <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#popBackStack(int,int)">popBackStack</a></code>: If set, and the name or ID of a back stack entry has been supplied, then all matching entries will be consumed until one that doesn't match is found or the bottom of the stack is reached. Otherwise, all entries up to but not including that entry will be removed.</p>
       </div>
     </div>
@@ -1250,13 +1250,13 @@
               <tr>
                 <td><code>id:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                 <td>
-                  <p>Identifier of the stated to be popped. If no identifier exists, false is returned. The identifier is the number returned by <code><a href="/reference/kotlin/androidx/fragment/app/FragmentTransaction.html#commit()">FragmentTransaction.commit()</a></code>. The <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE()">POP_BACK_STACK_INCLUSIVE</a></code> flag can be used to control whether the named state itself is popped.</p>
+                  <p>Identifier of the stated to be popped. If no identifier exists, false is returned. The identifier is the number returned by <code><a href="/reference/kotlin/androidx/fragment/app/FragmentTransaction.html#commit()">FragmentTransaction.commit()</a></code>. The <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE">POP_BACK_STACK_INCLUSIVE</a></code> flag can be used to control whether the named state itself is popped.</p>
                 </td>
               </tr>
               <tr>
                 <td><code>flags:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                 <td>
-                  <p>Either 0 or <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE()">POP_BACK_STACK_INCLUSIVE</a></code>.</p>
+                  <p>Either 0 or <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE">POP_BACK_STACK_INCLUSIVE</a></code>.</p>
                 </td>
               </tr>
             </tbody>
@@ -1291,13 +1291,13 @@
               <tr>
                 <td><code>name:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>?</code></td>
                 <td>
-                  <p>If non-null, this is the name of a previous back state to look for; if found, all states up to that state will be popped. The <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE()">POP_BACK_STACK_INCLUSIVE</a></code> flag can be used to control whether the named state itself is popped. If null, only the top state is popped.</p>
+                  <p>If non-null, this is the name of a previous back state to look for; if found, all states up to that state will be popped. The <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE">POP_BACK_STACK_INCLUSIVE</a></code> flag can be used to control whether the named state itself is popped. If null, only the top state is popped.</p>
                 </td>
               </tr>
               <tr>
                 <td><code>flags:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                 <td>
-                  <p>Either 0 or <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE()">POP_BACK_STACK_INCLUSIVE</a></code>.</p>
+                  <p>Either 0 or <code><a href="/reference/kotlin/androidx/fragment/app/FragmentManager.html#POP_BACK_STACK_INCLUSIVE">POP_BACK_STACK_INCLUSIVE</a></code>.</p>
                 </td>
               </tr>
             </tbody>

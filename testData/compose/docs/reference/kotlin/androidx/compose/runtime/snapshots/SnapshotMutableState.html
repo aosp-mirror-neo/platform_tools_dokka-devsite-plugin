@@ -8,7 +8,7 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="SnapshotMutableState">
       <meta itemprop="path" content="androidx.compose.runtime.snapshots">
-      <meta itemprop="property" content="policy()">
+      <meta itemprop="property" content="policy">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -38,7 +38,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>A mutable value holder where reads to the <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html#value()">value</a></code> property during the execution of a <code><a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a></code> function, the current <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposeScope.html">RecomposeScope</a></code> will be subscribed to changes of that value. When the <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html#value()">value</a></code> property is written to and changed, a recomposition of any subscribed <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposeScope.html">RecomposeScope</a></code>s will be scheduled. Writes to it are transacted as part of the <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></code> system.</p>
+    <p>A mutable value holder where reads to the <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html#value">value</a></code> property during the execution of a <code><a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a></code> function, the current <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposeScope.html">RecomposeScope</a></code> will be subscribed to changes of that value. When the <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html#value">value</a></code> property is written to and changed, a recomposition of any subscribed <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposeScope.html">RecomposeScope</a></code>s will be scheduled. Writes to it are transacted as part of the <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/Snapshot.html">Snapshot</a></code> system.</p>
     <p>In general for correctness: Anything that is mutable, that is read during composition or written to during composition, should be a <code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html">SnapshotMutableState</a></code>.</p>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -85,7 +85,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/runtime/SnapshotMutationPolicy.html">SnapshotMutationPolicy</a>&lt;T&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html#policy()">policy</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html#policy">policy</a></code></div>
                 <p>A policy to control how changes are handled in a mutable snapshot.</p>
               </td>
               <td>
@@ -164,7 +164,7 @@
                       <tr>
                         <td><code>T</code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/MutableState.html#value()">value</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/MutableState.html#value">value</a></code></div>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -183,17 +183,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getPolicy()"></a><a name="setPolicy()"></a><a name="getPolicy--"></a><a name="setPolicy--"></a>
+        <div class="api-item"><a name="getPolicy()"></a><a name="setPolicy()"></a><a name="getPolicy--"></a><a name="setPolicy--"></a><a name="policy()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="policy()">policy</h3>
+              <h3 id="policy">policy</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html#policy()">policy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/SnapshotMutationPolicy.html">SnapshotMutationPolicy</a>&lt;T&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/snapshots/SnapshotMutableState.html#policy">policy</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/SnapshotMutationPolicy.html">SnapshotMutationPolicy</a>&lt;T&gt;</pre>
           <p>A policy to control how changes are handled in a mutable snapshot.</p>
         </div>
       </div>

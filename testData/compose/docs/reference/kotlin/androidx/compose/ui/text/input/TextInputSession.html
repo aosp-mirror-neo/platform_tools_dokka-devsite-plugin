@@ -14,7 +14,7 @@
       <meta itemprop="property" content="showSoftwareKeyboard()">
       <meta itemprop="property" content="updateState(androidx.compose.ui.text.input.TextFieldValue,androidx.compose.ui.text.input.TextFieldValue)">
       <meta itemprop="property" content="updateTextLayoutResult(androidx.compose.ui.text.input.TextFieldValue,androidx.compose.ui.text.input.OffsetMapping,androidx.compose.ui.text.TextLayoutResult,kotlin.Function1,androidx.compose.ui.geometry.Rect,androidx.compose.ui.geometry.Rect)">
-      <meta itemprop="property" content="isOpen()">
+      <meta itemprop="property" content="isOpen">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -46,7 +46,7 @@
     <hr>
     <aside class="caution"><strong>This class is deprecated.</strong><br>Use PlatformTextInputModifierNode instead.</aside>
     <p>Represents a input session for interactions between a soft keyboard and editable text.</p>
-    <p>This session may be closed at any time by <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputService.html">TextInputService</a></code> or by calling <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#dispose()">dispose</a></code>, after which <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#isOpen()">isOpen</a></code> will return false and all further calls will have no effect.</p>
+    <p>This session may be closed at any time by <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputService.html">TextInputService</a></code> or by calling <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#dispose()">dispose</a></code>, after which <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#isOpen">isOpen</a></code> will return false and all further calls will have no effect.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -169,7 +169,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#isOpen()">isOpen</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#isOpen">isOpen</a></code></div>
                 <p><strong>This property is deprecated.</strong> Use PlatformTextInputModifierNode instead.</p>
               </td>
               <td>
@@ -216,7 +216,7 @@
           <pre class="api-signature no-pretty-print">fun&nbsp;<span><del><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#dispose()">dispose</a></del></span>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <aside class="caution"><strong>This function is deprecated.</strong><br>Use PlatformTextInputModifierNode instead.</aside>
           <p>Close this input session.</p>
-          <p>All further calls to this object will have no effect, and <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#isOpen()">isOpen</a></code> will return false.</p>
+          <p>All further calls to this object will have no effect, and <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#isOpen">isOpen</a></code> will return false.</p>
           <p>Note, <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputService.html">TextInputService</a></code> may also close this input session at any time without calling dispose. Calling dispose after this session has been closed has no effect.</p>
         </div>
         <div class="api-item"><a name="hideSoftwareKeyboard--"></a><a name="hidesoftwarekeyboard"></a>
@@ -488,17 +488,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getIsOpen()"></a><a name="setIsOpen()"></a><a name="getIsOpen--"></a><a name="setIsOpen--"></a>
+        <div class="api-item"><a name="getIsOpen()"></a><a name="setIsOpen()"></a><a name="getIsOpen--"></a><a name="setIsOpen--"></a><a name="isOpen()"></a><a name="isopen"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isOpen()">isOpen</h3>
+              <h3 id="isOpen">isOpen</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#isOpen()">isOpen</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#isOpen">isOpen</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <aside class="caution"><strong>This property is deprecated.</strong><br>Use PlatformTextInputModifierNode instead.</aside>
           <p>If this session is currently open.</p>
           <p>A session may be closed at any time by <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputService.html">TextInputService</a></code> or by calling <code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputSession.html#dispose()">dispose</a></code>.</p>

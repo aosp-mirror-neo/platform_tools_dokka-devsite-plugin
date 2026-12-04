@@ -9,7 +9,7 @@
       <meta itemprop="name" content="ViewModelLazy">
       <meta itemprop="path" content="androidx.lifecycle">
       <meta itemprop="property" content="isInitialized()">
-      <meta itemprop="property" content="value()">
+      <meta itemprop="property" content="value">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -31,8 +31,8 @@
     </p>
     <hr>
     <p>An implementation of <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-lazy/index.html">Lazy</a></code> used by androidx.fragment.app.Fragment.viewModels and androidx.activity.ComponentActivity.viewmodels.</p>
-    <p><code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html#storeProducer()">storeProducer</a></code> is a lambda that will be called during initialization, <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html">VM</a></code> will be created in the scope of returned <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelStore.html">ViewModelStore</a></code>.</p>
-    <p><code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html#factoryProducer()">factoryProducer</a></code> is a lambda that will be called during initialization, returned <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelProvider.Factory.html">ViewModelProvider.Factory</a></code> will be used for creation of <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html">VM</a></code></p>
+    <p><code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html#storeProducer">storeProducer</a></code> is a lambda that will be called during initialization, <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html">VM</a></code> will be created in the scope of returned <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelStore.html">ViewModelStore</a></code>.</p>
+    <p><code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html#factoryProducer">factoryProducer</a></code> is a lambda that will be called during initialization, returned <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelProvider.Factory.html">ViewModelProvider.Factory</a></code> will be used for creation of <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html">VM</a></code></p>
     <p>providerOwner is a lambda that will be called during initialization, returned <code><a href="/reference/kotlin/androidx/lifecycle/HasDefaultViewModelProviderFactory.html">HasDefaultViewModelProviderFactory</a></code> will get <code><a href="/reference/kotlin/androidx/lifecycle/viewmodel/CreationExtras.html">CreationExtras</a></code> used for creation of <code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html">VM</a></code></p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
@@ -91,7 +91,7 @@
           <tr>
             <td><code>open VM</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html#value()">value</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html#value">value</a></code></div>
             </td>
           </tr>
         </tbody>
@@ -121,13 +121,13 @@
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a>
+      <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a><a name="value()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="value()">value</h3>
+            <h3 id="value">value</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html#value()">value</a>:&nbsp;VM</pre>
+        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/ViewModelLazy.html#value">value</a>:&nbsp;VM</pre>
       </div>
     </div>
 

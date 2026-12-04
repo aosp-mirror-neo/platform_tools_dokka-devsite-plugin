@@ -14,15 +14,15 @@
       <meta itemprop="property" content="snapTo(kotlin.Any)">
       <meta itemprop="property" content="stop()">
       <meta itemprop="property" content="updateBounds(kotlin.Any,kotlin.Any)">
-      <meta itemprop="property" content="isRunning()">
-      <meta itemprop="property" content="label()">
-      <meta itemprop="property" content="lowerBound()">
-      <meta itemprop="property" content="targetValue()">
-      <meta itemprop="property" content="typeConverter()">
-      <meta itemprop="property" content="upperBound()">
-      <meta itemprop="property" content="value()">
-      <meta itemprop="property" content="velocity()">
-      <meta itemprop="property" content="velocityVector()">
+      <meta itemprop="property" content="isRunning">
+      <meta itemprop="property" content="label">
+      <meta itemprop="property" content="lowerBound">
+      <meta itemprop="property" content="targetValue">
+      <meta itemprop="property" content="typeConverter">
+      <meta itemprop="property" content="upperBound">
+      <meta itemprop="property" content="value">
+      <meta itemprop="property" content="velocity">
+      <meta itemprop="property" content="velocityVector">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -52,7 +52,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a></code> is a value holder that automatically animates its value when the value is changed via <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code>. If <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code> is invoked during an ongoing value change animation, a new animation will transition <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a></code> from its current value (i.e. value at the point of interruption) to the new <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#targetValue()">targetValue</a></code>. This ensures that the value change is <b>always</b> continuous using <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code>. If a <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#spring(kotlin.Float,kotlin.Float,kotlin.Any)">spring</a></code> animation (e.g. default animation) is used with <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code>, the velocity change will guarantee to be continuous as well.</p>
+    <p><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a></code> is a value holder that automatically animates its value when the value is changed via <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code>. If <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code> is invoked during an ongoing value change animation, a new animation will transition <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a></code> from its current value (i.e. value at the point of interruption) to the new <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#targetValue">targetValue</a></code>. This ensures that the value change is <b>always</b> continuous using <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code>. If a <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#spring(kotlin.Float,kotlin.Float,kotlin.Any)">spring</a></code> animation (e.g. default animation) is used with <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code>, the velocity change will guarantee to be continuous as well.</p>
     <p>Unlike <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationState.html">AnimationState</a></code>, <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a></code> ensures <em>mutual exclusiveness</em> on its animations. To achieve this, when a new animation is started via <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code> (or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animateDecay</a></code>), any ongoing animation will be canceled via a CancellationException.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.Animatable
@@ -181,7 +181,7 @@ Box(
               <td><code>suspend <a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a>&lt;T,&nbsp;V&gt;</code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animateDecay</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;initialVelocity:&nbsp;T,<br>&nbsp;&nbsp;&nbsp;&nbsp;animationSpec:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/DecayAnimationSpec.html">DecayAnimationSpec</a>&lt;T&gt;,<br>&nbsp;&nbsp;&nbsp;&nbsp;block:&nbsp;(<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a>&lt;T,&nbsp;V&gt;.() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?<br>)</code></div>
-                <p>Start a decay animation (i.e. an animation that <em>slows down</em> from the given <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">initialVelocity</a></code> starting at current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">Animatable.value</a></code> until the velocity reaches 0.</p>
+                <p>Start a decay animation (i.e. an animation that <em>slows down</em> from the given <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">initialVelocity</a></code> starting at current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">Animatable.value</a></code> until the velocity reaches 0.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -191,7 +191,7 @@ Box(
               <td><code>suspend <a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a>&lt;T,&nbsp;V&gt;</code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;targetValue:&nbsp;T,<br>&nbsp;&nbsp;&nbsp;&nbsp;animationSpec:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationSpec.html">AnimationSpec</a>&lt;T&gt;,<br>&nbsp;&nbsp;&nbsp;&nbsp;initialVelocity:&nbsp;T,<br>&nbsp;&nbsp;&nbsp;&nbsp;block:&nbsp;(<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a>&lt;T,&nbsp;V&gt;.() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?<br>)</code></div>
-                <p>Starts an animation to animate from <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code> to the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">targetValue</a></code>.</p>
+                <p>Starts an animation to animate from <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code> to the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">targetValue</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -201,7 +201,7 @@ Box(
               <td><code><a href="/reference/kotlin/androidx/compose/runtime/State.html">State</a>&lt;T&gt;</code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#asState()">asState</a>()</code></div>
-                <p>Returns a <code><a href="/reference/kotlin/androidx/compose/runtime/State.html">State</a></code> representing the current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code> of this animation.</p>
+                <p>Returns a <code><a href="/reference/kotlin/androidx/compose/runtime/State.html">State</a></code> representing the current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code> of this animation.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -258,7 +258,7 @@ Box(
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#isRunning()">isRunning</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#isRunning">isRunning</a></code></div>
                 <p>Indicates whether the animation is running.</p>
               </td>
               <td>
@@ -268,7 +268,7 @@ Box(
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#label()">label</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#label">label</a></code></div>
                 <p>An optional label for differentiating this animation from others in android studio.</p>
               </td>
               <td>
@@ -278,7 +278,7 @@ Box(
             <tr>
               <td><code>T?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code></div>
                 <p>Lower bound of the animation, null by default (meaning no lower bound).</p>
               </td>
               <td>
@@ -288,7 +288,7 @@ Box(
             <tr>
               <td><code>T</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#targetValue()">targetValue</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#targetValue">targetValue</a></code></div>
                 <p>The target of the current animation.</p>
               </td>
               <td>
@@ -298,7 +298,7 @@ Box(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/animation/core/TwoWayConverter.html">TwoWayConverter</a>&lt;T,&nbsp;V&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#typeConverter()">typeConverter</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#typeConverter">typeConverter</a></code></div>
                 <p>A two-way converter that converts the given type <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">T</a></code> from and to                       <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationVector.html">AnimationVector</a></code></p>
               </td>
               <td>
@@ -308,7 +308,7 @@ Box(
             <tr>
               <td><code>T?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code></div>
                 <p>Upper bound of the animation, null by default (meaning no upper bound).</p>
               </td>
               <td>
@@ -318,7 +318,7 @@ Box(
             <tr>
               <td><code>T</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code></div>
                 <p>Current value of the animation.</p>
               </td>
               <td>
@@ -328,8 +328,8 @@ Box(
             <tr>
               <td><code>T</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocity()">velocity</a></code></div>
-                <p>Returns the velocity, converted from <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocityVector()">velocityVector</a></code>.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocity">velocity</a></code></div>
+                <p>Returns the velocity, converted from <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocityVector">velocityVector</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -338,7 +338,7 @@ Box(
             <tr>
               <td><code>V</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocityVector()">velocityVector</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocityVector">velocityVector</a></code></div>
                 <p>Velocity vector of the animation (in the form of <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationVector.html">AnimationVector</a></code>.</p>
               </td>
               <td>
@@ -421,12 +421,12 @@ Box(
             </div>
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animateDecay</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;initialVelocity:&nbsp;T,<br>&nbsp;&nbsp;&nbsp;&nbsp;animationSpec:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/DecayAnimationSpec.html">DecayAnimationSpec</a>&lt;T&gt;,<br>&nbsp;&nbsp;&nbsp;&nbsp;block:&nbsp;(<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a>&lt;T,&nbsp;V&gt;.() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)? = null<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a>&lt;T,&nbsp;V&gt;</pre>
-          <p>Start a decay animation (i.e. an animation that <em>slows down</em> from the given <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">initialVelocity</a></code> starting at current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">Animatable.value</a></code> until the velocity reaches 0. If there's already an ongoing animation, the animation in-flight will be immediately cancelled. Decay animation is often used after a fling gesture.</p>
+          <p>Start a decay animation (i.e. an animation that <em>slows down</em> from the given <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">initialVelocity</a></code> starting at current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">Animatable.value</a></code> until the velocity reaches 0. If there's already an ongoing animation, the animation in-flight will be immediately cancelled. Decay animation is often used after a fling gesture.</p>
           <p><code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animationSpec</a></code> defines the decay animation that will be used for this animation. Some options for this <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animationSpec</a></code> include: androidx.compose
 .animation.splineBasedDecay and <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#exponentialDecay(kotlin.Float,kotlin.Float)">exponentialDecay</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">block</a></code> will be invoked on each animation frame.</p>
-          <p>Returns an <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a></code> object, that contains the <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html">reason</a></code> for ending the animation, and an end state of the animation. The reason for ending the animation will be <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#Finished">Finished</a></code> if the animation finishes successfully without any interruption. If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code> in any dimension, the animation will end with <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
+          <p>Returns an <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a></code> object, that contains the <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html">reason</a></code> for ending the animation, and an end state of the animation. The reason for ending the animation will be <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#Finished">Finished</a></code> if the animation finishes successfully without any interruption. If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code> in any dimension, the animation will end with <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
           <p>If the animation gets interrupted by 1) another call to start an animation (i.e. <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code>/<code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animateDecay</a></code>), 2) <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#stop()">Animatable.stop</a></code>, or 3)<code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">Animatable.snapTo</a></code>, the canceled animation will throw a CancellationException as the job gets canceled. As a result, all the subsequent work in the caller's coroutine will be canceled. This is often the desired behavior. If there's any cleanup that needs to be done when an animation gets canceled, consider starting the animation in a <code>try-catch</code> block.</p>
-          <p><b>Note</b>, once the animation ends, its velocity will be reset to 0. If there's a need to continue the momentum before the animation gets interrupted or reaches the bound, it's recommended to use the velocity in the returned <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState()">AnimationResult.endState</a></code> to start another animation.</p>
+          <p><b>Note</b>, once the animation ends, its velocity will be reset to 0. If there's a need to continue the momentum before the animation gets interrupted or reaches the bound, it's recommended to use the velocity in the returned <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState">AnimationResult.endState</a></code> to start another animation.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.calculateTargetValue
@@ -520,7 +520,7 @@ fun Modifier.swipeToDismiss(): Modifier = composed {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;targetValue:&nbsp;T,<br>&nbsp;&nbsp;&nbsp;&nbsp;animationSpec:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationSpec.html">AnimationSpec</a>&lt;T&gt; = defaultSpringSpec,<br>&nbsp;&nbsp;&nbsp;&nbsp;initialVelocity:&nbsp;T = velocity,<br>&nbsp;&nbsp;&nbsp;&nbsp;block:&nbsp;(<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">Animatable</a>&lt;T,&nbsp;V&gt;.() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)? = null<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a>&lt;T,&nbsp;V&gt;</pre>
-          <p>Starts an animation to animate from <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code> to the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">targetValue</a></code>. If there is already an animation in-flight, this method will cancel the ongoing animation before starting a new animation continuing the current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocity()">velocity</a></code>. It's recommended to set the optional <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">initialVelocity</a></code> only when <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code> is used immediately after a fling. In most of the other cases, altering velocity would result in visual discontinuity.</p>
+          <p>Starts an animation to animate from <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code> to the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">targetValue</a></code>. If there is already an animation in-flight, this method will cancel the ongoing animation before starting a new animation continuing the current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocity">velocity</a></code>. It's recommended to set the optional <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">initialVelocity</a></code> only when <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code> is used immediately after a fling. In most of the other cases, altering velocity would result in visual discontinuity.</p>
           <p>The animation will use the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animationSpec</a></code> to animate the value towards the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">targetValue</a></code>. When no <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animationSpec</a></code> is specified, a <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#spring(kotlin.Float,kotlin.Float,kotlin.Any)">spring</a></code> will be used.  <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">block</a></code> will be invoked on each animation frame.</p>
           <p>Returns an <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a></code> object. It contains: 1) the reason for ending the animation, and 2) an end state of the animation. The reason for ending the animation can be either of the following two:</p>
           <ul>
@@ -528,11 +528,11 @@ fun Modifier.swipeToDismiss(): Modifier = composed {
               <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#Finished">Finished</a></code>, when the animation finishes successfully without any interruption,</p>
             </li>
             <li>
-              <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code> in any     dimension, the animation will end with <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
+              <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code> in any     dimension, the animation will end with <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
             </li>
           </ul>
           <p>If the animation gets interrupted by 1) another call to start an animation (i.e. <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code>/<code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animateDecay</a></code>), 2) <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#stop()">Animatable.stop</a></code>, or 3)<code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">Animatable.snapTo</a></code>, the canceled animation will throw a CancellationException as the job gets canceled. As a result, all the subsequent work in the caller's coroutine will be canceled. This is often the desired behavior. If there's any cleanup that needs to be done when an animation gets canceled, consider starting the animation in a <code>try-catch</code> block.</p>
-          <p><b>Note</b>: once the animation ends, its velocity will be reset to 0. The animation state at the point of interruption/reaching bound is captured in the returned <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a></code>. If there's a need to continue the momentum that the animation had before it was interrupted or reached the bound, it's recommended to use the velocity in the returned <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState()">AnimationResult.endState</a></code> to start another animation.</p>
+          <p><b>Note</b>: once the animation ends, its velocity will be reset to 0. The animation state at the point of interruption/reaching bound is captured in the returned <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html">AnimationResult</a></code>. If there's a need to continue the momentum that the animation had before it was interrupted or reached the bound, it's recommended to use the velocity in the returned <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState">AnimationResult.endState</a></code> to start another animation.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
@@ -573,7 +573,7 @@ fun Modifier.fadeIn(): Modifier = composed {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#asState()">asState</a>():&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/State.html">State</a>&lt;T&gt;</pre>
-          <p>Returns a <code><a href="/reference/kotlin/androidx/compose/runtime/State.html">State</a></code> representing the current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code> of this animation. This allows hoisting the animation's current value without causing unnecessary recompositions when the value changes.</p>
+          <p>Returns a <code><a href="/reference/kotlin/androidx/compose/runtime/State.html">State</a></code> representing the current <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code> of this animation. This allows hoisting the animation's current value without causing unnecessary recompositions when the value changes.</p>
         </div>
         <div class="api-item"><a name="snapTo-kotlin.Any-"></a><a name="snapto"></a>
           <div class="api-name-block">
@@ -586,8 +586,8 @@ fun Modifier.fadeIn(): Modifier = composed {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">snapTo</a>(targetValue:&nbsp;T):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Sets the current value to the target value, without any animation. This will also cancel any on-going animation with a CancellationException. This function will return <em>after</em> canceling any on-going animation and updating the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">Animatable.value</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#targetValue()">Animatable.targetValue</a></code> to the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">targetValue</a></code>.</p>
-          <p><b>Note</b>: If the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code> is specified, the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">targetValue</a></code> will be clamped to the bounds to ensure <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">Animatable.value</a></code> is always within bounds.</p>
+          <p>Sets the current value to the target value, without any animation. This will also cancel any on-going animation with a CancellationException. This function will return <em>after</em> canceling any on-going animation and updating the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">Animatable.value</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#targetValue">Animatable.targetValue</a></code> to the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">targetValue</a></code>.</p>
+          <p><b>Note</b>: If the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code> is specified, the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">targetValue</a></code> will be clamped to the bounds to ensure <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">Animatable.value</a></code> is always within bounds.</p>
           <p>See <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animateDecay</a></code> for more details about animation being canceled.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -604,7 +604,7 @@ fun Modifier.fadeIn(): Modifier = composed {
                 <tr>
                   <td><code>targetValue:&nbsp;T</code></td>
                   <td>
-                    <p>The new target value to set <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code> to.</p>
+                    <p>The new target value to set <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code> to.</p>
                   </td>
                 </tr>
               </tbody>
@@ -650,7 +650,7 @@ fun Modifier.fadeIn(): Modifier = composed {
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#stop()">stop</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Stops any on-going animation with a CancellationException.</p>
-          <p>This function will not return until the ongoing animation has been canceled (if any). Note, <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#stop()">stop</a></code> function does <b>not</b> skip the animation value to its target value. Rather the animation will be stopped in its track. Consider <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">snapTo</a></code> if it's desired to not only stop the animation but also snap the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code> to a given value.</p>
+          <p>This function will not return until the ongoing animation has been canceled (if any). Note, <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#stop()">stop</a></code> function does <b>not</b> skip the animation value to its target value. Rather the animation will be stopped in its track. Consider <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#snapTo(kotlin.Any)">snapTo</a></code> if it's desired to not only stop the animation but also snap the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code> to a given value.</p>
           <p>See <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateTo(kotlin.Any,androidx.compose.animation.core.AnimationSpec,kotlin.Any,kotlin.Function1)">animateTo</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#animateDecay(kotlin.Any,androidx.compose.animation.core.DecayAnimationSpec,kotlin.Function1)">animateDecay</a></code> for more details about animation being canceled.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -691,8 +691,8 @@ fun Modifier.fadeIn(): Modifier = composed {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">updateBounds</a>(lowerBound:&nbsp;T? = this.lowerBound,&nbsp;upperBound:&nbsp;T? = this.upperBound):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Updates either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">lowerBound</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">upperBound</a></code>, or both. This will update <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">Animatable.lowerBound</a></code> and/or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">Animatable.upperBound</a></code> accordingly after a check to ensure the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">lowerBound</a></code> is no greater than <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">upperBound</a></code> in any dimension.</p>
-          <p>Setting the bounds will immediate clamp the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code>, only if the animation isn't running. For the on-going animation, the value at the next frame update will be checked against the bounds. If the value reaches the bound, then the animation will end with <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> end reason.</p>
+          <p>Updates either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">lowerBound</a></code> or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">upperBound</a></code>, or both. This will update <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">Animatable.lowerBound</a></code> and/or <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">Animatable.upperBound</a></code> accordingly after a check to ensure the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">lowerBound</a></code> is no greater than <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">upperBound</a></code> in any dimension.</p>
+          <p>Setting the bounds will immediate clamp the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code>, only if the animation isn't running. For the on-going animation, the value at the next frame update will be checked against the bounds. If the value reaches the bound, then the animation will end with <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> end reason.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -708,13 +708,13 @@ fun Modifier.fadeIn(): Modifier = composed {
                 <tr>
                   <td><code>lowerBound:&nbsp;T? = this.lowerBound</code></td>
                   <td>
-                    <p>lower bound of the animation. Defaults to the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">Animatable.lowerBound</a></code>                    that is currently set.</p>
+                    <p>lower bound of the animation. Defaults to the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">Animatable.lowerBound</a></code>                    that is currently set.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>upperBound:&nbsp;T? = this.upperBound</code></td>
                   <td>
-                    <p>upper bound of the animation. Defaults to the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">Animatable.upperBound</a></code>                    that is currently set.</p>
+                    <p>upper bound of the animation. Defaults to the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">Animatable.upperBound</a></code>                    that is currently set.</p>
                   </td>
                 </tr>
               </tbody>
@@ -748,123 +748,123 @@ fun Modifier.fadeIn(): Modifier = composed {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getIsRunning()"></a><a name="setIsRunning()"></a><a name="getIsRunning--"></a><a name="setIsRunning--"></a>
+        <div class="api-item"><a name="getIsRunning()"></a><a name="setIsRunning()"></a><a name="getIsRunning--"></a><a name="setIsRunning--"></a><a name="isRunning()"></a><a name="isrunning"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isRunning()">isRunning</h3>
+              <h3 id="isRunning">isRunning</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#isRunning()">isRunning</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#isRunning">isRunning</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Indicates whether the animation is running.</p>
         </div>
-        <div class="api-item"><a name="getLabel()"></a><a name="setLabel()"></a><a name="getLabel--"></a><a name="setLabel--"></a>
+        <div class="api-item"><a name="getLabel()"></a><a name="setLabel()"></a><a name="getLabel--"></a><a name="setLabel--"></a><a name="label()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="label()">label</h3>
+              <h3 id="label">label</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#label()">label</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#label">label</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></pre>
           <p>An optional label for differentiating this animation from others in android studio.</p>
         </div>
-        <div class="api-item"><a name="getLowerBound()"></a><a name="setLowerBound()"></a><a name="getLowerBound--"></a><a name="setLowerBound--"></a>
+        <div class="api-item"><a name="getLowerBound()"></a><a name="setLowerBound()"></a><a name="getLowerBound--"></a><a name="setLowerBound--"></a><a name="lowerBound()"></a><a name="lowerbound"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="lowerBound()">lowerBound</h3>
+              <h3 id="lowerBound">lowerBound</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a>:&nbsp;T?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a>:&nbsp;T?</pre>
           <p>Lower bound of the animation, null by default (meaning no lower bound). Bounds can be changed using <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">updateBounds</a></code>.</p>
-          <p>Animation will stop as soon as <em>any</em> dimension specified in <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code> is reached. For example: For an Animatable<Offset> with an <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code> set to Offset(100f, 200f), when the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code>.x drops below 100f <em>or</em> <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code>.y drops below 200f, the animation will stop.</p>
+          <p>Animation will stop as soon as <em>any</em> dimension specified in <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code> is reached. For example: For an Animatable<Offset> with an <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code> set to Offset(100f, 200f), when the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code>.x drops below 100f <em>or</em> <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code>.y drops below 200f, the animation will stop.</p>
         </div>
-        <div class="api-item"><a name="getTargetValue()"></a><a name="setTargetValue()"></a><a name="getTargetValue--"></a><a name="setTargetValue--"></a>
+        <div class="api-item"><a name="getTargetValue()"></a><a name="setTargetValue()"></a><a name="getTargetValue--"></a><a name="setTargetValue--"></a><a name="targetValue()"></a><a name="targetvalue"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="targetValue()">targetValue</h3>
+              <h3 id="targetValue">targetValue</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#targetValue()">targetValue</a>:&nbsp;T</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#targetValue">targetValue</a>:&nbsp;T</pre>
           <p>The target of the current animation. If the animation finishes un-interrupted, it will reach this target value.</p>
         </div>
-        <div class="api-item"><a name="getTypeConverter()"></a><a name="setTypeConverter()"></a><a name="getTypeConverter--"></a><a name="setTypeConverter--"></a>
+        <div class="api-item"><a name="getTypeConverter()"></a><a name="setTypeConverter()"></a><a name="getTypeConverter--"></a><a name="setTypeConverter--"></a><a name="typeConverter()"></a><a name="typeconverter"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="typeConverter()">typeConverter</h3>
+              <h3 id="typeConverter">typeConverter</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#typeConverter()">typeConverter</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/TwoWayConverter.html">TwoWayConverter</a>&lt;T,&nbsp;V&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#typeConverter">typeConverter</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/TwoWayConverter.html">TwoWayConverter</a>&lt;T,&nbsp;V&gt;</pre>
           <p>A two-way converter that converts the given type <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html">T</a></code> from and to                       <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationVector.html">AnimationVector</a></code></p>
         </div>
-        <div class="api-item"><a name="getUpperBound()"></a><a name="setUpperBound()"></a><a name="getUpperBound--"></a><a name="setUpperBound--"></a>
+        <div class="api-item"><a name="getUpperBound()"></a><a name="setUpperBound()"></a><a name="getUpperBound--"></a><a name="setUpperBound--"></a><a name="upperBound()"></a><a name="upperbound"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="upperBound()">upperBound</h3>
+              <h3 id="upperBound">upperBound</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a>:&nbsp;T?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a>:&nbsp;T?</pre>
           <p>Upper bound of the animation, null by default (meaning no upper bound). Bounds can be changed using <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#updateBounds(kotlin.Any,kotlin.Any)">updateBounds</a></code>.</p>
-          <p>Animation will stop as soon as <em>any</em> dimension specified in <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code> is reached. For example: For an Animatable<Offset> with an <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code> set to Offset(100f, 200f), when the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code>.x exceeds 100f <em>or</em> <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a></code>.y exceeds 200f, the animation will stop.</p>
+          <p>Animation will stop as soon as <em>any</em> dimension specified in <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code> is reached. For example: For an Animatable<Offset> with an <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code> set to Offset(100f, 200f), when the <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code>.x exceeds 100f <em>or</em> <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a></code>.y exceeds 200f, the animation will stop.</p>
         </div>
-        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a>
+        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a><a name="value()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="value()">value</h3>
+              <h3 id="value">value</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value()">value</a>:&nbsp;T</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#value">value</a>:&nbsp;T</pre>
           <p>Current value of the animation.</p>
         </div>
-        <div class="api-item"><a name="getVelocity()"></a><a name="setVelocity()"></a><a name="getVelocity--"></a><a name="setVelocity--"></a>
+        <div class="api-item"><a name="getVelocity()"></a><a name="setVelocity()"></a><a name="getVelocity--"></a><a name="setVelocity--"></a><a name="velocity()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="velocity()">velocity</h3>
+              <h3 id="velocity">velocity</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocity()">velocity</a>:&nbsp;T</pre>
-          <p>Returns the velocity, converted from <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocityVector()">velocityVector</a></code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocity">velocity</a>:&nbsp;T</pre>
+          <p>Returns the velocity, converted from <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocityVector">velocityVector</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getVelocityVector()"></a><a name="setVelocityVector()"></a><a name="getVelocityVector--"></a><a name="setVelocityVector--"></a>
+        <div class="api-item"><a name="getVelocityVector()"></a><a name="setVelocityVector()"></a><a name="getVelocityVector--"></a><a name="setVelocityVector--"></a><a name="velocityVector()"></a><a name="velocityvector"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="velocityVector()">velocityVector</h3>
+              <h3 id="velocityVector">velocityVector</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocityVector()">velocityVector</a>:&nbsp;V</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#velocityVector">velocityVector</a>:&nbsp;V</pre>
           <p>Velocity vector of the animation (in the form of <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationVector.html">AnimationVector</a></code>.</p>
         </div>
       </div>

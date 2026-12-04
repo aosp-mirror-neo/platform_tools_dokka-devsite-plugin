@@ -15,8 +15,8 @@
       <meta itemprop="property" content="getPrevKey()">
       <meta itemprop="property" content="iterator()">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="COUNT_UNDEFINED()">
-      <meta itemprop="property" content="COUNT_UNDEFINED()">
+      <meta itemprop="property" content="COUNT_UNDEFINED">
+      <meta itemprop="property" content="COUNT_UNDEFINED">
       <meta itemprop="language" content="JAVA">
     </div>
     <div id="header-block">
@@ -56,7 +56,7 @@
     </div>
     <hr>
     <p>Success result object for <code><a href="/reference/androidx/paging/PagingSource.html#load(androidx.paging.PagingSource.LoadParams)">PagingSource.load</a></code>.</p>
-    <p>As a convenience, iterating on this object will iterate through its loaded <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#data()">data</a></code>.</p>
+    <p>As a convenience, iterating on this object will iterate through its loaded <code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#data">data</a></code>.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.paging.PagingSource
 import androidx.paging.PagingSource.LoadResult
@@ -115,7 +115,7 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
           <tr>
             <td><code>static&nbsp;final int</code></td>
             <td>
-              <div><code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#COUNT_UNDEFINED()">COUNT_UNDEFINED</a></code></div>
+              <div><code><a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#COUNT_UNDEFINED">COUNT_UNDEFINED</a></code></div>
             </td>
           </tr>
         </tbody>
@@ -248,13 +248,13 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
     </div>
     <div class="list">
       <h2>Constants</h2>
-      <div class="api-item"><a name="getCOUNT_UNDEFINED()"></a><a name="setCOUNT_UNDEFINED()"></a><a name="getCOUNT_UNDEFINED--"></a><a name="setCOUNT_UNDEFINED--"></a>
+      <div class="api-item"><a name="getCOUNT_UNDEFINED()"></a><a name="setCOUNT_UNDEFINED()"></a><a name="getCOUNT_UNDEFINED--"></a><a name="setCOUNT_UNDEFINED--"></a><a name="COUNT_UNDEFINED()"></a><a name="count_undefined"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="COUNT_UNDEFINED()">COUNT_UNDEFINED</h3>
+            <h3 id="COUNT_UNDEFINED">COUNT_UNDEFINED</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">public&nbsp;static&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#COUNT_UNDEFINED()">COUNT_UNDEFINED</a></pre>
+        <pre class="api-signature no-pretty-print">public&nbsp;static&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#COUNT_UNDEFINED">COUNT_UNDEFINED</a></pre>
       </div>
     </div>
     <div class="list">
@@ -341,13 +341,13 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
               <tr>
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) int&nbsp;itemsBefore</code></td>
                 <td>
-                  <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
+                  <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
                 </td>
               </tr>
               <tr>
                 <td><code>@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;-2147483648) int&nbsp;itemsAfter</code></td>
                 <td>
-                  <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
+                  <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
                 </td>
               </tr>
             </tbody>
@@ -373,7 +373,7 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#getItemsAfter()">getItemsAfter</a>()</pre>
-        <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
+        <p>Count of items after the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
       </div>
       <div class="api-item"><a name="getItemsBefore--"></a><a name="getitemsbefore"></a>
         <div class="api-name-block">
@@ -382,7 +382,7 @@ fun NetworkResponseObject.toPage(pageNumber: Int): LoadResult.Page&lt;Int, Item&
           </div>
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/paging/PagingSource.LoadResult.Page.html#getItemsBefore()">getItemsBefore</a>()</pre>
-        <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported()">jumping</a></code> is enabled. Optional otherwise.</p>
+        <p>Count of items before the loaded data. Must be implemented if <code><a href="/reference/androidx/paging/PagingSource.html#jumpingSupported">jumping</a></code> is enabled. Optional otherwise.</p>
       </div>
       <div class="api-item"><a name="getNextKey--"></a><a name="getnextkey"></a>
         <div class="api-name-block">

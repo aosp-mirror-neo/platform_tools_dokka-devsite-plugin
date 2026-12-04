@@ -10,10 +10,10 @@
       <meta itemprop="path" content="androidx.compose.foundation.text.input">
       <meta itemprop="property" content="edit(kotlin.Function1)">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="composition()">
-      <meta itemprop="property" content="selection()">
-      <meta itemprop="property" content="text()">
-      <meta itemprop="property" content="undoState()">
+      <meta itemprop="property" content="composition">
+      <meta itemprop="property" content="selection">
+      <meta itemprop="property" content="text">
+      <meta itemprop="property" content="undoState">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.TextFieldState).clearText()">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.TextFieldState).setTextAndPlaceCursorAtEnd(kotlin.String)">
       <meta itemprop="property" content="(androidx.compose.foundation.text.input.TextFieldState).setTextAndSelectAll(kotlin.String)">
@@ -46,8 +46,8 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>The editable text state of a text field, including both the <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#text()">text</a></code> itself and position of the cursor or selection.</p>
-    <p>To change the text field contents programmatically, call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#edit(kotlin.Function1)">edit</a></code>, <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldState).setTextAndSelectAll(kotlin.String)">setTextAndSelectAll</a></code>, <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldState).setTextAndPlaceCursorAtEnd(kotlin.String)">setTextAndPlaceCursorAtEnd</a></code>, or <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldState).clearText()">clearText</a></code>. Individual parts of the state like <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#text()">text</a></code>, <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#selection()">selection</a></code>, or <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#composition()">composition</a></code> can be read from any snapshot restart scope like Composable functions. To observe these members from outside a restart scope, use <code>snapshotFlow { textFieldState.text }</code> or <code>snapshotFlow { textFieldState.selection }</code>.</p>
+    <p>The editable text state of a text field, including both the <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#text">text</a></code> itself and position of the cursor or selection.</p>
+    <p>To change the text field contents programmatically, call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#edit(kotlin.Function1)">edit</a></code>, <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldState).setTextAndSelectAll(kotlin.String)">setTextAndSelectAll</a></code>, <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldState).setTextAndPlaceCursorAtEnd(kotlin.String)">setTextAndPlaceCursorAtEnd</a></code>, or <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/package-summary.html#(androidx.compose.foundation.text.input.TextFieldState).clearText()">clearText</a></code>. Individual parts of the state like <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#text">text</a></code>, <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#selection">selection</a></code>, or <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#composition">composition</a></code> can be read from any snapshot restart scope like Composable functions. To observe these members from outside a restart scope, use <code>snapshotFlow { textFieldState.text }</code> or <code>snapshotFlow { textFieldState.selection }</code>.</p>
     <p>When instantiating this class from a composable, use <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/rememberTextFieldState.composable.html#rememberTextFieldState(kotlin.String,androidx.compose.ui.text.TextRange)">rememberTextFieldState</a></code> to automatically save and restore the field state. For more advanced use cases, pass <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.Saver.html">TextFieldState.Saver</a></code> to rememberSaveable.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.foundation.layout.Column
@@ -226,7 +226,7 @@ fun SearchScreen(viewModel: SearchViewModel) {
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a>?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#composition()">composition</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#composition">composition</a></code></div>
                 <p>The current composing range dictated by the IME.</p>
               </td>
               <td>
@@ -236,7 +236,7 @@ fun SearchScreen(viewModel: SearchViewModel) {
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#selection()">selection</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#selection">selection</a></code></div>
                 <p>The current selection range.</p>
               </td>
               <td>
@@ -246,7 +246,7 @@ fun SearchScreen(viewModel: SearchViewModel) {
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#text()">text</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#text">text</a></code></div>
                 <p>The current text content.</p>
               </td>
               <td>
@@ -256,7 +256,7 @@ fun SearchScreen(viewModel: SearchViewModel) {
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/UndoState.html">UndoState</a></code></td>
               <td>
-                <div><code>@<a href="/reference/kotlin/androidx/compose/foundation/ExperimentalFoundationApi.html">ExperimentalFoundationApi</a><br><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#undoState()">undoState</a></code></div>
+                <div><code>@<a href="/reference/kotlin/androidx/compose/foundation/ExperimentalFoundationApi.html">ExperimentalFoundationApi</a><br><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#undoState">undoState</a></code></div>
                 <p>Undo history controller for this TextFieldState.</p>
               </td>
               <td>
@@ -416,17 +416,17 @@ state.edit {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getComposition()"></a><a name="setComposition()"></a><a name="getComposition--"></a><a name="setComposition--"></a>
+        <div class="api-item"><a name="getComposition()"></a><a name="setComposition()"></a><a name="getComposition--"></a><a name="setComposition--"></a><a name="composition()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="composition()">composition</h3>
+              <h3 id="composition">composition</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#composition()">composition</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a>?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#composition">composition</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a>?</pre>
           <p>The current composing range dictated by the IME. If null, there is no composing region.</p>
           <p>To observe changes to this property outside a restartable function, use <code>snapshotFlow { composition }</code>.</p>
           <div class="devsite-table-wrapper">
@@ -450,24 +450,24 @@ state.edit {
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldCharSequence.html#composition()">composition</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldCharSequence.html#composition">composition</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getSelection()"></a><a name="setSelection()"></a><a name="getSelection--"></a><a name="setSelection--"></a>
+        <div class="api-item"><a name="getSelection()"></a><a name="setSelection()"></a><a name="getSelection--"></a><a name="setSelection--"></a><a name="selection()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="selection()">selection</h3>
+              <h3 id="selection">selection</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#selection()">selection</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#selection">selection</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
           <p>The current selection range. If the selection is collapsed, it represents cursor location. This value will automatically update when the user enters text or otherwise changes the text field selection range. To change it programmatically, call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#edit(kotlin.Function1)">edit</a></code>.</p>
           <p>To observe changes to this property outside a restartable function, use <code>snapshotFlow { selection }</code>.</p>
           <div class="devsite-table-wrapper">
@@ -491,24 +491,24 @@ state.edit {
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldCharSequence.html#selection()">selection</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldCharSequence.html#selection">selection</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getText()"></a><a name="setText()"></a><a name="getText--"></a><a name="setText--"></a>
+        <div class="api-item"><a name="getText()"></a><a name="setText()"></a><a name="getText--"></a><a name="setText--"></a><a name="text()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="text()">text</h3>
+              <h3 id="text">text</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#text()">text</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#text">text</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char-sequence/index.html">CharSequence</a></pre>
           <p>The current text content. This value will automatically update when the user enters text or otherwise changes the text field contents. To change it programmatically, call <code><a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#edit(kotlin.Function1)">edit</a></code>.</p>
           <p>To observe changes to this property outside a restartable function, use <code>snapshotFlow { text }</code>.</p>
           <pre class="prettyprint lang-kotlin">
@@ -580,17 +580,17 @@ fun SearchScreen(viewModel: SearchViewModel) {
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getUndoState()"></a><a name="setUndoState()"></a><a name="getUndoState--"></a><a name="setUndoState--"></a>
+        <div class="api-item"><a name="getUndoState()"></a><a name="setUndoState()"></a><a name="getUndoState--"></a><a name="setUndoState--"></a><a name="undoState()"></a><a name="undostate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="undoState()">undoState</h3>
+              <h3 id="undoState">undoState</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/foundation/ExperimentalFoundationApi.html">ExperimentalFoundationApi</a><br>val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#undoState()">undoState</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/UndoState.html">UndoState</a></pre>
+          <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/foundation/ExperimentalFoundationApi.html">ExperimentalFoundationApi</a><br>val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/TextFieldState.html#undoState">undoState</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/input/UndoState.html">UndoState</a></pre>
           <p>Undo history controller for this TextFieldState.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.foundation.border

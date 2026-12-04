@@ -9,8 +9,8 @@
       <meta itemprop="name" content="DeferredTargetAnimation">
       <meta itemprop="path" content="androidx.compose.animation.core">
       <meta itemprop="property" content="updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">
-      <meta itemprop="property" content="isIdle()">
-      <meta itemprop="property" content="pendingTarget()">
+      <meta itemprop="property" content="isIdle">
+      <meta itemprop="property" content="pendingTarget">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -197,8 +197,8 @@ Row(
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#isIdle()">isIdle</a></code></div>
-                <p><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#isIdle()">isIdle</a></code> returns true when the animation has finished running and reached its <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget()">pendingTarget</a></code>, or when the animation has not been set up (i.e. <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> has never been called).</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#isIdle">isIdle</a></code></div>
+                <p><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#isIdle">isIdle</a></code> returns true when the animation has finished running and reached its <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget">pendingTarget</a></code>, or when the animation has not been set up (i.e. <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> has never been called).</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -207,7 +207,7 @@ Row(
             <tr>
               <td><code>T?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget()">pendingTarget</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget">pendingTarget</a></code></div>
                 <p>Returns the target value from the most recent <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> call.</p>
               </td>
               <td>
@@ -251,7 +251,7 @@ Row(
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;target:&nbsp;T,<br>&nbsp;&nbsp;&nbsp;&nbsp;coroutineScope:&nbsp;CoroutineScope,<br>&nbsp;&nbsp;&nbsp;&nbsp;animationSpec:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/FiniteAnimationSpec.html">FiniteAnimationSpec</a>&lt;T&gt; = spring()<br>):&nbsp;T</pre>
-          <p><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> sets up an animation, or updates an already running animation, based on the <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">target</a></code> in the given <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">coroutineScope</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget()">pendingTarget</a></code> will be updated to track the last seen <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">target</a></code>.</p>
+          <p><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> sets up an animation, or updates an already running animation, based on the <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">target</a></code> in the given <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">coroutineScope</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget">pendingTarget</a></code> will be updated to track the last seen <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">target</a></code>.</p>
           <p><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> will return the current value of the animation after launching the animation in the given <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">coroutineScope</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -281,30 +281,30 @@ Row(
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getIsIdle()"></a><a name="setIsIdle()"></a><a name="getIsIdle--"></a><a name="setIsIdle--"></a>
+        <div class="api-item"><a name="getIsIdle()"></a><a name="setIsIdle()"></a><a name="getIsIdle--"></a><a name="setIsIdle--"></a><a name="isIdle()"></a><a name="isidle"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isIdle()">isIdle</h3>
+              <h3 id="isIdle">isIdle</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#isIdle()">isIdle</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#isIdle()">isIdle</a></code> returns true when the animation has finished running and reached its <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget()">pendingTarget</a></code>, or when the animation has not been set up (i.e. <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> has never been called).</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#isIdle">isIdle</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <p><code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#isIdle">isIdle</a></code> returns true when the animation has finished running and reached its <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget">pendingTarget</a></code>, or when the animation has not been set up (i.e. <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> has never been called).</p>
         </div>
-        <div class="api-item"><a name="getPendingTarget()"></a><a name="setPendingTarget()"></a><a name="getPendingTarget--"></a><a name="setPendingTarget--"></a>
+        <div class="api-item"><a name="getPendingTarget()"></a><a name="setPendingTarget()"></a><a name="getPendingTarget--"></a><a name="setPendingTarget--"></a><a name="pendingTarget()"></a><a name="pendingtarget"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="pendingTarget()">pendingTarget</h3>
+              <h3 id="pendingTarget">pendingTarget</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget()">pendingTarget</a>:&nbsp;T?</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#pendingTarget">pendingTarget</a>:&nbsp;T?</pre>
           <p>Returns the target value from the most recent <code><a href="/reference/kotlin/androidx/compose/animation/core/DeferredTargetAnimation.html#updateTarget(kotlin.Any,&lt;ERROR CLASS&gt; ERROR CLASS: Symbol not found for CoroutineScope,androidx.compose.animation.core.FiniteAnimationSpec)">updateTarget</a></code> call.</p>
         </div>
       </div>

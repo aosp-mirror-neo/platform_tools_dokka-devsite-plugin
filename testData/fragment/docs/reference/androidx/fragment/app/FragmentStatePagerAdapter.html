@@ -17,8 +17,8 @@
       <meta itemprop="property" content="saveState()">
       <meta itemprop="property" content="setPrimaryItem(android.view.ViewGroup,int,java.lang.Object)">
       <meta itemprop="property" content="startUpdate(android.view.ViewGroup)">
-      <meta itemprop="property" content="BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()">
-      <meta itemprop="property" content="BEHAVIOR_SET_USER_VISIBLE_HINT()">
+      <meta itemprop="property" content="BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT">
+      <meta itemprop="property" content="BEHAVIOR_SET_USER_VISIBLE_HINT">
       <meta itemprop="language" content="JAVA">
     </div>
     <div id="header-block">
@@ -258,14 +258,14 @@ The <code>R.layout.fragment_pager_list</code>resource containing each individual
           <tr>
             <td><code>static&nbsp;final int</code></td>
             <td>
-              <div><code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a> = 1</code></div>
+              <div><code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a> = 1</code></div>
               <p><strong>This field is deprecated.</strong> Deprecated in Java</p>
             </td>
           </tr>
           <tr>
             <td><code>static&nbsp;final int</code></td>
             <td>
-              <div><code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_SET_USER_VISIBLE_HINT()">BEHAVIOR_SET_USER_VISIBLE_HINT</a> = 0</code></div>
+              <div><code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_SET_USER_VISIBLE_HINT">BEHAVIOR_SET_USER_VISIBLE_HINT</a> = 0</code></div>
               <p><strong>This field is deprecated.</strong>
                 <p>This behavior relies on the deprecated <code><a href="/reference/androidx/fragment/app/Fragment.html#setUserVisibleHint(boolean)">setUserVisibleHint</a></code> API.</p>
               </p>
@@ -290,7 +290,7 @@ The <code>R.layout.fragment_pager_list</code>resource containing each individual
             <td>
               <div><code><span><del><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager)">FragmentStatePagerAdapter</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/fragment/app/FragmentManager.html">FragmentManager</a>&nbsp;fm)</code></div>
               <p><strong>This method is deprecated.</strong>
-                <p>use <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager,int)">FragmentStatePagerAdapter</a></code> with <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a></code></p>
+                <p>use <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager,int)">FragmentStatePagerAdapter</a></code> with <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a></code></p>
               </p>
             </td>
           </tr>
@@ -496,10 +496,10 @@ The <code>R.layout.fragment_pager_list</code>resource containing each individual
     </div>
     <div class="list">
       <h2>Constants</h2>
-      <div class="api-item"><a name="getBEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()"></a><a name="setBEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()"></a><a name="getBEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT--"></a><a name="setBEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT--"></a>
+      <div class="api-item"><a name="getBEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()"></a><a name="setBEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()"></a><a name="getBEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT--"></a><a name="setBEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT--"></a><a name="BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()"></a><a name="behavior_resume_only_current_fragment"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</h3>
+            <h3 id="BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</h3>
           </div>
           <div id="metadata-info-block">
             <div id="version-metadata">
@@ -508,7 +508,7 @@ The <code>R.layout.fragment_pager_list</code>resource containing each individual
             </div>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">public&nbsp;static&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a> = 1</pre>
+        <pre class="api-signature no-pretty-print">public&nbsp;static&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a> = 1</pre>
         <aside class="caution"><strong>This field is deprecated.</strong><br>Deprecated in Java</aside>
         <p>Indicates that only the current fragment will be in the <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.State.html#RESUMED">RESUMED</a></code> state. All other Fragments are capped at <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.State.html#STARTED">STARTED</a></code>.</p>
         <div class="devsite-table-wrapper">
@@ -531,10 +531,10 @@ The <code>R.layout.fragment_pager_list</code>resource containing each individual
           </table>
         </div>
       </div>
-      <div class="api-item"><a name="getBEHAVIOR_SET_USER_VISIBLE_HINT()"></a><a name="setBEHAVIOR_SET_USER_VISIBLE_HINT()"></a><a name="getBEHAVIOR_SET_USER_VISIBLE_HINT--"></a><a name="setBEHAVIOR_SET_USER_VISIBLE_HINT--"></a>
+      <div class="api-item"><a name="getBEHAVIOR_SET_USER_VISIBLE_HINT()"></a><a name="setBEHAVIOR_SET_USER_VISIBLE_HINT()"></a><a name="getBEHAVIOR_SET_USER_VISIBLE_HINT--"></a><a name="setBEHAVIOR_SET_USER_VISIBLE_HINT--"></a><a name="BEHAVIOR_SET_USER_VISIBLE_HINT()"></a><a name="behavior_set_user_visible_hint"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="BEHAVIOR_SET_USER_VISIBLE_HINT()">BEHAVIOR_SET_USER_VISIBLE_HINT</h3>
+            <h3 id="BEHAVIOR_SET_USER_VISIBLE_HINT">BEHAVIOR_SET_USER_VISIBLE_HINT</h3>
           </div>
           <div id="metadata-info-block">
             <div id="version-metadata">
@@ -543,9 +543,9 @@ The <code>R.layout.fragment_pager_list</code>resource containing each individual
             </div>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">public&nbsp;static&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_SET_USER_VISIBLE_HINT()">BEHAVIOR_SET_USER_VISIBLE_HINT</a> = 0</pre>
+        <pre class="api-signature no-pretty-print">public&nbsp;static&nbsp;final&nbsp;int&nbsp;<a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_SET_USER_VISIBLE_HINT">BEHAVIOR_SET_USER_VISIBLE_HINT</a> = 0</pre>
         <aside class="caution"><strong>This field is deprecated.</strong><br>
-          <p>This behavior relies on the deprecated <code><a href="/reference/androidx/fragment/app/Fragment.html#setUserVisibleHint(boolean)">setUserVisibleHint</a></code> API. Use <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a></code> to switch to its replacement, <code><a href="/reference/androidx/fragment/app/FragmentTransaction.html#setMaxLifecycle(androidx.fragment.app.Fragment,androidx.lifecycle.Lifecycle.State)">setMaxLifecycle</a></code>.</p>
+          <p>This behavior relies on the deprecated <code><a href="/reference/androidx/fragment/app/Fragment.html#setUserVisibleHint(boolean)">setUserVisibleHint</a></code> API. Use <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a></code> to switch to its replacement, <code><a href="/reference/androidx/fragment/app/FragmentTransaction.html#setMaxLifecycle(androidx.fragment.app.Fragment,androidx.lifecycle.Lifecycle.State)">setMaxLifecycle</a></code>.</p>
         </aside>
         <p>Indicates that <code><a href="/reference/androidx/fragment/app/Fragment.html#setUserVisibleHint(boolean)">setUserVisibleHint</a></code> will be called when the current fragment changes.</p>
         <div class="devsite-table-wrapper">
@@ -585,9 +585,9 @@ The <code>R.layout.fragment_pager_list</code>resource containing each individual
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;<span><del><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager)">FragmentStatePagerAdapter</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/fragment/app/FragmentManager.html">FragmentManager</a>&nbsp;fm)</pre>
         <aside class="caution"><strong>This method is deprecated.</strong><br>
-          <p>use <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager,int)">FragmentStatePagerAdapter</a></code> with <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a></code></p>
+          <p>use <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager,int)">FragmentStatePagerAdapter</a></code> with <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a></code></p>
         </aside>
-        <p>Constructor for <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html">FragmentStatePagerAdapter</a></code> that sets the fragment manager for the adapter. This is the equivalent of calling <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager,int)">FragmentStatePagerAdapter</a></code> and passing in <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_SET_USER_VISIBLE_HINT()">BEHAVIOR_SET_USER_VISIBLE_HINT</a></code>. </p>
+        <p>Constructor for <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html">FragmentStatePagerAdapter</a></code> that sets the fragment manager for the adapter. This is the equivalent of calling <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager,int)">FragmentStatePagerAdapter</a></code> and passing in <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_SET_USER_VISIBLE_HINT">BEHAVIOR_SET_USER_VISIBLE_HINT</a></code>. </p>
         <p>Fragments will have <code><a href="/reference/androidx/fragment/app/Fragment.html#setUserVisibleHint(boolean)">setUserVisibleHint</a></code> called whenever the current Fragment changes.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -625,7 +625,7 @@ The <code>R.layout.fragment_pager_list</code>resource containing each individual
         </div>
         <pre class="api-signature no-pretty-print">public&nbsp;<span><del><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#FragmentStatePagerAdapter(androidx.fragment.app.FragmentManager,int)">FragmentStatePagerAdapter</a></del></span>(@<a href="https://developer.android.com/reference/androidx/annotation/NonNull.html">NonNull</a> <a href="/reference/androidx/fragment/app/FragmentManager.html">FragmentManager</a>&nbsp;fm,&nbsp;int&nbsp;behavior)</pre>
         <aside class="caution"><strong>This method is deprecated.</strong><br>Deprecated in Java</aside>
-        <p>Constructor for <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html">FragmentStatePagerAdapter</a></code>. If <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT()">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a></code> is passed in, then only the current Fragment is in the <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.State.html#RESUMED">RESUMED</a></code> state, while all other fragments are capped at <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.State.html#STARTED">STARTED</a></code>. If <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_SET_USER_VISIBLE_HINT()">BEHAVIOR_SET_USER_VISIBLE_HINT</a></code> is passed, all fragments are in the <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.State.html#RESUMED">RESUMED</a></code> state and there will be callbacks to <code><a href="/reference/androidx/fragment/app/Fragment.html#setUserVisibleHint(boolean)">setUserVisibleHint</a></code>.</p>
+        <p>Constructor for <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html">FragmentStatePagerAdapter</a></code>. If <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT">BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT</a></code> is passed in, then only the current Fragment is in the <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.State.html#RESUMED">RESUMED</a></code> state, while all other fragments are capped at <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.State.html#STARTED">STARTED</a></code>. If <code><a href="/reference/androidx/fragment/app/FragmentStatePagerAdapter.html#BEHAVIOR_SET_USER_VISIBLE_HINT">BEHAVIOR_SET_USER_VISIBLE_HINT</a></code> is passed, all fragments are in the <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.State.html#RESUMED">RESUMED</a></code> state and there will be callbacks to <code><a href="/reference/androidx/fragment/app/Fragment.html#setUserVisibleHint(boolean)">setUserVisibleHint</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>

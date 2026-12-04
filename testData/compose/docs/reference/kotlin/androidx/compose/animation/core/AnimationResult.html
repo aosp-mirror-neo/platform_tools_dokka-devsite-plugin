@@ -9,8 +9,8 @@
       <meta itemprop="name" content="AnimationResult">
       <meta itemprop="path" content="androidx.compose.animation.core">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="endReason()">
-      <meta itemprop="property" content="endState()">
+      <meta itemprop="property" content="endReason">
+      <meta itemprop="property" content="endState">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -40,13 +40,13 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>AnimationResult contains information about an animation at the end of the animation. <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState()">endState</a></code> captures the value/velocity/frame time, etc of the animation at its last frame. It can be useful for starting another animation to continue the velocity from the previously interrupted animation. <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endReason()">endReason</a></code> describes why the animation ended, it could be either of the following:</p>
+    <p>AnimationResult contains information about an animation at the end of the animation. <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState">endState</a></code> captures the value/velocity/frame time, etc of the animation at its last frame. It can be useful for starting another animation to continue the velocity from the previously interrupted animation. <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endReason">endReason</a></code> describes why the animation ended, it could be either of the following:</p>
     <ul>
       <li>
         <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#Finished">Finished</a></code>, when the animation finishes successfully without any interruption</p>
       </li>
       <li>
-        <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code> or     <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code> in any dimension, the animation will end with     <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
+        <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code> or     <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code> in any dimension, the animation will end with     <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
       </li>
     </ul>
     <pre class="prettyprint lang-kotlin">
@@ -161,7 +161,7 @@ suspend fun CoroutineScope.animateBouncingOffBounds(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html">AnimationEndReason</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endReason()">endReason</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endReason">endReason</a></code></div>
                 <p>The reason why the animation has ended.</p>
               </td>
               <td>
@@ -171,7 +171,7 @@ suspend fun CoroutineScope.animateBouncingOffBounds(
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationState.html">AnimationState</a>&lt;T,&nbsp;V&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState()">endState</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState">endState</a></code></div>
                 <p>The state of the animation in its last frame before it's canceled or reset.</p>
               </td>
               <td>
@@ -224,7 +224,7 @@ suspend fun CoroutineScope.animateBouncingOffBounds(
                         <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#Finished">Finished</a></code>, when the animation finishes successfully without any interruption</p>
                       </li>
                       <li>
-                        <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code> or     <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code> in any dimension, the animation will end with     <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
+                        <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code> or     <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code> in any dimension, the animation will end with     <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
                       </li>
                     </ul>
                   </td>
@@ -257,38 +257,38 @@ suspend fun CoroutineScope.animateBouncingOffBounds(
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getEndReason()"></a><a name="setEndReason()"></a><a name="getEndReason--"></a><a name="setEndReason--"></a>
+        <div class="api-item"><a name="getEndReason()"></a><a name="setEndReason()"></a><a name="getEndReason--"></a><a name="setEndReason--"></a><a name="endReason()"></a><a name="endreason"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="endReason()">endReason</h3>
+              <h3 id="endReason">endReason</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endReason()">endReason</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html">AnimationEndReason</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endReason">endReason</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html">AnimationEndReason</a></pre>
           <p>The reason why the animation has ended. Could be either of the following:</p>
           <ul>
             <li>
               <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#Finished">Finished</a></code>, when the animation finishes successfully without any interruption</p>
             </li>
             <li>
-              <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound()">lowerBound</a></code> or     <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound()">upperBound</a></code> in any dimension, the animation will end with     <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
+              <p><code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> If the animation reaches the either <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#lowerBound">lowerBound</a></code> or     <code><a href="/reference/kotlin/androidx/compose/animation/core/Animatable.html#upperBound">upperBound</a></code> in any dimension, the animation will end with     <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationEndReason.html#BoundReached">BoundReached</a></code> being the end reason.</p>
             </li>
           </ul>
         </div>
-        <div class="api-item"><a name="getEndState()"></a><a name="setEndState()"></a><a name="getEndState--"></a><a name="setEndState--"></a>
+        <div class="api-item"><a name="getEndState()"></a><a name="setEndState()"></a><a name="getEndState--"></a><a name="setEndState--"></a><a name="endState()"></a><a name="endstate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="endState()">endState</h3>
+              <h3 id="endState">endState</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState()">endState</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationState.html">AnimationState</a>&lt;T,&nbsp;V&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationResult.html#endState">endState</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationState.html">AnimationState</a>&lt;T,&nbsp;V&gt;</pre>
           <p>The state of the animation in its last frame before it's canceled or reset. This captures the animation value/velocity/frame time, etc at the point of interruption, or before the velocity is reset when the animation finishes successfully.</p>
         </div>
       </div>

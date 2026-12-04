@@ -16,33 +16,33 @@
       <meta itemprop="property" content="convert(androidx.compose.ui.graphics.colorspace.ColorSpace)">
       <meta itemprop="property" content="copy(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float)">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="alpha()">
-      <meta itemprop="property" content="blue()">
-      <meta itemprop="property" content="colorSpace()">
-      <meta itemprop="property" content="green()">
-      <meta itemprop="property" content="red()">
-      <meta itemprop="property" content="value()">
+      <meta itemprop="property" content="alpha">
+      <meta itemprop="property" content="blue">
+      <meta itemprop="property" content="colorSpace">
+      <meta itemprop="property" content="green">
+      <meta itemprop="property" content="red">
+      <meta itemprop="property" content="value">
       <meta itemprop="property" content="hsl(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.colorspace.Rgb)">
       <meta itemprop="property" content="hsv(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.colorspace.Rgb)">
-      <meta itemprop="property" content="Black()">
-      <meta itemprop="property" content="Blue()">
-      <meta itemprop="property" content="Cyan()">
-      <meta itemprop="property" content="DarkGray()">
-      <meta itemprop="property" content="Gray()">
-      <meta itemprop="property" content="Green()">
-      <meta itemprop="property" content="LightGray()">
-      <meta itemprop="property" content="Magenta()">
-      <meta itemprop="property" content="Red()">
-      <meta itemprop="property" content="Transparent()">
-      <meta itemprop="property" content="Unspecified()">
-      <meta itemprop="property" content="White()">
-      <meta itemprop="property" content="Yellow()">
+      <meta itemprop="property" content="Black">
+      <meta itemprop="property" content="Blue">
+      <meta itemprop="property" content="Cyan">
+      <meta itemprop="property" content="DarkGray">
+      <meta itemprop="property" content="Gray">
+      <meta itemprop="property" content="Green">
+      <meta itemprop="property" content="LightGray">
+      <meta itemprop="property" content="Magenta">
+      <meta itemprop="property" content="Red">
+      <meta itemprop="property" content="Transparent">
+      <meta itemprop="property" content="Unspecified">
+      <meta itemprop="property" content="White">
+      <meta itemprop="property" content="Yellow">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.Color).compositeOver(androidx.compose.ui.graphics.Color)">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.Color).luminance()">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.Color).takeOrElse(kotlin.Function0)">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.Color).toArgb()">
-      <meta itemprop="property" content="(androidx.compose.ui.graphics.Color).isSpecified()">
-      <meta itemprop="property" content="(androidx.compose.ui.graphics.Color).isUnspecified()">
+      <meta itemprop="property" content="(androidx.compose.ui.graphics.Color).isSpecified">
+      <meta itemprop="property" content="(androidx.compose.ui.graphics.Color).isUnspecified">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -72,7 +72,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>The <code>Color</code> class contains color information to be used while painting in <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html">Canvas</a></code>. <code>Color</code> supports <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code>s with 3 <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#componentCount()">components</a></code>, plus one for <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha()">alpha</a></code>.</p>
+    <p>The <code>Color</code> class contains color information to be used while painting in <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html">Canvas</a></code>. <code>Color</code> supports <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code>s with 3 <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#componentCount">components</a></code>, plus one for <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha">alpha</a></code>.</p>
     <h3>Creating</h3>
     <p><code>Color</code> can be created with one of these methods:</p>
     <pre class="prettyprint">// from 4 separate [Float] components. Alpha and ColorSpace are optional
@@ -86,10 +86,10 @@ val fromLongBlue = Color(0xFF0000FF)
 // from SRGB integer component values. Alpha is optional
 val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</pre>
     <h3>Representation</h3>
-    <p>A <code>Color</code> always defines a color using 4 components packed in a single 64 bit long value. One of these components is always alpha while the other three components depend on the color space's <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html">color model</a></code>. The most common color model is the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb()">RGB</a></code> model in which the components represent red, green, and blue values.</p>
-    <p><b>Component ranges:</b> the ranges defined in the tables below indicate the ranges that can be encoded in a color long. They do not represent the actual ranges as they may differ per color space. For instance, the RGB components of a color in the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#DisplayP3()">Display P3</a></code> color space use the <code>[0..1]</code> range. Please refer to the documentation of the various <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html">color spaces</a></code> to find their respective ranges.</p>
+    <p>A <code>Color</code> always defines a color using 4 components packed in a single 64 bit long value. One of these components is always alpha while the other three components depend on the color space's <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html">color model</a></code>. The most common color model is the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb">RGB</a></code> model in which the components represent red, green, and blue values.</p>
+    <p><b>Component ranges:</b> the ranges defined in the tables below indicate the ranges that can be encoded in a color long. They do not represent the actual ranges as they may differ per color space. For instance, the RGB components of a color in the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#DisplayP3">Display P3</a></code> color space use the <code>[0..1]</code> range. Please refer to the documentation of the various <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html">color spaces</a></code> to find their respective ranges.</p>
     <p><b>Alpha range:</b> while alpha is encoded in a color long using a 10 bit integer (thus using a range of <code>[0..1023]</code>), it is converted to and from <code>[0..1]</code> float values when decoding and encoding color longs.</p>
-    <p><b>sRGB color space:</b> for compatibility reasons and ease of use, <code>Color</code> encoded <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#Srgb()">sRGB</a></code> colors do not use the same encoding as other color longs.</p>
+    <p><b>sRGB color space:</b> for compatibility reasons and ease of use, <code>Color</code> encoded <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#Srgb">sRGB</a></code> colors do not use the same encoding as other color longs.</p>
     <pre class="prettyprint">| Component | Name        | Size    | Range                 |<br>|-----------|-------------|---------|-----------------------|<br>| [RGB][ColorSpace.Model.Rgb] color model                   |<br>| R         | Red         | 16 bits | `[-65504.0, 65504.0]` |<br>| G         | Green       | 16 bits | `[-65504.0, 65504.0]` |<br>| B         | Blue        | 16 bits | `[-65504.0, 65504.0]` |<br>| A         | Alpha       | 10 bits | `[0..1023]`           |<br>|           | Color space | 6 bits  | `[0..63]`             |<br>| [SRGB][ColorSpaces.Srgb] color space                      |<br>| A         | Alpha       | 8 bits  | `[0..255]`            |<br>| R         | Red         | 8 bits  | `[0..255]`            |<br>| G         | Green       | 8 bits  | `[0..255]`            |<br>| B         | Blue        | 8 bits  | `[0..255]`            |<br>| X         | Unused      | 32 bits | `[0]`                 |<br>| [XYZ][ColorSpace.Model.Xyz] color model                   |<br>| X         | X           | 16 bits | `[-65504.0, 65504.0]` |<br>| Y         | Y           | 16 bits | `[-65504.0, 65504.0]` |<br>| Z         | Z           | 16 bits | `[-65504.0, 65504.0]` |<br>| A         | Alpha       | 10 bits | `[0..1023]`           |<br>|           | Color space | 6 bits  | `[0..63]`             |<br>| [Lab][ColorSpace.Model.Lab] color model                   |<br>| L         | L           | 16 bits | `[-65504.0, 65504.0]` |<br>| a         | a           | 16 bits | `[-65504.0, 65504.0]` |<br>| b         | b           | 16 bits | `[-65504.0, 65504.0]` |<br>| A         | Alpha       | 10 bits | `[0..1023]`           |<br>|           | Color space | 6 bits  | `[0..63]`             |</pre>
     <p>The components in this table are listed in encoding order, which is why color longs in the RGB model are called RGBA colors (even if this doesn't quite hold for the special case of sRGB colors).</p>
     <p>The color encoding relies on half-precision float values (fp16). If you wish to know more about the limitations of half-precision float values, please refer to the documentation of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Float16.html">Float16</a></code> class.</p>
@@ -170,7 +170,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Black()">Black</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Black">Black</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -179,7 +179,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Blue()">Blue</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Blue">Blue</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -188,7 +188,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Cyan()">Cyan</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Cyan">Cyan</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -197,7 +197,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#DarkGray()">DarkGray</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#DarkGray">DarkGray</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -206,7 +206,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Gray()">Gray</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Gray">Gray</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -215,7 +215,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Green()">Green</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Green">Green</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -224,7 +224,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#LightGray()">LightGray</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#LightGray">LightGray</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -233,7 +233,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Magenta()">Magenta</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Magenta">Magenta</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -242,7 +242,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Red()">Red</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Red">Red</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -251,7 +251,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Transparent()">Transparent</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Transparent">Transparent</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -260,7 +260,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Unspecified</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Unspecified</a></code></div>
                 <p>Because Color is an inline class, this represents an unset value without having to box the Color.</p>
               </td>
               <td>
@@ -270,7 +270,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#White()">White</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#White">White</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -279,7 +279,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Yellow()">Yellow</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Yellow">Yellow</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -424,7 +424,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha()">alpha</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha">alpha</a></code></div>
                 <p>Returns the value of the alpha component in the range <code>[0..1]</code>.</p>
               </td>
               <td>
@@ -434,7 +434,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue()">blue</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue">blue</a></code></div>
                 <p>Returns the value of the blue component in the range defined by this color's color space (see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMinValue(kotlin.Int)">ColorSpace.getMinValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMaxValue(kotlin.Int)">ColorSpace.getMaxValue</a></code>).</p>
               </td>
               <td>
@@ -444,7 +444,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace()">colorSpace</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace">colorSpace</a></code></div>
                 <p>Returns this color's color space.</p>
               </td>
               <td>
@@ -454,7 +454,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green()">green</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green">green</a></code></div>
                 <p>Returns the value of the green component in the range defined by this color's color space (see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMinValue(kotlin.Int)">ColorSpace.getMinValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMaxValue(kotlin.Int)">ColorSpace.getMaxValue</a></code>).</p>
               </td>
               <td>
@@ -464,7 +464,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red()">red</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red">red</a></code></div>
                 <p>Returns the value of the red component in the range defined by this color's color space (see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMinValue(kotlin.Int)">ColorSpace.getMinValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMaxValue(kotlin.Int)">ColorSpace.getMaxValue</a></code>).</p>
               </td>
               <td>
@@ -474,7 +474,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-u-long/index.html">ULong</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#value()">value</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#value">value</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -522,7 +522,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
               <td><code>inline <a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).takeOrElse(kotlin.Function0)">takeOrElse</a>(block:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>)</code></div>
-                <p>If this color <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).isSpecified()">isSpecified</a></code> then this is returned, otherwise <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).takeOrElse(kotlin.Function0)">block</a></code> is executed and its result is returned.</p>
+                <p>If this color <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).isSpecified">isSpecified</a></code> then this is returned, otherwise <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).takeOrElse(kotlin.Function0)">block</a></code> is executed and its result is returned.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -559,8 +559,8 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).isSpecified()">isSpecified</a></code></div>
-                <p><code>false</code> when this is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Color.Unspecified</a></code>.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).isSpecified">isSpecified</a></code></div>
+                <p><code>false</code> when this is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Color.Unspecified</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -569,8 +569,8 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).isUnspecified()">isUnspecified</a></code></div>
-                <p><code>true</code> when this is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Color.Unspecified</a></code>.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).isUnspecified">isUnspecified</a></code></div>
+                <p><code>true</code> when this is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Color.Unspecified</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -706,162 +706,162 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getBlack()"></a><a name="setBlack()"></a><a name="getBlack--"></a><a name="setBlack--"></a>
+        <div class="api-item"><a name="getBlack()"></a><a name="setBlack()"></a><a name="getBlack--"></a><a name="setBlack--"></a><a name="Black()"></a><a name="black"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Black()">Black</h3>
+              <h3 id="Black">Black</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Black()">Black</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Black">Black</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getBlue()"></a><a name="setBlue()"></a><a name="getBlue--"></a><a name="setBlue--"></a>
+        <div class="api-item"><a name="getBlue()"></a><a name="setBlue()"></a><a name="getBlue--"></a><a name="setBlue--"></a><a name="Blue()"></a><a name="blue"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Blue()">Blue</h3>
+              <h3 id="Blue">Blue</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Blue()">Blue</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Blue">Blue</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getCyan()"></a><a name="setCyan()"></a><a name="getCyan--"></a><a name="setCyan--"></a>
+        <div class="api-item"><a name="getCyan()"></a><a name="setCyan()"></a><a name="getCyan--"></a><a name="setCyan--"></a><a name="Cyan()"></a><a name="cyan"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Cyan()">Cyan</h3>
+              <h3 id="Cyan">Cyan</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Cyan()">Cyan</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Cyan">Cyan</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getDarkGray()"></a><a name="setDarkGray()"></a><a name="getDarkGray--"></a><a name="setDarkGray--"></a>
+        <div class="api-item"><a name="getDarkGray()"></a><a name="setDarkGray()"></a><a name="getDarkGray--"></a><a name="setDarkGray--"></a><a name="DarkGray()"></a><a name="darkgray"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="DarkGray()">DarkGray</h3>
+              <h3 id="DarkGray">DarkGray</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#DarkGray()">DarkGray</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#DarkGray">DarkGray</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getGray()"></a><a name="setGray()"></a><a name="getGray--"></a><a name="setGray--"></a>
+        <div class="api-item"><a name="getGray()"></a><a name="setGray()"></a><a name="getGray--"></a><a name="setGray--"></a><a name="Gray()"></a><a name="gray"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Gray()">Gray</h3>
+              <h3 id="Gray">Gray</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Gray()">Gray</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Gray">Gray</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getGreen()"></a><a name="setGreen()"></a><a name="getGreen--"></a><a name="setGreen--"></a>
+        <div class="api-item"><a name="getGreen()"></a><a name="setGreen()"></a><a name="getGreen--"></a><a name="setGreen--"></a><a name="Green()"></a><a name="green"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Green()">Green</h3>
+              <h3 id="Green">Green</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Green()">Green</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Green">Green</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getLightGray()"></a><a name="setLightGray()"></a><a name="getLightGray--"></a><a name="setLightGray--"></a>
+        <div class="api-item"><a name="getLightGray()"></a><a name="setLightGray()"></a><a name="getLightGray--"></a><a name="setLightGray--"></a><a name="LightGray()"></a><a name="lightgray"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="LightGray()">LightGray</h3>
+              <h3 id="LightGray">LightGray</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#LightGray()">LightGray</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#LightGray">LightGray</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getMagenta()"></a><a name="setMagenta()"></a><a name="getMagenta--"></a><a name="setMagenta--"></a>
+        <div class="api-item"><a name="getMagenta()"></a><a name="setMagenta()"></a><a name="getMagenta--"></a><a name="setMagenta--"></a><a name="Magenta()"></a><a name="magenta"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Magenta()">Magenta</h3>
+              <h3 id="Magenta">Magenta</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Magenta()">Magenta</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Magenta">Magenta</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getRed()"></a><a name="setRed()"></a><a name="getRed--"></a><a name="setRed--"></a>
+        <div class="api-item"><a name="getRed()"></a><a name="setRed()"></a><a name="getRed--"></a><a name="setRed--"></a><a name="Red()"></a><a name="red"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Red()">Red</h3>
+              <h3 id="Red">Red</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Red()">Red</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Red">Red</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getTransparent()"></a><a name="setTransparent()"></a><a name="getTransparent--"></a><a name="setTransparent--"></a>
+        <div class="api-item"><a name="getTransparent()"></a><a name="setTransparent()"></a><a name="getTransparent--"></a><a name="setTransparent--"></a><a name="Transparent()"></a><a name="transparent"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Transparent()">Transparent</h3>
+              <h3 id="Transparent">Transparent</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Transparent()">Transparent</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Transparent">Transparent</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getUnspecified()"></a><a name="setUnspecified()"></a><a name="getUnspecified--"></a><a name="setUnspecified--"></a>
+        <div class="api-item"><a name="getUnspecified()"></a><a name="setUnspecified()"></a><a name="getUnspecified--"></a><a name="setUnspecified--"></a><a name="Unspecified()"></a><a name="unspecified"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Unspecified()">Unspecified</h3>
+              <h3 id="Unspecified">Unspecified</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Unspecified</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
-          <p>Because Color is an inline class, this represents an unset value without having to box the Color. It will be treated as <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Transparent()">Transparent</a></code> when drawn. A Color can compare with <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Unspecified</a></code> for equality or use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).isUnspecified()">isUnspecified</a></code> to check for the unset value or <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).isSpecified()">isSpecified</a></code> for any color that isn't <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Unspecified</a></code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Unspecified</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <p>Because Color is an inline class, this represents an unset value without having to box the Color. It will be treated as <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Transparent">Transparent</a></code> when drawn. A Color can compare with <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Unspecified</a></code> for equality or use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).isUnspecified">isUnspecified</a></code> to check for the unset value or <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).isSpecified">isSpecified</a></code> for any color that isn't <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Unspecified</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getWhite()"></a><a name="setWhite()"></a><a name="getWhite--"></a><a name="setWhite--"></a>
+        <div class="api-item"><a name="getWhite()"></a><a name="setWhite()"></a><a name="getWhite--"></a><a name="setWhite--"></a><a name="White()"></a><a name="white"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="White()">White</h3>
+              <h3 id="White">White</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#White()">White</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#White">White</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
-        <div class="api-item"><a name="getYellow()"></a><a name="setYellow()"></a><a name="getYellow--"></a><a name="setYellow--"></a>
+        <div class="api-item"><a name="getYellow()"></a><a name="setYellow()"></a><a name="getYellow--"></a><a name="setYellow--"></a><a name="Yellow()"></a><a name="yellow"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Yellow()">Yellow</h3>
+              <h3 id="Yellow">Yellow</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Yellow()">Yellow</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Yellow">Yellow</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
         </div>
       </div>
     </devsite-filter >
@@ -1013,7 +1013,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#copy(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float)">copy</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;alpha:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = this.alpha,<br>&nbsp;&nbsp;&nbsp;&nbsp;red:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = this.red,<br>&nbsp;&nbsp;&nbsp;&nbsp;green:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = this.green,<br>&nbsp;&nbsp;&nbsp;&nbsp;blue:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = this.blue<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
-          <p>Copies the existing color, changing only the provided values. The <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace()">ColorSpace</a></code> of the returned <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code> is the same as this <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace()">colorSpace</a></code>.</p>
+          <p>Copies the existing color, changing only the provided values. The <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace">ColorSpace</a></code> of the returned <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></code> is the same as this <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace">colorSpace</a></code>.</p>
         </div>
         <div class="api-item"><a name="toString--"></a><a name="tostring"></a>
           <div class="api-name-block">
@@ -1058,17 +1058,17 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getAlpha()"></a><a name="setAlpha()"></a><a name="getAlpha--"></a><a name="setAlpha--"></a>
+        <div class="api-item"><a name="getAlpha()"></a><a name="setAlpha()"></a><a name="getAlpha--"></a><a name="setAlpha--"></a><a name="alpha()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="alpha()">alpha</h3>
+              <h3 id="alpha">alpha</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha()">alpha</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha">alpha</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>Returns the value of the alpha component in the range <code>[0..1]</code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -1083,34 +1083,34 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
               </thead>
               <tbody class="list">
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red()">red</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red">red</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green()">green</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green">green</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue()">blue</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue">blue</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getBlue()"></a><a name="setBlue()"></a><a name="getBlue--"></a><a name="setBlue--"></a>
+        <div class="api-item"><a name="getBlue()"></a><a name="setBlue()"></a><a name="getBlue--"></a><a name="setBlue--"></a><a name="blue()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="blue()">blue</h3>
+              <h3 id="blue">blue</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue()">blue</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue">blue</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>Returns the value of the blue component in the range defined by this color's color space (see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMinValue(kotlin.Int)">ColorSpace.getMinValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMaxValue(kotlin.Int)">ColorSpace.getMaxValue</a></code>).</p>
-          <p>If this color's color model is not <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb()">RGB</a></code>, calling this is the third component of the ColorSpace.</p>
+          <p>If this color's color model is not <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb">RGB</a></code>, calling this is the third component of the ColorSpace.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1124,32 +1124,32 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
               </thead>
               <tbody class="list">
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha()">alpha</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha">alpha</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red()">red</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red">red</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green()">green</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green">green</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getColorSpace()"></a><a name="setColorSpace()"></a><a name="getColorSpace--"></a><a name="setColorSpace--"></a>
+        <div class="api-item"><a name="getColorSpace()"></a><a name="setColorSpace()"></a><a name="getColorSpace--"></a><a name="setColorSpace--"></a><a name="colorSpace()"></a><a name="colorspace"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="colorSpace()">colorSpace</h3>
+              <h3 id="colorSpace">colorSpace</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace()">colorSpace</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace">colorSpace</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
           <p>Returns this color's color space.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -1173,19 +1173,19 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getGreen()"></a><a name="setGreen()"></a><a name="getGreen--"></a><a name="setGreen--"></a>
+        <div class="api-item"><a name="getGreen()"></a><a name="setGreen()"></a><a name="getGreen--"></a><a name="setGreen--"></a><a name="green()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="green()">green</h3>
+              <h3 id="green">green</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green()">green</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green">green</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>Returns the value of the green component in the range defined by this color's color space (see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMinValue(kotlin.Int)">ColorSpace.getMinValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMaxValue(kotlin.Int)">ColorSpace.getMaxValue</a></code>).</p>
-          <p>If this color's color model is not <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb()">RGB</a></code>, calling this is the second component of the ColorSpace.</p>
+          <p>If this color's color model is not <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb">RGB</a></code>, calling this is the second component of the ColorSpace.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1199,34 +1199,34 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
               </thead>
               <tbody class="list">
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha()">alpha</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha">alpha</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red()">red</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red">red</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue()">blue</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue">blue</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getRed()"></a><a name="setRed()"></a><a name="getRed--"></a><a name="setRed--"></a>
+        <div class="api-item"><a name="getRed()"></a><a name="setRed()"></a><a name="getRed--"></a><a name="setRed--"></a><a name="red()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="red()">red</h3>
+              <h3 id="red">red</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red()">red</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#red">red</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>Returns the value of the red component in the range defined by this color's color space (see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMinValue(kotlin.Int)">ColorSpace.getMinValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html#getMaxValue(kotlin.Int)">ColorSpace.getMaxValue</a></code>).</p>
-          <p>If this color's color model is not <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb()">RGB</a></code>, calling this is the first component of the ColorSpace.</p>
+          <p>If this color's color model is not <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb">RGB</a></code>, calling this is the first component of the ColorSpace.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1240,32 +1240,32 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
               </thead>
               <tbody class="list">
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha()">alpha</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#alpha">alpha</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue()">blue</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#blue">blue</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green()">green</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#green">green</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a>
+        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a><a name="value()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="value()">value</h3>
+              <h3 id="value">value</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#value()">value</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-u-long/index.html">ULong</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#value">value</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-u-long/index.html">ULong</a></pre>
         </div>
       </div>
     </devsite-filter >
@@ -1286,7 +1286,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).compositeOver(androidx.compose.ui.graphics.Color)">compositeOver</a>(background:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
           <p>Composites <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">this</a></code> color on top of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).compositeOver(androidx.compose.ui.graphics.Color)">background</a></code> using the Porter-Duff 'source over' mode.</p>
           <p>Both <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">this</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).compositeOver(androidx.compose.ui.graphics.Color)">background</a></code> must not be pre-multiplied, and the resulting color will also not be pre-multiplied.</p>
-          <p>The <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code> of the result is always the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace()">ColorSpace</a></code> of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).compositeOver(androidx.compose.ui.graphics.Color)">background</a></code>.</p>
+          <p>The <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code> of the result is always the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#colorSpace">ColorSpace</a></code> of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).compositeOver(androidx.compose.ui.graphics.Color)">background</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1358,7 +1358,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
                 <tr>
                   <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-argument-exception/index.html">IllegalArgumentException</a></code></td>
                   <td>
-                    <p>If the this color's color space does not use the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb()">RGB</a></code> color model</p>
+                    <p>If the this color's color space does not use the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Rgb">RGB</a></code> color model</p>
                   </td>
                 </tr>
               </tbody>
@@ -1376,7 +1376,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             </div>
           </div>
           <pre class="api-signature no-pretty-print">inline&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).takeOrElse(kotlin.Function0)">takeOrElse</a>(block:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a></pre>
-          <p>If this color <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).isSpecified()">isSpecified</a></code> then this is returned, otherwise <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).takeOrElse(kotlin.Function0)">block</a></code> is executed and its result is returned.</p>
+          <p>If this color <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).isSpecified">isSpecified</a></code> then this is returned, otherwise <code><a href="/reference/kotlin/androidx/compose/ui/graphics/package-summary.html#(androidx.compose.ui.graphics.Color).takeOrElse(kotlin.Function0)">block</a></code> is executed and its result is returned.</p>
         </div>
         <div class="api-item"><a name="-androidx.compose.ui.graphics.Color-.toArgb--"></a><a name="toargb"></a>
           <div class="api-name-block">
@@ -1389,7 +1389,7 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@&lt;ERROR CLASS&gt;<br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).toArgb()">toArgb</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
-          <p>Converts this color to an ARGB color int. A color int is always in the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#Srgb()">sRGB</a></code> color space. This implies a color space conversion is applied if needed.</p>
+          <p>Converts this color to an ARGB color int. A color int is always in the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#Srgb">sRGB</a></code> color space. This implies a color space conversion is applied if needed.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1418,31 +1418,31 @@ val rgbaWhiteInt = Color(red = 0xFF, green = 0xFF, blue = 0xFF, alpha = 0xFF)</p
       <div class="list">
         <h2 data-title="platform-Common/All">Extension properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="(androidx.compose.ui.graphics.Color).getIsSpecified()"></a><a name="(androidx.compose.ui.graphics.Color).setIsSpecified()"></a><a name="-androidx.compose.ui.graphics.Color-.getIsSpecified--"></a><a name="-androidx.compose.ui.graphics.Color-.setIsSpecified--"></a>
+        <div class="api-item"><a name="(androidx.compose.ui.graphics.Color).getIsSpecified()"></a><a name="(androidx.compose.ui.graphics.Color).setIsSpecified()"></a><a name="-androidx.compose.ui.graphics.Color-.getIsSpecified--"></a><a name="-androidx.compose.ui.graphics.Color-.setIsSpecified--"></a><a name="(androidx.compose.ui.graphics.Color).isSpecified()"></a><a name="isspecified"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="(androidx.compose.ui.graphics.Color).isSpecified()">Color.isSpecified</h3>
+              <h3 id="(androidx.compose.ui.graphics.Color).isSpecified">Color.isSpecified</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).isSpecified()">isSpecified</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p><code>false</code> when this is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Color.Unspecified</a></code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).isSpecified">isSpecified</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <p><code>false</code> when this is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Color.Unspecified</a></code>.</p>
         </div>
-        <div class="api-item"><a name="(androidx.compose.ui.graphics.Color).getIsUnspecified()"></a><a name="(androidx.compose.ui.graphics.Color).setIsUnspecified()"></a><a name="-androidx.compose.ui.graphics.Color-.getIsUnspecified--"></a><a name="-androidx.compose.ui.graphics.Color-.setIsUnspecified--"></a>
+        <div class="api-item"><a name="(androidx.compose.ui.graphics.Color).getIsUnspecified()"></a><a name="(androidx.compose.ui.graphics.Color).setIsUnspecified()"></a><a name="-androidx.compose.ui.graphics.Color-.getIsUnspecified--"></a><a name="-androidx.compose.ui.graphics.Color-.setIsUnspecified--"></a><a name="(androidx.compose.ui.graphics.Color).isUnspecified()"></a><a name="isunspecified"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="(androidx.compose.ui.graphics.Color).isUnspecified()">Color.isUnspecified</h3>
+              <h3 id="(androidx.compose.ui.graphics.Color).isUnspecified">Color.isUnspecified</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).isUnspecified()">isUnspecified</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p><code>true</code> when this is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified()">Color.Unspecified</a></code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html">Color</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#(androidx.compose.ui.graphics.Color).isUnspecified">isUnspecified</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <p><code>true</code> when this is <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Color.html#Unspecified">Color.Unspecified</a></code>.</p>
         </div>
       </div>
     </devsite-filter >

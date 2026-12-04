@@ -45,7 +45,7 @@
     <p>Helper object for mapping a <code><a href="/reference/androidx/paging/PagedList.html">androidx.paging.PagedList</a></code> into a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html">RecyclerView.Adapter</a></code>.</p>
     <p>For simplicity, the <code><a href="/reference/androidx/paging/PagedListAdapter.html">PagedListAdapter</a></code> wrapper class can often be used instead of the differ directly. This diff class is exposed for complex cases, and where overriding an adapter base class to support paging isn't convenient.</p>
     <p>When consuming a <code><a href="https://developer.android.com/reference/androidx/lifecycle/LiveData.html">LiveData</a></code> of PagedList, you can observe updates and dispatch them directly to <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#submitList(androidx.paging.PagedList)">submitList</a></code>. The AsyncPagedListDiffer then can present this updating data set simply for an adapter. It listens to PagedList loading callbacks, and uses DiffUtil on a background thread to compute updates as new PagedLists are received.</p>
-    <p>It provides a simple list-like API with <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#getItem(kotlin.Int)">getItem</a></code> and <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#itemCount()">itemCount</a></code> for an adapter to acquire and present data objects.</p>
+    <p>It provides a simple list-like API with <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#getItem(kotlin.Int)">getItem</a></code> and <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#itemCount">itemCount</a></code> for an adapter to acquire and present data objects.</p>
     <p>A complete usage pattern with Room would look like this:</p>
     <pre class="prettyprint">@Dao<br>interface UserDao {<br>    @Query(&quot;SELECT * FROM user ORDER BY lastName ASC&quot;)<br>    public abstract DataSource.Factory&lt;Integer, User&gt; usersByLastName();<br>}<br><br>class MyViewModel extends ViewModel {<br>    public final LiveData&lt;PagedList&lt;User&gt;&gt; usersList;<br>    public MyViewModel(UserDao userDao) {<br>        usersList = new LivePagedListBuilder&lt;&gt;(<br>        userDao.usersByLastName(), /* page size */ 20).build();<br>    }<br>}<br><br>class MyActivity extends AppCompatActivity {<br>    @Override<br>    public void onCreate(Bundle savedState) {<br>        super.onCreate(savedState);<br>        MyViewModel viewModel = new ViewModelProvider(this).get(MyViewModel.class);<br>        RecyclerView recyclerView = findViewById(R.id.user_list);<br>        final UserAdapter adapter = new UserAdapter();<br>        viewModel.usersList.observe(this, pagedList -&gt; adapter.submitList(pagedList));<br>        recyclerView.setAdapter(adapter);<br>    }<br>}<br><br>class UserAdapter extends RecyclerView.Adapter&amp;lt;UserViewHolder&gt; {<br>    private final AsyncPagedListDiffer&amp;lt;User&gt; differ =<br>            new AsyncPagedListDiffer(this, DIFF_CALLBACK);<br>    @Override<br>    public int getItemCount() {<br>        return differ.getItemCount();<br>    }<br>    public void submitList(PagedList&amp;lt;User&gt; pagedList) {<br>        differ.submitList(pagedList);<br>    }<br>    @Override<br>    public void onBindViewHolder(UserViewHolder holder, int position) {<br>        User user = differ.getItem(position);<br>        if (user != null) {<br>            holder.bindTo(user);<br>        } else {<br>            // Null defines a placeholder item - AsyncPagedListDiffer will automatically<br>            // invalidate this row when the actual object is loaded from the database<br>            holder.clear();<br>        }<br>    }<br>    public static final DiffUtil.ItemCallback&amp;lt;User&gt; DIFF_CALLBACK =<br>            new DiffUtil.ItemCallback&amp;lt;User&gt;() {<br>        @Override<br>        public boolean areItemsTheSame(<br>            @NonNull User oldUser, @NonNull User newUser) {<br>            // User properties may have changed if reloaded from the DB, but ID is fixed<br>            return oldUser.getId() == newUser.getId();<br>        }<br>        @Override<br>        public boolean areContentsTheSame(@NonNull User oldUser, @NonNull User newUser) {<br>            // NOTE: if you use equals, your object must properly override Object#equals()<br>            // Incorrectly returning false here will result in too many animations.<br>            return oldUser.equals(newUser);<br>        }<br>    }<br>}</pre>
     <div class="devsite-table-wrapper">
@@ -380,7 +380,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList()">currentList</a></code></td>
+                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList">currentList</a></code></td>
                 <td></td>
               </tr>
               <tr>
@@ -436,7 +436,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList()">currentList</a></code></td>
+                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList">currentList</a></code></td>
                 <td></td>
               </tr>
               <tr>
@@ -550,7 +550,7 @@
               <tr>
                 <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-index-out-of-bounds-exception/index.html">IndexOutOfBoundsException</a></code></td>
                 <td>
-                  <p>if <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#itemCount()">itemCount</a></code> is 0.</p>
+                  <p>if <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#itemCount">itemCount</a></code> is 0.</p>
                 </td>
               </tr>
             </tbody>
@@ -635,7 +635,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList()">currentList</a></code></td>
+                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList">currentList</a></code></td>
                 <td></td>
               </tr>
               <tr>
@@ -691,7 +691,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList()">currentList</a></code></td>
+                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList">currentList</a></code></td>
                 <td></td>
               </tr>
               <tr>
@@ -747,7 +747,7 @@
             </thead>
             <tbody class="list">
               <tr>
-                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList()">currentList</a></code></td>
+                <td><code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList">currentList</a></code></td>
                 <td></td>
               </tr>
               <tr>
@@ -769,7 +769,7 @@
           <pre class="prettyprint">AsyncPagingDataDiffer&lt;T&gt;</pre>
         </aside>
         <p>Pass a new <code><a href="/reference/androidx/paging/PagedList.html">PagedList</a></code> to the differ.</p>
-        <p>If a PagedList is already present, a diff will be computed asynchronously on a background thread. When the diff is computed, it will be applied (dispatched to the <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ListUpdateCallback.html">ListUpdateCallback</a></code>), and the new PagedList will be swapped in as the <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList()">currentList</a></code>.</p>
+        <p>If a PagedList is already present, a diff will be computed asynchronously on a background thread. When the diff is computed, it will be applied (dispatched to the <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ListUpdateCallback.html">ListUpdateCallback</a></code>), and the new PagedList will be swapped in as the <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList">currentList</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -803,7 +803,7 @@
           <pre class="prettyprint">AsyncPagingDataDiffer&lt;T&gt;</pre>
         </aside>
         <p>Pass a new PagedList to the differ.</p>
-        <p>If a PagedList is already present, a diff will be computed asynchronously on a background thread. When the diff is computed, it will be applied (dispatched to the <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ListUpdateCallback.html">ListUpdateCallback</a></code>), and the new PagedList will be swapped in as the <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList()">current list</a></code>.</p>
+        <p>If a PagedList is already present, a diff will be computed asynchronously on a background thread. When the diff is computed, it will be applied (dispatched to the <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/ListUpdateCallback.html">ListUpdateCallback</a></code>), and the new PagedList will be swapped in as the <code><a href="/reference/androidx/paging/AsyncPagedListDiffer.html#currentList">current list</a></code>.</p>
         <p>The commit callback can be used to know when the PagedList is committed, but note that it may not be executed. If PagedList B is submitted immediately after PagedList A, and is committed directly, the callback associated with PagedList A will not be run.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">

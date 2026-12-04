@@ -12,7 +12,7 @@
       <meta itemprop="property" content="dispatchPostScroll(androidx.compose.ui.geometry.Offset,androidx.compose.ui.geometry.Offset,androidx.compose.ui.input.nestedscroll.NestedScrollSource)">
       <meta itemprop="property" content="dispatchPreFling(androidx.compose.ui.unit.Velocity)">
       <meta itemprop="property" content="dispatchPreScroll(androidx.compose.ui.geometry.Offset,androidx.compose.ui.input.nestedscroll.NestedScrollSource)">
-      <meta itemprop="property" content="coroutineScope()">
+      <meta itemprop="property" content="coroutineScope">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -173,7 +173,7 @@
             <tr>
               <td><code>CoroutineScope</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/nestedscroll/NestedScrollDispatcher.html#coroutineScope()">coroutineScope</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/nestedscroll/NestedScrollDispatcher.html#coroutineScope">coroutineScope</a></code></div>
                 <p>Get the outer coroutine scope to dispatch nested fling on.</p>
               </td>
               <td>
@@ -456,17 +456,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCoroutineScope()"></a><a name="setCoroutineScope()"></a><a name="getCoroutineScope--"></a><a name="setCoroutineScope--"></a>
+        <div class="api-item"><a name="getCoroutineScope()"></a><a name="setCoroutineScope()"></a><a name="getCoroutineScope--"></a><a name="setCoroutineScope--"></a><a name="coroutineScope()"></a><a name="coroutinescope"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="coroutineScope()">coroutineScope</h3>
+              <h3 id="coroutineScope">coroutineScope</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/nestedscroll/NestedScrollDispatcher.html#coroutineScope()">coroutineScope</a>:&nbsp;CoroutineScope</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/nestedscroll/NestedScrollDispatcher.html#coroutineScope">coroutineScope</a>:&nbsp;CoroutineScope</pre>
           <p>Get the outer coroutine scope to dispatch nested fling on.</p>
           <p>There might be situations when then component that is dispatching preFling or postFling to parent can be disposed together with its scope, so it's recommended to use launch nested fling dispatch using this scope to prevent abrupt scrolling user experience.</p>
           <p><b>Note:</b> this scope is retrieved from the parent nestedScroll participants, unless the node knows its parent (which is usually after first composition commits), this will throw <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-state-exception/index.html">IllegalStateException</a></code>.</p>

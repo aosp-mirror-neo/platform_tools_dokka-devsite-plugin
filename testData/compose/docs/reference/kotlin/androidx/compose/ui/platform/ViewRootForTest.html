@@ -9,10 +9,10 @@
       <meta itemprop="name" content="ViewRootForTest">
       <meta itemprop="path" content="androidx.compose.ui.platform">
       <meta itemprop="property" content="invalidateDescendants()">
-      <meta itemprop="property" content="hasPendingMeasureOrLayout()">
-      <meta itemprop="property" content="isLifecycleInResumedState()">
-      <meta itemprop="property" content="view()">
-      <meta itemprop="property" content="onViewCreatedCallback()">
+      <meta itemprop="property" content="hasPendingMeasureOrLayout">
+      <meta itemprop="property" content="isLifecycleInResumedState">
+      <meta itemprop="property" content="view">
+      <meta itemprop="property" content="onViewCreatedCallback">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -61,7 +61,7 @@
             <tr>
               <td><code>((<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html">ViewRootForTest</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</code></td>
               <td>
-                <div><code>@<a href="https://developer.android.com/reference/androidx/annotation/VisibleForTesting.html">VisibleForTesting</a><br><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#onViewCreatedCallback()">onViewCreatedCallback</a></code></div>
+                <div><code>@<a href="https://developer.android.com/reference/androidx/annotation/VisibleForTesting.html">VisibleForTesting</a><br><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#onViewCreatedCallback">onViewCreatedCallback</a></code></div>
                 <p>Called after an View implementing <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html">ViewRootForTest</a></code> is created.</p>
               </td>
               <td>
@@ -117,7 +117,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#hasPendingMeasureOrLayout()">hasPendingMeasureOrLayout</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#hasPendingMeasureOrLayout">hasPendingMeasureOrLayout</a></code></div>
                 <p>Whether the Owner has pending layout work.</p>
               </td>
               <td>
@@ -127,7 +127,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#isLifecycleInResumedState()">isLifecycleInResumedState</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#isLifecycleInResumedState">isLifecycleInResumedState</a></code></div>
                 <p>Returns true when the associated LifecycleOwner is in the resumed state</p>
               </td>
               <td>
@@ -137,7 +137,7 @@
             <tr>
               <td><code><a href="https://developer.android.com/reference/android/view/View.html">View</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#view()">view</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#view">view</a></code></div>
                 <p>The view backing this Owner.</p>
               </td>
               <td>
@@ -238,7 +238,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/RootForTest.html#density()">density</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/RootForTest.html#density">density</a></code></div>
                           <p>Current device density.</p>
                         </td>
                         <td>
@@ -248,7 +248,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsOwner.html">SemanticsOwner</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/RootForTest.html#semanticsOwner()">semanticsOwner</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/RootForTest.html#semanticsOwner">semanticsOwner</a></code></div>
                           <p>Semantics owner for this root.</p>
                         </td>
                         <td>
@@ -258,7 +258,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/text/input/TextInputService.html">TextInputService</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/RootForTest.html#textInputService()">textInputService</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/RootForTest.html#textInputService">textInputService</a></code></div>
                           <p><strong>This property is deprecated.</strong> Use PlatformTextInputModifierNode instead.</p>
                         </td>
                         <td>
@@ -278,17 +278,17 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public companion properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getOnViewCreatedCallback()"></a><a name="setOnViewCreatedCallback()"></a><a name="getOnViewCreatedCallback--"></a><a name="setOnViewCreatedCallback--"></a>
+        <div class="api-item"><a name="getOnViewCreatedCallback()"></a><a name="setOnViewCreatedCallback()"></a><a name="getOnViewCreatedCallback--"></a><a name="setOnViewCreatedCallback--"></a><a name="onViewCreatedCallback()"></a><a name="onviewcreatedcallback"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="onViewCreatedCallback()">onViewCreatedCallback</h3>
+              <h3 id="onViewCreatedCallback">onViewCreatedCallback</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">@<a href="https://developer.android.com/reference/androidx/annotation/VisibleForTesting.html">VisibleForTesting</a><br>var&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#onViewCreatedCallback()">onViewCreatedCallback</a>:&nbsp;((<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html">ViewRootForTest</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</pre>
+          <pre class="api-signature no-pretty-print">@<a href="https://developer.android.com/reference/androidx/annotation/VisibleForTesting.html">VisibleForTesting</a><br>var&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#onViewCreatedCallback">onViewCreatedCallback</a>:&nbsp;((<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html">ViewRootForTest</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</pre>
           <p>Called after an View implementing <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html">ViewRootForTest</a></code> is created. Used by AndroidComposeTestRule to keep track of all attached ComposeViews. Not to be set or used by any other component.</p>
         </div>
       </div>
@@ -316,43 +316,43 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getHasPendingMeasureOrLayout()"></a><a name="setHasPendingMeasureOrLayout()"></a><a name="getHasPendingMeasureOrLayout--"></a><a name="setHasPendingMeasureOrLayout--"></a>
+        <div class="api-item"><a name="getHasPendingMeasureOrLayout()"></a><a name="setHasPendingMeasureOrLayout()"></a><a name="getHasPendingMeasureOrLayout--"></a><a name="setHasPendingMeasureOrLayout--"></a><a name="hasPendingMeasureOrLayout()"></a><a name="haspendingmeasureorlayout"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="hasPendingMeasureOrLayout()">hasPendingMeasureOrLayout</h3>
+              <h3 id="hasPendingMeasureOrLayout">hasPendingMeasureOrLayout</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#hasPendingMeasureOrLayout()">hasPendingMeasureOrLayout</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#hasPendingMeasureOrLayout">hasPendingMeasureOrLayout</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Whether the Owner has pending layout work.</p>
         </div>
-        <div class="api-item"><a name="getIsLifecycleInResumedState()"></a><a name="setIsLifecycleInResumedState()"></a><a name="getIsLifecycleInResumedState--"></a><a name="setIsLifecycleInResumedState--"></a>
+        <div class="api-item"><a name="getIsLifecycleInResumedState()"></a><a name="setIsLifecycleInResumedState()"></a><a name="getIsLifecycleInResumedState--"></a><a name="setIsLifecycleInResumedState--"></a><a name="isLifecycleInResumedState()"></a><a name="islifecycleinresumedstate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isLifecycleInResumedState()">isLifecycleInResumedState</h3>
+              <h3 id="isLifecycleInResumedState">isLifecycleInResumedState</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#isLifecycleInResumedState()">isLifecycleInResumedState</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#isLifecycleInResumedState">isLifecycleInResumedState</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Returns true when the associated LifecycleOwner is in the resumed state</p>
         </div>
-        <div class="api-item"><a name="getView()"></a><a name="setView()"></a><a name="getView--"></a><a name="setView--"></a>
+        <div class="api-item"><a name="getView()"></a><a name="setView()"></a><a name="getView--"></a><a name="setView--"></a><a name="view()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="view()">view</h3>
+              <h3 id="view">view</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#view()">view</a>:&nbsp;<a href="https://developer.android.com/reference/android/view/View.html">View</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewRootForTest.html#view">view</a>:&nbsp;<a href="https://developer.android.com/reference/android/view/View.html">View</a></pre>
           <p>The view backing this Owner.</p>
         </div>
       </div>

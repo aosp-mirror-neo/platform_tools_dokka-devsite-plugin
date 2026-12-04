@@ -17,12 +17,12 @@
       <meta itemprop="property" content="resumeCompositionFrameClock()">
       <meta itemprop="property" content="runRecomposeAndApplyChanges()">
       <meta itemprop="property" content="runRecomposeConcurrentlyAndApplyChanges(kotlin.coroutines.CoroutineContext)">
-      <meta itemprop="property" content="changeCount()">
-      <meta itemprop="property" content="currentState()">
-      <meta itemprop="property" content="effectCoroutineContext()">
-      <meta itemprop="property" content="hasPendingWork()">
-      <meta itemprop="property" content="state()">
-      <meta itemprop="property" content="runningRecomposers()">
+      <meta itemprop="property" content="changeCount">
+      <meta itemprop="property" content="currentState">
+      <meta itemprop="property" content="effectCoroutineContext">
+      <meta itemprop="property" content="hasPendingWork">
+      <meta itemprop="property" content="state">
+      <meta itemprop="property" content="runningRecomposers">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -110,7 +110,7 @@
             <tr>
               <td><code>StateFlow</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runningRecomposers()">runningRecomposers</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runningRecomposers">runningRecomposers</a></code></div>
                 <p>An observable <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-set/index.html">Set</a></code> of <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposerInfo.html">RecomposerInfo</a></code>s for currently <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runRecomposeAndApplyChanges()">running</a></code> <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code>s.</p>
               </td>
               <td>
@@ -271,7 +271,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#changeCount()">changeCount</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#changeCount">changeCount</a></code></div>
                 <p>This is a running count of the number of times the recomposer awoke and applied changes to one or more composers.</p>
               </td>
               <td>
@@ -281,7 +281,7 @@
             <tr>
               <td><code>StateFlow</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#currentState()">currentState</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#currentState">currentState</a></code></div>
                 <p>The current <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html">State</a></code> of this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code>, available synchronously.</p>
               </td>
               <td>
@@ -291,8 +291,8 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#effectCoroutineContext()">effectCoroutineContext</a></code></div>
-                <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#effectCoroutineContext()">effectCoroutineContext</a></code> is derived from the parameter of the same name.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#effectCoroutineContext">effectCoroutineContext</a></code></div>
+                <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#effectCoroutineContext">effectCoroutineContext</a></code> is derived from the parameter of the same name.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -301,7 +301,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#hasPendingWork()">hasPendingWork</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#hasPendingWork">hasPendingWork</a></code></div>
                 <p><code>true</code> if this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> has any pending work scheduled, regardless of whether or not it is currently <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runRecomposeAndApplyChanges()">running</a></code>.</p>
               </td>
               <td>
@@ -311,7 +311,7 @@
             <tr>
               <td><code>Flow</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#state()">state</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#state">state</a></code></div>
                 <p><strong>This property is deprecated.</strong> Replaced by currentState as a StateFlow</p>
               </td>
               <td>
@@ -326,17 +326,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getRunningRecomposers()"></a><a name="setRunningRecomposers()"></a><a name="getRunningRecomposers--"></a><a name="setRunningRecomposers--"></a>
+        <div class="api-item"><a name="getRunningRecomposers()"></a><a name="setRunningRecomposers()"></a><a name="getRunningRecomposers--"></a><a name="setRunningRecomposers--"></a><a name="runningRecomposers()"></a><a name="runningrecomposers"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="runningRecomposers()">runningRecomposers</h3>
+              <h3 id="runningRecomposers">runningRecomposers</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runningRecomposers()">runningRecomposers</a>:&nbsp;StateFlow</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runningRecomposers">runningRecomposers</a>:&nbsp;StateFlow</pre>
           <p>An observable <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-set/index.html">Set</a></code> of <code><a href="/reference/kotlin/androidx/compose/runtime/RecomposerInfo.html">RecomposerInfo</a></code>s for currently <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runRecomposeAndApplyChanges()">running</a></code> <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code>s. Emitted sets are immutable.</p>
         </div>
       </div>
@@ -401,7 +401,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#cancel()">cancel</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Permanently shut down this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> for future use. <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#currentState()">currentState</a></code> will immediately reflect <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html#ShuttingDown">State.ShuttingDown</a></code> (or a lower state) before this call returns. All ongoing recompositions will stop, new composer invalidations with this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> at the root will no longer occur, and any <code><a href="/reference/kotlin/androidx/compose/runtime/LaunchedEffect.composable.html#LaunchedEffect(kotlin.coroutines.SuspendFunction1)">LaunchedEffect</a></code>s currently running in compositions managed by this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> will be cancelled. Any <code><a href="/reference/kotlin/androidx/compose/runtime/rememberCoroutineScope.composable.html#rememberCoroutineScope(kotlin.Function0)">rememberCoroutineScope</a></code> scopes from compositions managed by this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> will also be cancelled. See <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#join()">join</a></code> to await the completion of all of these outstanding tasks.</p>
+          <p>Permanently shut down this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> for future use. <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#currentState">currentState</a></code> will immediately reflect <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html#ShuttingDown">State.ShuttingDown</a></code> (or a lower state) before this call returns. All ongoing recompositions will stop, new composer invalidations with this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> at the root will no longer occur, and any <code><a href="/reference/kotlin/androidx/compose/runtime/LaunchedEffect.composable.html#LaunchedEffect(kotlin.coroutines.SuspendFunction1)">LaunchedEffect</a></code>s currently running in compositions managed by this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> will be cancelled. Any <code><a href="/reference/kotlin/androidx/compose/runtime/rememberCoroutineScope.composable.html#rememberCoroutineScope(kotlin.Function0)">rememberCoroutineScope</a></code> scopes from compositions managed by this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> will also be cancelled. See <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#join()">join</a></code> to await the completion of all of these outstanding tasks.</p>
         </div>
         <div class="api-item"><a name="close--"></a><a name="close"></a>
           <div class="api-name-block">
@@ -495,69 +495,69 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getChangeCount()"></a><a name="setChangeCount()"></a><a name="getChangeCount--"></a><a name="setChangeCount--"></a>
+        <div class="api-item"><a name="getChangeCount()"></a><a name="setChangeCount()"></a><a name="getChangeCount--"></a><a name="setChangeCount--"></a><a name="changeCount()"></a><a name="changecount"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="changeCount()">changeCount</h3>
+              <h3 id="changeCount">changeCount</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#changeCount()">changeCount</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#changeCount">changeCount</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
           <p>This is a running count of the number of times the recomposer awoke and applied changes to one or more composers. This count is unaffected if the composer awakes and recomposed but composition did not produce changes to apply.</p>
         </div>
-        <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a>
+        <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a><a name="currentState()"></a><a name="currentstate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="currentState()">currentState</h3>
+              <h3 id="currentState">currentState</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#currentState()">currentState</a>:&nbsp;StateFlow</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#currentState">currentState</a>:&nbsp;StateFlow</pre>
           <p>The current <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html">State</a></code> of this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code>, available synchronously.</p>
         </div>
-        <div class="api-item"><a name="getEffectCoroutineContext()"></a><a name="setEffectCoroutineContext()"></a><a name="getEffectCoroutineContext--"></a><a name="setEffectCoroutineContext--"></a>
+        <div class="api-item"><a name="getEffectCoroutineContext()"></a><a name="setEffectCoroutineContext()"></a><a name="getEffectCoroutineContext--"></a><a name="setEffectCoroutineContext--"></a><a name="effectCoroutineContext()"></a><a name="effectcoroutinecontext"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="effectCoroutineContext()">effectCoroutineContext</h3>
+              <h3 id="effectCoroutineContext">effectCoroutineContext</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#effectCoroutineContext()">effectCoroutineContext</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></pre>
-          <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#effectCoroutineContext()">effectCoroutineContext</a></code> is derived from the parameter of the same name.</p>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#effectCoroutineContext">effectCoroutineContext</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/index.html">CoroutineContext</a></pre>
+          <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#effectCoroutineContext">effectCoroutineContext</a></code> is derived from the parameter of the same name.</p>
         </div>
-        <div class="api-item"><a name="getHasPendingWork()"></a><a name="setHasPendingWork()"></a><a name="getHasPendingWork--"></a><a name="setHasPendingWork--"></a>
+        <div class="api-item"><a name="getHasPendingWork()"></a><a name="setHasPendingWork()"></a><a name="getHasPendingWork--"></a><a name="setHasPendingWork--"></a><a name="hasPendingWork()"></a><a name="haspendingwork"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="hasPendingWork()">hasPendingWork</h3>
+              <h3 id="hasPendingWork">hasPendingWork</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#hasPendingWork()">hasPendingWork</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#hasPendingWork">hasPendingWork</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p><code>true</code> if this <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> has any pending work scheduled, regardless of whether or not it is currently <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runRecomposeAndApplyChanges()">running</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getState()"></a><a name="setState()"></a><a name="getState--"></a><a name="setState--"></a>
+        <div class="api-item"><a name="getState()"></a><a name="setState()"></a><a name="getState--"></a><a name="setState--"></a><a name="state()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="state()">state</h3>
+              <h3 id="state">state</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#state()">state</a>:&nbsp;Flow</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#state">state</a>:&nbsp;Flow</pre>
           <aside class="caution"><strong>This property is deprecated.</strong><br>Replaced by currentState as a StateFlow, use this instead:
             <pre class="prettyprint">currentState</pre>
           </aside>

@@ -44,7 +44,7 @@
       <meta itemprop="property" content="(androidx.compose.ui.graphics.Canvas).withSave(kotlin.Function0)">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.Canvas).withSaveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint,kotlin.Function0)">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.Canvas).drawOutline(androidx.compose.ui.graphics.Outline,androidx.compose.ui.graphics.Paint)">
-      <meta itemprop="property" content="(androidx.compose.ui.graphics.Canvas).nativeCanvas()">
+      <meta itemprop="property" content="(androidx.compose.ui.graphics.Canvas).nativeCanvas">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -487,7 +487,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/NativeCanvas.html">NativeCanvas</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html">Canvas</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#(androidx.compose.ui.graphics.Canvas).nativeCanvas()">nativeCanvas</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html">Canvas</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#(androidx.compose.ui.graphics.Canvas).nativeCanvas">nativeCanvas</a></code></div>
                 <p>Return an instance of the native primitive that implements the Canvas interface</p>
               </td>
               <td>
@@ -529,7 +529,7 @@
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#clipRect(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.ClipOp)">clipRect</a>(rect:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Rect.html">Rect</a>,&nbsp;clipOp:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html">ClipOp</a> = ClipOp.Intersect):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Reduces the clip region to the intersection of the current clip and the given rectangle.</p>
-          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Difference()">ClipOp.Difference</a></code> to subtract the provided rectangle from the current clip.</p>
+          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Difference">ClipOp.Difference</a></code> to subtract the provided rectangle from the current clip.</p>
         </div>
         <div class="api-item"><a name="clipRect(kotlin.Float, kotlin.Float, kotlin.Float, kotlin.Float, androidx.compose.ui.graphics.ClipOp)"></a><a name="clipRect-kotlin.Float-kotlin.Float-kotlin.Float-kotlin.Float-androidx.compose.ui.graphics.ClipOp-"></a><a name="cliprect"></a>
           <div class="api-name-block">
@@ -543,7 +543,7 @@
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#clipRect(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.ClipOp)">clipRect</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;left:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;top:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;right:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;bottom:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;clipOp:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html">ClipOp</a> = ClipOp.Intersect<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Reduces the clip region to the intersection of the current clip and the given bounds.</p>
-          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Difference()">ClipOp.Difference</a></code> to subtract the provided rectangle from the current clip.</p>
+          <p>Use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Difference">ClipOp.Difference</a></code> to subtract the provided rectangle from the current clip.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -583,7 +583,7 @@
                 <tr>
                   <td><code>clipOp:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html">ClipOp</a> = ClipOp.Intersect</code></td>
                   <td>
-                    <p>Clipping operation to conduct on the given bounds, defaults to <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Intersect()">ClipOp.Intersect</a></code></p>
+                    <p>Clipping operation to conduct on the given bounds, defaults to <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ClipOp.html#Intersect">ClipOp.Intersect</a></code></p>
                   </td>
                 </tr>
               </tbody>
@@ -751,7 +751,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#drawCircle(androidx.compose.ui.geometry.Offset,kotlin.Float,androidx.compose.ui.graphics.Paint)">drawCircle</a>(center:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;radius:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Draws a circle centered at the point given by the first argument and that has the radius given by the second argument, with the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> given in the third argument. Whether the circle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>.</p>
+          <p>Draws a circle centered at the point given by the first argument and that has the radius given by the second argument, with the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code> given in the third argument. Whether the circle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>.</p>
         </div>
         <div class="api-item"><a name="drawImage(androidx.compose.ui.graphics.ImageBitmap, androidx.compose.ui.geometry.Offset, androidx.compose.ui.graphics.Paint)"></a><a name="drawImage-androidx.compose.ui.graphics.ImageBitmap-androidx.compose.ui.geometry.Offset-androidx.compose.ui.graphics.Paint-"></a><a name="drawimage"></a>
           <div class="api-name-block">
@@ -842,7 +842,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#drawLine(androidx.compose.ui.geometry.Offset,androidx.compose.ui.geometry.Offset,androidx.compose.ui.graphics.Paint)">drawLine</a>(p1:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;p2:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Draws a line between the given points using the given paint. The line is stroked, the value of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code> is ignored for this call.</p>
+          <p>Draws a line between the given points using the given paint. The line is stroked, the value of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code> is ignored for this call.</p>
           <p>The <code>p1</code> and <code>p2</code> arguments are interpreted as offsets from the origin.</p>
         </div>
         <div class="api-item"><a name="drawOval(androidx.compose.ui.geometry.Rect, androidx.compose.ui.graphics.Paint)"></a><a name="drawOval-androidx.compose.ui.geometry.Rect-androidx.compose.ui.graphics.Paint-"></a><a name="drawoval"></a>
@@ -856,7 +856,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#drawOval(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">drawOval</a>(rect:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Rect.html">Rect</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Draws an axis-aligned oval that fills the given axis-aligned rectangle with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the oval is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>.</p>
+          <p>Draws an axis-aligned oval that fills the given axis-aligned rectangle with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the oval is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>.</p>
         </div>
         <div class="api-item"><a name="drawOval(kotlin.Float, kotlin.Float, kotlin.Float, kotlin.Float, androidx.compose.ui.graphics.Paint)"></a><a name="drawOval-kotlin.Float-kotlin.Float-kotlin.Float-kotlin.Float-androidx.compose.ui.graphics.Paint-"></a><a name="drawoval"></a>
           <div class="api-name-block">
@@ -869,7 +869,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#drawOval(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.Paint)">drawOval</a>(left:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;top:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;right:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;bottom:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Draws an axis-aligned oval that fills the given bounds provided with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the rectangle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>.</p>
+          <p>Draws an axis-aligned oval that fills the given bounds provided with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the rectangle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -927,7 +927,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#drawPath(androidx.compose.ui.graphics.Path,androidx.compose.ui.graphics.Paint)">drawPath</a>(path:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html">Path</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Draws the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html">Path</a></code> with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether this shape is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>. If the path is filled, then subpaths within it are implicitly closed (see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html#close()">Path.close</a></code>).</p>
+          <p>Draws the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html">Path</a></code> with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether this shape is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>. If the path is filled, then subpaths within it are implicitly closed (see <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Path.html#close()">Path.close</a></code>).</p>
         </div>
         <div class="api-item"><a name="drawPoints(androidx.compose.ui.graphics.PointMode, kotlin.collections.List, androidx.compose.ui.graphics.Paint)"></a><a name="drawPoints-androidx.compose.ui.graphics.PointMode-kotlin.collections.List-androidx.compose.ui.graphics.Paint-"></a><a name="drawpoints"></a>
           <div class="api-name-block">
@@ -980,7 +980,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">open&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#drawRect(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">drawRect</a>(rect:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Rect.html">Rect</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Draws a rectangle with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the rectangle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>.</p>
+          <p>Draws a rectangle with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the rectangle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>.</p>
         </div>
         <div class="api-item"><a name="drawRect(kotlin.Float, kotlin.Float, kotlin.Float, kotlin.Float, androidx.compose.ui.graphics.Paint)"></a><a name="drawRect-kotlin.Float-kotlin.Float-kotlin.Float-kotlin.Float-androidx.compose.ui.graphics.Paint-"></a><a name="drawrect"></a>
           <div class="api-name-block">
@@ -993,7 +993,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#drawRect(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.Paint)">drawRect</a>(left:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;top:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;right:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;bottom:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Draws a rectangle with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the rectangle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>.</p>
+          <p>Draws a rectangle with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the rectangle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -1051,7 +1051,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#drawRoundRect(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float,androidx.compose.ui.graphics.Paint)">drawRoundRect</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;left:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;top:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;right:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;bottom:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;radiusX:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;radiusY:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a><br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Draws a rounded rectangle with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the rectangle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style()">Paint.style</a></code>.</p>
+          <p>Draws a rounded rectangle with the given <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a></code>. Whether the rectangle is filled or stroked (or both) is controlled by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#style">Paint.style</a></code>.</p>
         </div>
         <div class="api-item"><a name="drawVertices(androidx.compose.ui.graphics.Vertices, androidx.compose.ui.graphics.BlendMode, androidx.compose.ui.graphics.Paint)"></a><a name="drawVertices-androidx.compose.ui.graphics.Vertices-androidx.compose.ui.graphics.BlendMode-androidx.compose.ui.graphics.Paint-"></a><a name="drawvertices"></a>
           <div class="api-name-block">
@@ -1177,7 +1177,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">saveLayer</a>(bounds:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Rect.html">Rect</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Saves a copy of the current transform and clip on the save stack, and then creates a new group which subsequent calls will become a part of. When the save stack is later popped, the group will be flattened into a layer and have the given <code>paint</code>'s <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#colorFilter()">Paint.colorFilter</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#blendMode()">Paint.blendMode</a></code> applied.</p>
+          <p>Saves a copy of the current transform and clip on the save stack, and then creates a new group which subsequent calls will become a part of. When the save stack is later popped, the group will be flattened into a layer and have the given <code>paint</code>'s <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#colorFilter">Paint.colorFilter</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#blendMode">Paint.blendMode</a></code> applied.</p>
           <p>This lets you create composite effects, for example making a group of drawing commands semi-transparent. Without using <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">saveLayer</a></code>, each part of the group would be painted individually, so where they overlap would be darker than where they do not. By using <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">saveLayer</a></code> to group them together, they can be drawn with an opaque color at first, and then the entire group can be made transparent using the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">saveLayer</a></code>'s paint.</p>
           <p>Call <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#restore()">restore</a></code> to pop the save stack and apply the paint to the group.</p>
           <h2>Using saveLayer with clips</h2>
@@ -1193,7 +1193,7 @@
               <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#save()">save</a></code>, which saves the current state, but does not create a new layer     for subsequent commands.</p>
             </li>
             <li>
-              <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/BlendMode.html">BlendMode</a></code>, which discusses the use of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#blendMode()">Paint.blendMode</a></code> with     <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">saveLayer</a></code>.</p>
+              <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/BlendMode.html">BlendMode</a></code>, which discusses the use of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#blendMode">Paint.blendMode</a></code> with     <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">saveLayer</a></code>.</p>
             </li>
           </ul>
         </div>
@@ -1454,7 +1454,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">inline&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html">Canvas</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#(androidx.compose.ui.graphics.Canvas).withSaveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint,kotlin.Function0)">withSaveLayer</a>(bounds:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Rect.html">Rect</a>,&nbsp;paint:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html">Paint</a>,&nbsp;block:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Saves a copy of the current transform and clip on the save stack, and then creates a new group which subsequent calls will become a part of. When the lambda is executed and the save stack is popped, the group will be flattened into a layer and have the given <code>paint</code>'s <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#colorFilter()">Paint.colorFilter</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#blendMode()">Paint.blendMode</a></code> applied.</p>
+          <p>Saves a copy of the current transform and clip on the save stack, and then creates a new group which subsequent calls will become a part of. When the lambda is executed and the save stack is popped, the group will be flattened into a layer and have the given <code>paint</code>'s <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#colorFilter">Paint.colorFilter</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#blendMode">Paint.blendMode</a></code> applied.</p>
           <p>This lets you create composite effects, for example making a group of drawing commands semi-transparent. Without using <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">Canvas.saveLayer</a></code>, each part of the group would be painted individually, so where they overlap would be darker than where they do not. By using <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">Canvas.saveLayer</a></code> to group them together, they can be drawn with an opaque color at first, and then the entire group can be made transparent using the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">Canvas.saveLayer</a></code>'s paint.</p>
           <h2>Using saveLayer with clips</h2>
           <p>When a rectangular clip operation (from <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#clipRect(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.ClipOp)">Canvas.clipRect</a></code>) is not axis-aligned with the raster buffer, or when the clip operation is not rectalinear (e.g. because it is a rounded rectangle clip created by <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#clipPath(androidx.compose.ui.graphics.Path,androidx.compose.ui.graphics.ClipOp)">Canvas.clipPath</a></code>), the edge of the clip needs to be anti-aliased.</p>
@@ -1468,7 +1468,7 @@
               <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#save()">Canvas.save</a></code>, which saves the current state, but does not create a new layer     for subsequent commands.</p>
             </li>
             <li>
-              <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/BlendMode.html">BlendMode</a></code>, which discusses the use of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#blendMode()">Paint.blendMode</a></code> with     <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">saveLayer</a></code>.</p>
+              <p><code><a href="/reference/kotlin/androidx/compose/ui/graphics/BlendMode.html">BlendMode</a></code>, which discusses the use of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#blendMode">Paint.blendMode</a></code> with     <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#saveLayer(androidx.compose.ui.geometry.Rect,androidx.compose.ui.graphics.Paint)">saveLayer</a></code>.</p>
             </li>
           </ul>
         </div>
@@ -1518,10 +1518,10 @@
       <div class="list">
         <h2 data-title="platform-Common/All, platform-Android/JVM">Extension properties
           <!--platform-Common/All, platform-Android/JVM--></h2>
-        <div class="api-item"><a name="(androidx.compose.ui.graphics.Canvas).getNativeCanvas()"></a><a name="(androidx.compose.ui.graphics.Canvas).setNativeCanvas()"></a><a name="-androidx.compose.ui.graphics.Canvas-.getNativeCanvas--"></a><a name="-androidx.compose.ui.graphics.Canvas-.setNativeCanvas--"></a>
+        <div class="api-item"><a name="(androidx.compose.ui.graphics.Canvas).getNativeCanvas()"></a><a name="(androidx.compose.ui.graphics.Canvas).setNativeCanvas()"></a><a name="-androidx.compose.ui.graphics.Canvas-.getNativeCanvas--"></a><a name="-androidx.compose.ui.graphics.Canvas-.setNativeCanvas--"></a><a name="(androidx.compose.ui.graphics.Canvas).nativeCanvas()"></a><a name="nativecanvas"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="(androidx.compose.ui.graphics.Canvas).nativeCanvas()">Canvas.nativeCanvas</h3>
+              <h3 id="(androidx.compose.ui.graphics.Canvas).nativeCanvas">Canvas.nativeCanvas</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -1529,7 +1529,7 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html">Canvas</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#(androidx.compose.ui.graphics.Canvas).nativeCanvas()">nativeCanvas</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/NativeCanvas.html">NativeCanvas</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html">Canvas</a>.<a href="/reference/kotlin/androidx/compose/ui/graphics/Canvas.html#(androidx.compose.ui.graphics.Canvas).nativeCanvas">nativeCanvas</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/NativeCanvas.html">NativeCanvas</a></pre>
           <p>Return an instance of the native primitive that implements the Canvas interface</p>
         </div>
       </div>

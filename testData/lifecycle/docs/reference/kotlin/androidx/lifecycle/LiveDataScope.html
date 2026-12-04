@@ -10,7 +10,7 @@
       <meta itemprop="path" content="androidx.lifecycle">
       <meta itemprop="property" content="emit(kotlin.Any)">
       <meta itemprop="property" content="emitSource(androidx.lifecycle.LiveData)">
-      <meta itemprop="property" content="latestValue()">
+      <meta itemprop="property" content="latestValue">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -96,7 +96,7 @@
           <tr>
             <td><code>T?</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/LiveDataScope.html#latestValue()">latestValue</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/LiveDataScope.html#latestValue">latestValue</a></code></div>
               <p>References the current value of the <code><a href="/reference/kotlin/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
             </td>
           </tr>
@@ -215,15 +215,15 @@
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getLatestValue()"></a><a name="setLatestValue()"></a><a name="getLatestValue--"></a><a name="setLatestValue--"></a>
+      <div class="api-item"><a name="getLatestValue()"></a><a name="setLatestValue()"></a><a name="getLatestValue--"></a><a name="setLatestValue--"></a><a name="latestValue()"></a><a name="latestvalue"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="latestValue()">latestValue</h3>
+            <h3 id="latestValue">latestValue</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/LiveDataScope.html#latestValue()">latestValue</a>:&nbsp;T?</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/LiveDataScope.html#latestValue">latestValue</a>:&nbsp;T?</pre>
         <p>References the current value of the <code><a href="/reference/kotlin/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
-        <p>If the block never <code>emit</code>ed a value, <code><a href="/reference/kotlin/androidx/lifecycle/LiveDataScope.html#latestValue()">latestValue</a></code> will be <code>null</code>. You can use this value to check what was then latest value <code>emit</code>ed by your <code>block</code> before it got cancelled.</p>
+        <p>If the block never <code>emit</code>ed a value, <code><a href="/reference/kotlin/androidx/lifecycle/LiveDataScope.html#latestValue">latestValue</a></code> will be <code>null</code>. You can use this value to check what was then latest value <code>emit</code>ed by your <code>block</code> before it got cancelled.</p>
         <p>Note that if the block called <code><a href="/reference/kotlin/androidx/lifecycle/LiveDataScope.html#emitSource(androidx.lifecycle.LiveData)">emitSource</a></code>, then <code>latestValue</code> will be last value dispatched by the <code>source</code> <code><a href="/reference/kotlin/androidx/lifecycle/LiveData.html">LiveData</a></code>.</p>
       </div>
     </div>

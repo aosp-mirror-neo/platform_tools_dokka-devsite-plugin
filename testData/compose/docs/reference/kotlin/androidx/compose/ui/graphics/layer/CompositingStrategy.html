@@ -8,9 +8,9 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="CompositingStrategy">
       <meta itemprop="path" content="androidx.compose.ui.graphics.layer">
-      <meta itemprop="property" content="Auto()">
-      <meta itemprop="property" content="ModulateAlpha()">
-      <meta itemprop="property" content="Offscreen()">
+      <meta itemprop="property" content="Auto">
+      <meta itemprop="property" content="ModulateAlpha">
+      <meta itemprop="property" content="Offscreen">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -59,7 +59,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto()">Auto</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto">Auto</a></code></div>
                 <p>Rendering to an offscreen buffer will be determined automatically by the rest of the graphicsLayer parameters.</p>
               </td>
               <td>
@@ -69,7 +69,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#ModulateAlpha()">ModulateAlpha</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#ModulateAlpha">ModulateAlpha</a></code></div>
                 <p>Modulates alpha for each of the drawing instructions recorded within the graphicsLayer.</p>
               </td>
               <td>
@@ -79,7 +79,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Offscreen()">Offscreen</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Offscreen">Offscreen</a></code></div>
                 <p>Rendering of content will always be rendered into an offscreen buffer first then drawn to the destination regardless of the other parameters configured on the graphics layer.</p>
               </td>
               <td>
@@ -94,43 +94,43 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getAuto()"></a><a name="setAuto()"></a><a name="getAuto--"></a><a name="setAuto--"></a>
+        <div class="api-item"><a name="getAuto()"></a><a name="setAuto()"></a><a name="getAuto--"></a><a name="setAuto--"></a><a name="Auto()"></a><a name="auto"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Auto()">Auto</h3>
+              <h3 id="Auto">Auto</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto()">Auto</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto">Auto</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></pre>
           <p>Rendering to an offscreen buffer will be determined automatically by the rest of the graphicsLayer parameters. This is the default behavior. For example, whenever an alpha value less than 1.0f is provided on Modifier.graphicsLayer, a compositing layer is created automatically to first render the contents fully opaque, then draw this offscreen buffer to the destination with the corresponding alpha. This is necessary for correctness otherwise alpha applied to individual drawing instructions that overlap will have a different result than expected. Additionally usage of RenderEffect on the graphicsLayer will also render into an intermediate offscreen buffer before being drawn into the destination.</p>
         </div>
-        <div class="api-item"><a name="getModulateAlpha()"></a><a name="setModulateAlpha()"></a><a name="getModulateAlpha--"></a><a name="setModulateAlpha--"></a>
+        <div class="api-item"><a name="getModulateAlpha()"></a><a name="setModulateAlpha()"></a><a name="getModulateAlpha--"></a><a name="setModulateAlpha--"></a><a name="ModulateAlpha()"></a><a name="modulatealpha"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="ModulateAlpha()">ModulateAlpha</h3>
+              <h3 id="ModulateAlpha">ModulateAlpha</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#ModulateAlpha()">ModulateAlpha</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></pre>
-          <p>Modulates alpha for each of the drawing instructions recorded within the graphicsLayer. This avoids usage of an offscreen buffer for purposes of alpha rendering. <code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#ModulateAlpha()">ModulateAlpha</a></code> is more efficient than <code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto()">Auto</a></code> in performance in scenarios where an alpha value less than 1.0f is provided. Otherwise the performance is similar to that of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto()">Auto</a></code>. However, this can provide different results than <code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto()">Auto</a></code> if there is overlapping content within the layer and alpha is applied. This should only be used if the contents of the layer are known well in advance and are expected to not be overlapping.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#ModulateAlpha">ModulateAlpha</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></pre>
+          <p>Modulates alpha for each of the drawing instructions recorded within the graphicsLayer. This avoids usage of an offscreen buffer for purposes of alpha rendering. <code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#ModulateAlpha">ModulateAlpha</a></code> is more efficient than <code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto">Auto</a></code> in performance in scenarios where an alpha value less than 1.0f is provided. Otherwise the performance is similar to that of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto">Auto</a></code>. However, this can provide different results than <code><a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Auto">Auto</a></code> if there is overlapping content within the layer and alpha is applied. This should only be used if the contents of the layer are known well in advance and are expected to not be overlapping.</p>
         </div>
-        <div class="api-item"><a name="getOffscreen()"></a><a name="setOffscreen()"></a><a name="getOffscreen--"></a><a name="setOffscreen--"></a>
+        <div class="api-item"><a name="getOffscreen()"></a><a name="setOffscreen()"></a><a name="getOffscreen--"></a><a name="setOffscreen--"></a><a name="Offscreen()"></a><a name="offscreen"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Offscreen()">Offscreen</h3>
+              <h3 id="Offscreen">Offscreen</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Offscreen()">Offscreen</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html#Offscreen">Offscreen</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/layer/CompositingStrategy.html">CompositingStrategy</a></pre>
           <p>Rendering of content will always be rendered into an offscreen buffer first then drawn to the destination regardless of the other parameters configured on the graphics layer. This is useful for leveraging different blending algorithms for masking content. For example, the contents can be drawn into this graphics layer and masked out by drawing additional shapes with BlendMode.Clear</p>
         </div>
       </div>

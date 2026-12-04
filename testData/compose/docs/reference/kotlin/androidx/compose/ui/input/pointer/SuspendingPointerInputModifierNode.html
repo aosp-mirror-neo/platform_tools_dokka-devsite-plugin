@@ -9,7 +9,7 @@
       <meta itemprop="name" content="SuspendingPointerInputModifierNode">
       <meta itemprop="path" content="androidx.compose.ui.input.pointer">
       <meta itemprop="property" content="resetPointerInputHandler()">
-      <meta itemprop="property" content="pointerInputHandler()">
+      <meta itemprop="property" content="pointerInputHandler">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -86,7 +86,7 @@
             <tr>
               <td><code>suspend&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputScope.html">PointerInputScope</a>.() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputModifierNode.html#pointerInputHandler()">pointerInputHandler</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputModifierNode.html#pointerInputHandler">pointerInputHandler</a></code></div>
                 <p>Handler for pointer input events.</p>
               </td>
               <td>
@@ -207,7 +207,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html#node()">node</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html#node">node</a></code></div>
                           <p>A reference of the <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code> that holds this node's position in the node hierarchy.</p>
                         </td>
                         <td>
@@ -239,7 +239,7 @@
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputModifierNode.html#resetPointerInputHandler()">resetPointerInputHandler</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Resets the underlying coroutine used to run the handler for input pointer events. This should be called whenever a large change has been made that forces the gesture detection to be completely invalid.</p>
-          <p>For example, if <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputModifierNode.html#pointerInputHandler()">pointerInputHandler</a></code> has different modes for detecting a gesture (long press, double click, etc.), and by switching the modes, any currently-running gestures are no longer valid.</p>
+          <p>For example, if <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputModifierNode.html#pointerInputHandler">pointerInputHandler</a></code> has different modes for detecting a gesture (long press, double click, etc.), and by switching the modes, any currently-running gestures are no longer valid.</p>
         </div>
       </div>
     </devsite-filter >
@@ -247,17 +247,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getPointerInputHandler()"></a><a name="setPointerInputHandler()"></a><a name="getPointerInputHandler--"></a><a name="setPointerInputHandler--"></a>
+        <div class="api-item"><a name="getPointerInputHandler()"></a><a name="setPointerInputHandler()"></a><a name="getPointerInputHandler--"></a><a name="setPointerInputHandler--"></a><a name="pointerInputHandler()"></a><a name="pointerinputhandler"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="pointerInputHandler()">pointerInputHandler</h3>
+              <h3 id="pointerInputHandler">pointerInputHandler</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputModifierNode.html#pointerInputHandler()">pointerInputHandler</a>:&nbsp;suspend&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputScope.html">PointerInputScope</a>.() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
+          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputModifierNode.html#pointerInputHandler">pointerInputHandler</a>:&nbsp;suspend&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputScope.html">PointerInputScope</a>.() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Handler for pointer input events. When changed, any previously executing pointerInputHandler will be canceled.</p>
         </div>
       </div>

@@ -3348,7 +3348,7 @@ internal class ClasslikeDocumentableConverterTest(private val displayLanguage: L
             assertThat(hoistedField.name()).isEqualTo("hoistedField")
             javaOnly { assertThat(hoistedField.modifiers()).contains("static") }
             kotlinOnly { assertThat(hoistedField.modifiers()).contains("const") }
-            assertThat(hoistedField.urlSuffix()).isEqualTo("Container.html#hoistedField()")
+            assertThat(hoistedField.urlSuffix()).isEqualTo("Container.html#hoistedField")
         }
     }
 

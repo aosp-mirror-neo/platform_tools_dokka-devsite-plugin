@@ -741,7 +741,10 @@ internal abstract class ClasslikeDocumentableConverter(
 
     private val objectInstanceProperty: DProperty by lazy {
         DProperty(
-            dri = classlike.dri.copy(callable = Callable(name = "INSTANCE", params = emptyList())),
+            dri =
+                classlike.dri.copy(
+                    callable = Callable(name = "INSTANCE", params = emptyList(), isProperty = true)
+                ),
             name = "INSTANCE",
             documentation = emptyMap(),
             expectPresentInSet = classlike.expectPresentInSet,

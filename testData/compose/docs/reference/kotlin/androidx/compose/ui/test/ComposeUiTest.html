@@ -16,8 +16,8 @@
       <meta itemprop="property" content="unregisterIdlingResource(androidx.compose.ui.test.IdlingResource)">
       <meta itemprop="property" content="waitForIdle()">
       <meta itemprop="property" content="waitUntil(kotlin.String,kotlin.Long,kotlin.Function0)">
-      <meta itemprop="property" content="density()">
-      <meta itemprop="property" content="mainClock()">
+      <meta itemprop="property" content="density">
+      <meta itemprop="property" content="mainClock">
       <meta itemprop="property" content="(androidx.compose.ui.test.ComposeUiTest).waitUntilAtLeastOneExists(androidx.compose.ui.test.SemanticsMatcher,kotlin.Long)">
       <meta itemprop="property" content="(androidx.compose.ui.test.ComposeUiTest).waitUntilDoesNotExist(androidx.compose.ui.test.SemanticsMatcher,kotlin.Long)">
       <meta itemprop="property" content="(androidx.compose.ui.test.ComposeUiTest).waitUntilExactlyOneExists(androidx.compose.ui.test.SemanticsMatcher,kotlin.Long)">
@@ -69,7 +69,7 @@
               <tr>
                 <td><code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">AndroidComposeUiTest</a></code></td>
                 <td>
-                  <p>Variant of <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html">ComposeUiTest</a></code> for when you want to have access to the current <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity()">activity</a></code> of type <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">A</a></code>.</p>
+                  <p>Variant of <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html">ComposeUiTest</a></code> for when you want to have access to the current <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html#activity">activity</a></code> of type <code><a href="/reference/kotlin/androidx/compose/ui/test/AndroidComposeUiTest.html">A</a></code>.</p>
                 </td>
               </tr>
             </tbody>
@@ -79,7 +79,7 @@
 </devsite-expandable>    </div>
     <hr>
     <p>A test environment that allows you to test and control composables, either in isolation or in applications. Most of the functionality in this interface provides some form of test synchronization: the test will block until the app or composable is idle, to ensure the tests are deterministic.</p>
-    <p>For example, if you would perform a click on the center of the screen while a button is animating from left to right over the screen, without synchronization the test would sometimes click when the button is in the middle of the screen (button is clicked), and sometimes when the button is past the middle of the screen (button is not clicked). With synchronization, the app would not be idle until the animation is over, so the test will always click when the button is past the middle of the screen (and not click it). If you actually do want to click the button when it's in the middle of the animation, you can do so by controlling the <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock()">clock</a></code>. You'll have to disable <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">automatic advancing</a></code>, and manually advance the clock by the time necessary to position the button in the middle of the screen.</p>
+    <p>For example, if you would perform a click on the center of the screen while a button is animating from left to right over the screen, without synchronization the test would sometimes click when the button is in the middle of the screen (button is clicked), and sometimes when the button is past the middle of the screen (button is not clicked). With synchronization, the app would not be idle until the animation is over, so the test will always click when the button is past the middle of the screen (and not click it). If you actually do want to click the button when it's in the middle of the animation, you can do so by controlling the <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock">clock</a></code>. You'll have to disable <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">automatic advancing</a></code>, and manually advance the clock by the time necessary to position the button in the middle of the screen.</p>
     <p>To test a composable in isolation, use <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#setContent(kotlin.Function0)">setContent</a></code> to set the composable in a host. On Android, a host will mostly be an Activity. When using <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#runComposeUiTest(kotlin.coroutines.CoroutineContext,kotlin.Function1)">runComposeUiTest</a></code> or any of its platform specific friends, the host will be started for you automatically, unless otherwise specified. To test an application, use the platform specific variant of <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#runComposeUiTest(kotlin.coroutines.CoroutineContext,kotlin.Function1)">runComposeUiTest</a></code> that launches the app.</p>
     <p>An instance of <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html">ComposeUiTest</a></code> can be obtained through <code><a href="/reference/kotlin/androidx/compose/ui/test/package-summary.html#runComposeUiTest(kotlin.coroutines.CoroutineContext,kotlin.Function1)">runComposeUiTest</a></code> or any of its platform specific variants, the argument to which will have it as the receiver scope.</p>
     <h2>Summary</h2>
@@ -214,7 +214,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#density()">density</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#density">density</a></code></div>
                 <p>Current device screen's density.</p>
               </td>
               <td>
@@ -226,7 +226,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html">MainTestClock</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock()">mainClock</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock">mainClock</a></code></div>
                 <p>Clock that drives frames and recompositions in compose tests.</p>
               </td>
               <td>
@@ -381,7 +381,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#awaitIdle()">awaitIdle</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Suspends until compose is idle. If <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">auto advancement</a></code> is enabled on the <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock()">mainClock</a></code>, this method will actively advance the clock to process any pending composition, invalidation and animation. If auto advancement is not enabled, the clock will not be advanced actively which usually means that the Compose UI appears to be frozen. This is ideal for testing animations in a deterministic way. In either case, this method will wait for all <code><a href="/reference/kotlin/androidx/compose/ui/test/IdlingResource.html">IdlingResource</a></code>s to become idle.</p>
+          <p>Suspends until compose is idle. If <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">auto advancement</a></code> is enabled on the <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock">mainClock</a></code>, this method will actively advance the clock to process any pending composition, invalidation and animation. If auto advancement is not enabled, the clock will not be advanced actively which usually means that the Compose UI appears to be frozen. This is ideal for testing animations in a deterministic way. In either case, this method will wait for all <code><a href="/reference/kotlin/androidx/compose/ui/test/IdlingResource.html">IdlingResource</a></code>s to become idle.</p>
           <p>Note that some processes are driven by the host operating system and will therefore still execute when auto advancement is disabled. For example, on Android measure, layout and draw can still happen if the host view is invalidated by other parts of the View hierarchy.</p>
         </div>
         <div class="api-item"><a name="registerIdlingResource-androidx.compose.ui.test.IdlingResource-"></a><a name="registeridlingresource"></a>
@@ -489,7 +489,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#waitForIdle()">waitForIdle</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Waits for compose to be idle. If <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">auto advancement</a></code> is enabled on the <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock()">mainClock</a></code>, this method will actively advance the clock to process any pending composition, invalidation and animation. If auto advancement is not enabled, the clock will not be advanced actively which usually means that the Compose UI appears to be frozen. This is ideal for testing animations in a deterministic way. In either case, this method will wait for all <code><a href="/reference/kotlin/androidx/compose/ui/test/IdlingResource.html">IdlingResource</a></code>s to become idle.</p>
+          <p>Waits for compose to be idle. If <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">auto advancement</a></code> is enabled on the <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock">mainClock</a></code>, this method will actively advance the clock to process any pending composition, invalidation and animation. If auto advancement is not enabled, the clock will not be advanced actively which usually means that the Compose UI appears to be frozen. This is ideal for testing animations in a deterministic way. In either case, this method will wait for all <code><a href="/reference/kotlin/androidx/compose/ui/test/IdlingResource.html">IdlingResource</a></code>s to become idle.</p>
           <p>Note that some processes are driven by the host operating system and will therefore still execute when auto advancement is disabled. For example, on Android measure, layout and draw can still happen if the host view is invalidated by other parts of the View hierarchy.</p>
         </div>
         <div class="api-item"><a name="waitUntil(kotlin.String, kotlin.Long, kotlin.Function0)"></a><a name="waitUntil-kotlin.String-kotlin.Long-kotlin.Function0-"></a><a name="waituntil"></a>
@@ -505,7 +505,7 @@
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#waitUntil(kotlin.String,kotlin.Long,kotlin.Function0)">waitUntil</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;conditionDescription:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>? = null,<br>&nbsp;&nbsp;&nbsp;&nbsp;timeoutMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;condition:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Blocks until the given <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#waitUntil(kotlin.String,kotlin.Long,kotlin.Function0)">condition</a></code> is satisfied.</p>
-          <p>If <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">auto advancement</a></code> is enabled on the <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock()">mainClock</a></code>, this method will actively advance the clock to process any pending composition, invalidation and animation. If auto advancement is not enabled, the clock will not be advanced actively which usually means that the Compose UI appears to be frozen. This is ideal for testing animations in a deterministic way. In either case, this method will wait for all <code><a href="/reference/kotlin/androidx/compose/ui/test/IdlingResource.html">IdlingResource</a></code>s to become idle.</p>
+          <p>If <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">auto advancement</a></code> is enabled on the <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock">mainClock</a></code>, this method will actively advance the clock to process any pending composition, invalidation and animation. If auto advancement is not enabled, the clock will not be advanced actively which usually means that the Compose UI appears to be frozen. This is ideal for testing animations in a deterministic way. In either case, this method will wait for all <code><a href="/reference/kotlin/androidx/compose/ui/test/IdlingResource.html">IdlingResource</a></code>s to become idle.</p>
           <p>Note that some processes are driven by the host operating system and will therefore still execute when auto advancement is disabled. For example, on Android measure, layout and draw can still happen if the host view is invalidated by other parts of the View hierarchy.</p>
           <p>Compared to <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#advanceTimeUntil(kotlin.Long,kotlin.Function0)">MainTestClock.advanceTimeUntil</a></code>, <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#waitUntil(kotlin.String,kotlin.Long,kotlin.Function0)">waitUntil</a></code> sleeps after every iteration to give the host operating system the opportunity to do measure/layout/draw passes. This gives <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#waitUntil(kotlin.String,kotlin.Long,kotlin.Function0)">waitUntil</a></code> a better integration with the host, but it is less preferred from a performance viewpoint. Therefore, we recommend that you try using <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#advanceTimeUntil(kotlin.Long,kotlin.Function0)">MainTestClock.advanceTimeUntil</a></code> before resorting to <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#waitUntil(kotlin.String,kotlin.Long,kotlin.Function0)">waitUntil</a></code>.</p>
           <div class="devsite-table-wrapper">
@@ -529,7 +529,7 @@
                 <tr>
                   <td><code>timeoutMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
                   <td>
-                    <p>The time after which this method throws an exception if the given condition is not satisfied. This observes wall clock time, not <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock()">frame time</a></code>.</p>
+                    <p>The time after which this method throws an exception if the given condition is not satisfied. This observes wall clock time, not <code><a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock">frame time</a></code>.</p>
                   </td>
                 </tr>
                 <tr>
@@ -569,10 +569,10 @@
       <div class="list">
         <h2 data-title="platform-Common/All, platform-Android/JVM">Public properties
           <!--platform-Common/All, platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getDensity()"></a><a name="setDensity()"></a><a name="getDensity--"></a><a name="setDensity--"></a>
+        <div class="api-item"><a name="getDensity()"></a><a name="setDensity()"></a><a name="getDensity--"></a><a name="setDensity--"></a><a name="density()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="density()">density</h3>
+              <h3 id="density">density</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -580,13 +580,13 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#density()">density</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></pre>
-          <p>Current device screen's density. Note that it is technically possible for a Compose hierarchy to define a different density for a certain subtree. Try to use <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutInfo.html#density()">LayoutInfo.density</a></code> where possible, which can be obtained from <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html#layoutInfo()">SemanticsNode.layoutInfo</a></code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#density">density</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></pre>
+          <p>Current device screen's density. Note that it is technically possible for a Compose hierarchy to define a different density for a certain subtree. Try to use <code><a href="/reference/kotlin/androidx/compose/ui/layout/LayoutInfo.html#density">LayoutInfo.density</a></code> where possible, which can be obtained from <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html#layoutInfo">SemanticsNode.layoutInfo</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getMainClock()"></a><a name="setMainClock()"></a><a name="getMainClock--"></a><a name="setMainClock--"></a>
+        <div class="api-item"><a name="getMainClock()"></a><a name="setMainClock()"></a><a name="getMainClock--"></a><a name="setMainClock--"></a><a name="mainClock()"></a><a name="mainclock"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="mainClock()">mainClock</h3>
+              <h3 id="mainClock">mainClock</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -594,7 +594,7 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock()">mainClock</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html">MainTestClock</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/ComposeUiTest.html#mainClock">mainClock</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html">MainTestClock</a></pre>
           <p>Clock that drives frames and recompositions in compose tests.</p>
         </div>
       </div>

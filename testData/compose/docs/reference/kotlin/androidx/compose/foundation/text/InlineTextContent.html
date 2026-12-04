@@ -8,8 +8,8 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="InlineTextContent">
       <meta itemprop="path" content="androidx.compose.foundation.text">
-      <meta itemprop="property" content="children()">
-      <meta itemprop="property" content="placeholder()">
+      <meta itemprop="property" content="children">
+      <meta itemprop="property" content="placeholder">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -40,7 +40,7 @@
     </devsite-filter >
     <hr>
     <p>A data class that stores a composable to be inserted into the text layout.</p>
-    <p>Different from a regular composable, a <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></code> is also needed for text layout to reserve space. In this <code><a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#placeholder()">placeholder</a></code>, the size of the content and how it will be aligned within the text line is defined. When the children composable is measured, its size given in <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html#width()">Placeholder.width</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html#height()">Placeholder.height</a></code> will be converted into <code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html">androidx.compose.ui.unit.Constraints</a></code> and passed through <code><a href="/reference/kotlin/androidx/compose/ui/layout/Layout.composable.html#Layout(kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.layout.MeasurePolicy)">androidx.compose.ui.layout.Layout</a></code>.</p>
+    <p>Different from a regular composable, a <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></code> is also needed for text layout to reserve space. In this <code><a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#placeholder">placeholder</a></code>, the size of the content and how it will be aligned within the text line is defined. When the children composable is measured, its size given in <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html#width">Placeholder.width</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html#height">Placeholder.height</a></code> will be converted into <code><a href="/reference/kotlin/androidx/compose/ui/unit/Constraints.html">androidx.compose.ui.unit.Constraints</a></code> and passed through <code><a href="/reference/kotlin/androidx/compose/ui/layout/Layout.composable.html#Layout(kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.layout.MeasurePolicy)">androidx.compose.ui.layout.Layout</a></code>.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -151,7 +151,7 @@ BasicText(text = text, inlineContent = inlineContent)</pre>
             <tr>
               <td><code>@<a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a> (<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#children()">children</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#children">children</a></code></div>
                 <p>The composable to be inserted into the text layout.</p>
               </td>
               <td>
@@ -161,7 +161,7 @@ BasicText(text = text, inlineContent = inlineContent)</pre>
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#placeholder()">placeholder</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#placeholder">placeholder</a></code></div>
                 <p>The setting object that defines the size and vertical alignment of this composable in the text line.</p>
               </td>
               <td>
@@ -221,30 +221,30 @@ BasicText(text = text, inlineContent = inlineContent)</pre>
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getChildren()"></a><a name="setChildren()"></a><a name="getChildren--"></a><a name="setChildren--"></a>
+        <div class="api-item"><a name="getChildren()"></a><a name="setChildren()"></a><a name="getChildren--"></a><a name="setChildren--"></a><a name="children()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="children()">children</h3>
+              <h3 id="children">children</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#children()">children</a>:&nbsp;@<a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a> (<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#children">children</a>:&nbsp;@<a href="/reference/kotlin/androidx/compose/runtime/Composable.html">Composable</a> (<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a>) <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>The composable to be inserted into the text layout. The string parameter passed to it will the alternateText given to <code><a href="/reference/kotlin/androidx/compose/foundation/text/package-summary.html#(androidx.compose.ui.text.AnnotatedString.Builder).appendInlineContent(kotlin.String,kotlin.String)">appendInlineContent</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getPlaceholder()"></a><a name="setPlaceholder()"></a><a name="getPlaceholder--"></a><a name="setPlaceholder--"></a>
+        <div class="api-item"><a name="getPlaceholder()"></a><a name="setPlaceholder()"></a><a name="getPlaceholder--"></a><a name="setPlaceholder--"></a><a name="placeholder()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="placeholder()">placeholder</h3>
+              <h3 id="placeholder">placeholder</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#placeholder()">placeholder</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/text/InlineTextContent.html#placeholder">placeholder</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></pre>
           <p>The setting object that defines the size and vertical alignment of this composable in the text line. This is different from the measure of Layout</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">

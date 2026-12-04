@@ -12,14 +12,14 @@
       <meta itemprop="property" content="contains(androidx.compose.ui.text.TextRange)">
       <meta itemprop="property" content="intersects(androidx.compose.ui.text.TextRange)">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="collapsed()">
-      <meta itemprop="property" content="end()">
-      <meta itemprop="property" content="length()">
-      <meta itemprop="property" content="max()">
-      <meta itemprop="property" content="min()">
-      <meta itemprop="property" content="reversed()">
-      <meta itemprop="property" content="start()">
-      <meta itemprop="property" content="Zero()">
+      <meta itemprop="property" content="collapsed">
+      <meta itemprop="property" content="end">
+      <meta itemprop="property" content="length">
+      <meta itemprop="property" content="max">
+      <meta itemprop="property" content="min">
+      <meta itemprop="property" content="reversed">
+      <meta itemprop="property" content="start">
+      <meta itemprop="property" content="Zero">
       <meta itemprop="property" content="(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">
       <meta itemprop="language" content="KOTLIN">
     </div>
@@ -50,7 +50,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>An immutable text range class, represents a text range from <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">start</a></code> (inclusive) to <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">end</a></code> (exclusive). <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">end</a></code> can be smaller than <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">start</a></code> and in those cases <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#min()">min</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#max()">max</a></code> can be used in order to fetch the values.</p>
+    <p>An immutable text range class, represents a text range from <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">start</a></code> (inclusive) to <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">end</a></code> (exclusive). <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">end</a></code> can be smaller than <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">start</a></code> and in those cases <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#min">min</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#max">max</a></code> can be used in order to fetch the values.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -69,7 +69,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#Zero()">Zero</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#Zero">Zero</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -153,7 +153,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#collapsed()">collapsed</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#collapsed">collapsed</a></code></div>
                 <p>Returns true if the range is collapsed</p>
               </td>
               <td>
@@ -163,7 +163,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">end</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">end</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -172,7 +172,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#length()">length</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#length">length</a></code></div>
                 <p>Returns the length of the range.</p>
               </td>
               <td>
@@ -182,7 +182,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#max()">max</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#max">max</a></code></div>
                 <p>The maximum offset of the range.</p>
               </td>
               <td>
@@ -192,7 +192,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#min()">min</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#min">min</a></code></div>
                 <p>The minimum offset of the range.</p>
               </td>
               <td>
@@ -202,7 +202,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#reversed()">reversed</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#reversed">reversed</a></code></div>
                 <p>Returns true if the start offset is larger than the end offset.</p>
               </td>
               <td>
@@ -212,7 +212,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">start</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">start</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -240,7 +240,7 @@
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a>.<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">coerceIn</a>(minimumValue:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;maximumValue:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>)</code></div>
-                <p>Ensures that <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">TextRange.start</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">TextRange.end</a></code> values lies in the specified range <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">minimumValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">maximumValue</a></code>.</p>
+                <p>Ensures that <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">TextRange.start</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">TextRange.end</a></code> values lies in the specified range <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">minimumValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">maximumValue</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -254,17 +254,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public companion properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getZero()"></a><a name="setZero()"></a><a name="getZero--"></a><a name="setZero--"></a>
+        <div class="api-item"><a name="getZero()"></a><a name="setZero()"></a><a name="getZero--"></a><a name="setZero--"></a><a name="Zero()"></a><a name="zero"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Zero()">Zero</h3>
+              <h3 id="Zero">Zero</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#Zero()">Zero</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#Zero">Zero</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
         </div>
       </div>
     </devsite-filter >
@@ -329,94 +329,94 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCollapsed()"></a><a name="setCollapsed()"></a><a name="getCollapsed--"></a><a name="setCollapsed--"></a>
+        <div class="api-item"><a name="getCollapsed()"></a><a name="setCollapsed()"></a><a name="getCollapsed--"></a><a name="setCollapsed--"></a><a name="collapsed()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="collapsed()">collapsed</h3>
+              <h3 id="collapsed">collapsed</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#collapsed()">collapsed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#collapsed">collapsed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Returns true if the range is collapsed</p>
         </div>
-        <div class="api-item"><a name="getEnd()"></a><a name="setEnd()"></a><a name="getEnd--"></a><a name="setEnd--"></a>
+        <div class="api-item"><a name="getEnd()"></a><a name="setEnd()"></a><a name="getEnd--"></a><a name="setEnd--"></a><a name="end()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="end()">end</h3>
+              <h3 id="end">end</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">end</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">end</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         </div>
-        <div class="api-item"><a name="getLength()"></a><a name="setLength()"></a><a name="getLength--"></a><a name="setLength--"></a>
+        <div class="api-item"><a name="getLength()"></a><a name="setLength()"></a><a name="getLength--"></a><a name="setLength--"></a><a name="length()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="length()">length</h3>
+              <h3 id="length">length</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#length()">length</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#length">length</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>Returns the length of the range.</p>
         </div>
-        <div class="api-item"><a name="getMax()"></a><a name="setMax()"></a><a name="getMax--"></a><a name="setMax--"></a>
+        <div class="api-item"><a name="getMax()"></a><a name="setMax()"></a><a name="getMax--"></a><a name="setMax--"></a><a name="max()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="max()">max</h3>
+              <h3 id="max">max</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#max()">max</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#max">max</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>The maximum offset of the range.</p>
         </div>
-        <div class="api-item"><a name="getMin()"></a><a name="setMin()"></a><a name="getMin--"></a><a name="setMin--"></a>
+        <div class="api-item"><a name="getMin()"></a><a name="setMin()"></a><a name="getMin--"></a><a name="setMin--"></a><a name="min()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="min()">min</h3>
+              <h3 id="min">min</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#min()">min</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#min">min</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>The minimum offset of the range.</p>
         </div>
-        <div class="api-item"><a name="getReversed()"></a><a name="setReversed()"></a><a name="getReversed--"></a><a name="setReversed--"></a>
+        <div class="api-item"><a name="getReversed()"></a><a name="setReversed()"></a><a name="getReversed--"></a><a name="setReversed--"></a><a name="reversed()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="reversed()">reversed</h3>
+              <h3 id="reversed">reversed</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#reversed()">reversed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#reversed">reversed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Returns true if the start offset is larger than the end offset.</p>
         </div>
-        <div class="api-item"><a name="getStart()"></a><a name="setStart()"></a><a name="getStart--"></a><a name="setStart--"></a>
+        <div class="api-item"><a name="getStart()"></a><a name="setStart()"></a><a name="getStart--"></a><a name="setStart--"></a><a name="start()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="start()">start</h3>
+              <h3 id="start">start</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">start</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">start</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
         </div>
       </div>
     </devsite-filter >
@@ -435,7 +435,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a>.<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">coerceIn</a>(minimumValue:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,&nbsp;maximumValue:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html">TextRange</a></pre>
-          <p>Ensures that <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">TextRange.start</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">TextRange.end</a></code> values lies in the specified range <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">minimumValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">maximumValue</a></code>. For each <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">TextRange.start</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">TextRange.end</a></code> values:</p>
+          <p>Ensures that <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">TextRange.start</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">TextRange.end</a></code> values lies in the specified range <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">minimumValue</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">maximumValue</a></code>. For each <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">TextRange.start</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">TextRange.end</a></code> values:</p>
           <ul>
             <li>
               <p>if value is smaller than <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">minimumValue</a></code>, value is replaced by <code><a href="/reference/kotlin/androidx/compose/ui/text/package-summary.html#(androidx.compose.ui.text.TextRange).coerceIn(kotlin.Int,kotlin.Int)">minimumValue</a></code></p>
@@ -459,13 +459,13 @@
                 <tr>
                   <td><code>minimumValue:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                   <td>
-                    <p>the minimum value that <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">TextRange.start</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">TextRange.end</a></code> can be.</p>
+                    <p>the minimum value that <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">TextRange.start</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">TextRange.end</a></code> can be.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>maximumValue:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
                   <td>
-                    <p>the exclusive maximum value that <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start()">TextRange.start</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end()">TextRange.end</a></code> can be.</p>
+                    <p>the exclusive maximum value that <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#start">TextRange.start</a></code> or <code><a href="/reference/kotlin/androidx/compose/ui/text/TextRange.html#end">TextRange.end</a></code> can be.</p>
                   </td>
                 </tr>
               </tbody>

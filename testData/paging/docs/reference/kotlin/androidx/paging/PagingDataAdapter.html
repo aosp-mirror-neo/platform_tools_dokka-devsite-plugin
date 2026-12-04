@@ -26,9 +26,9 @@
       <meta itemprop="property" content="withLoadStateFooter(androidx.paging.LoadStateAdapter)">
       <meta itemprop="property" content="withLoadStateHeader(androidx.paging.LoadStateAdapter)">
       <meta itemprop="property" content="withLoadStateHeaderAndFooter(androidx.paging.LoadStateAdapter,androidx.paging.LoadStateAdapter)">
-      <meta itemprop="property" content="itemCount()">
-      <meta itemprop="property" content="loadStateFlow()">
-      <meta itemprop="property" content="onPagesUpdatedFlow()">
+      <meta itemprop="property" content="itemCount">
+      <meta itemprop="property" content="loadStateFlow">
+      <meta itemprop="property" content="onPagesUpdatedFlow">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -69,7 +69,7 @@
     <hr>
     <p><code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html">RecyclerView.Adapter</a></code> base class for presenting paged data from <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code>s in a <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.html">RecyclerView</a></code>.</p>
     <p>This class is a convenience wrapper around <code><a href="/reference/kotlin/androidx/paging/AsyncPagingDataDiffer.html">AsyncPagingDataDiffer</a></code> that implements common default behavior for item counting, and listening to update events.</p>
-    <p>To present a <code><a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a></code>, use <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/collect-latest.html">collectLatest</a></code> to observe <code><a href="/reference/kotlin/androidx/paging/Pager.html#flow()">Pager.flow</a></code> and call <code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a></code> whenever a new <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> is emitted.</p>
+    <p>To present a <code><a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a></code>, use <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/collect-latest.html">collectLatest</a></code> to observe <code><a href="/reference/kotlin/androidx/paging/Pager.html#flow">Pager.flow</a></code> and call <code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a></code> whenever a new <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> is emitted.</p>
     <p>If using RxJava and LiveData extensions on <code><a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a></code>, use the non-suspending overload of <code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a></code>, which accepts a <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code>.</p>
     <p><code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html">PagingDataAdapter</a></code> listens to internal <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> loading events as <code><a href="/reference/kotlin/androidx/paging/PagingSource.LoadResult.Page.html">pages</a></code> are loaded, and uses <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/DiffUtil.html">DiffUtil</a></code> on a background thread to compute fine grained updates as updated content in the form of new PagingData objects are received.</p>
     <p><em>State Restoration</em>: To be able to restore <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.html">RecyclerView</a></code> state (e.g. scroll position) after a configuration change / application recreate, <code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html">PagingDataAdapter</a></code> calls <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#setStateRestorationPolicy-androidx.recyclerview.widget.RecyclerView.Adapter.StateRestorationPolicy-">RecyclerView.Adapter.setStateRestorationPolicy</a></code> with <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.StateRestorationPolicy.html#PREVENT">RecyclerView.Adapter.StateRestorationPolicy.PREVENT</a></code> upon initialization and waits for the first page to load before allowing state restoration. Any other call to <code><a href="https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.Adapter.html#setStateRestorationPolicy-androidx.recyclerview.widget.RecyclerView.Adapter.StateRestorationPolicy-">RecyclerView.Adapter.setStateRestorationPolicy</a></code> by the application will disable this logic and will rely on the user set value.</p>
@@ -268,7 +268,7 @@ class UserAdapter : PagingDataAdapter&lt;User, UserViewHolder&gt;(USER_COMPARATO
             <td><code>T?</code></td>
             <td>
               <div><code>@<a href="https://developer.android.com/reference/androidx/annotation/MainThread.html">MainThread</a><br><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#getItem(kotlin.Int)">getItem</a>(position:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;0) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>)</code></div>
-              <p>Returns the presented item at the specified position, notifying Paging of the item access to trigger any loads necessary to fulfill <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#prefetchDistance()">prefetchDistance</a></code>.</p>
+              <p>Returns the presented item at the specified position, notifying Paging of the item access to trigger any loads necessary to fulfill <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#prefetchDistance">prefetchDistance</a></code>.</p>
             </td>
           </tr>
         </tbody>
@@ -289,20 +289,20 @@ class UserAdapter : PagingDataAdapter&lt;User, UserViewHolder&gt;(USER_COMPARATO
           <tr>
             <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#itemCount()">itemCount</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#itemCount">itemCount</a></code></div>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a>&gt;</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#loadStateFlow()">loadStateFlow</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#loadStateFlow">loadStateFlow</a></code></div>
               <p>A hot <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> of <code><a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a></code> that emits a snapshot whenever the loading state of the current <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> changes.</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>&gt;</code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#onPagesUpdatedFlow()">onPagesUpdatedFlow</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#onPagesUpdatedFlow">onPagesUpdatedFlow</a></code></div>
               <p>A hot <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> that emits after the pages presented to the UI are updated, even if the actual items presented don't change.</p>
             </td>
           </tr>
@@ -979,7 +979,7 @@ class MyActivity : AppCompatActivity() {
         <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a>(pagingData:&nbsp;<a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a>&lt;T&gt;):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
         <p>Present a <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> until it is invalidated by a call to <code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#refresh()">refresh</a></code> or <code><a href="/reference/kotlin/androidx/paging/PagingSource.html#invalidate()">PagingSource.invalidate</a></code>.</p>
         <p>This method is typically used when collecting from a <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> produced by <code><a href="/reference/kotlin/androidx/paging/Pager.html">Pager</a></code>. For RxJava or LiveData support, use the non-suspending overload of <code><a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#submitData(androidx.paging.PagingData)">submitData</a></code>, which accepts a <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code>.</p>
-        <p>Note: This method suspends while it is actively presenting page loads from a <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code>, until the <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> is invalidated. Although cancellation will propagate to this call automatically, collecting from a <code><a href="/reference/kotlin/androidx/paging/Pager.html#flow()">Pager.flow</a></code> with the intention of presenting the most up-to-date representation of your backing dataset should typically be done using <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/collect-latest.html">collectLatest</a></code>.</p>
+        <p>Note: This method suspends while it is actively presenting page loads from a <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code>, until the <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> is invalidated. Although cancellation will propagate to this call automatically, collecting from a <code><a href="/reference/kotlin/androidx/paging/Pager.html#flow">Pager.flow</a></code> with the intention of presenting the most up-to-date representation of your backing dataset should typically be done using <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/collect-latest.html">collectLatest</a></code>.</p>
         <pre class="prettyprint lang-kotlin">
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
@@ -1205,7 +1205,7 @@ class MyRxJava2Activity : AppCompatActivity() {
           </div>
         </div>
         <pre class="api-signature no-pretty-print">@<a href="https://developer.android.com/reference/androidx/annotation/MainThread.html">MainThread</a><br>protected&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#getItem(kotlin.Int)">getItem</a>(position:&nbsp;@<a href="https://developer.android.com/reference/androidx/annotation/IntRange.html">IntRange</a>(from&nbsp;=&nbsp;0) <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>):&nbsp;T?</pre>
-        <p>Returns the presented item at the specified position, notifying Paging of the item access to trigger any loads necessary to fulfill <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#prefetchDistance()">prefetchDistance</a></code>.</p>
+        <p>Returns the presented item at the specified position, notifying Paging of the item access to trigger any loads necessary to fulfill <code><a href="/reference/kotlin/androidx/paging/PagingConfig.html#prefetchDistance">prefetchDistance</a></code>.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
             <colgroup>
@@ -1252,31 +1252,31 @@ class MyRxJava2Activity : AppCompatActivity() {
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getItemCount()"></a><a name="setItemCount()"></a><a name="getItemCount--"></a><a name="setItemCount--"></a>
+      <div class="api-item"><a name="getItemCount()"></a><a name="setItemCount()"></a><a name="getItemCount--"></a><a name="setItemCount--"></a><a name="itemCount()"></a><a name="itemcount"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="itemCount()">itemCount</h3>
+            <h3 id="itemCount">itemCount</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#itemCount()">itemCount</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+        <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#itemCount">itemCount</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
       </div>
-      <div class="api-item"><a name="getLoadStateFlow()"></a><a name="setLoadStateFlow()"></a><a name="getLoadStateFlow--"></a><a name="setLoadStateFlow--"></a>
+      <div class="api-item"><a name="getLoadStateFlow()"></a><a name="setLoadStateFlow()"></a><a name="getLoadStateFlow--"></a><a name="setLoadStateFlow--"></a><a name="loadStateFlow()"></a><a name="loadstateflow"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="loadStateFlow()">loadStateFlow</h3>
+            <h3 id="loadStateFlow">loadStateFlow</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#loadStateFlow()">loadStateFlow</a>:&nbsp;<a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a>&gt;</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#loadStateFlow">loadStateFlow</a>:&nbsp;<a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a>&gt;</pre>
         <p>A hot <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> of <code><a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a></code> that emits a snapshot whenever the loading state of the current <code><a href="/reference/kotlin/androidx/paging/PagingData.html">PagingData</a></code> changes.</p>
         <p>This flow is conflated, so it buffers the last update to <code><a href="/reference/kotlin/androidx/paging/CombinedLoadStates.html">CombinedLoadStates</a></code> and immediately delivers the current load states on collection.</p>
       </div>
-      <div class="api-item"><a name="getOnPagesUpdatedFlow()"></a><a name="setOnPagesUpdatedFlow()"></a><a name="getOnPagesUpdatedFlow--"></a><a name="setOnPagesUpdatedFlow--"></a>
+      <div class="api-item"><a name="getOnPagesUpdatedFlow()"></a><a name="setOnPagesUpdatedFlow()"></a><a name="getOnPagesUpdatedFlow--"></a><a name="setOnPagesUpdatedFlow--"></a><a name="onPagesUpdatedFlow()"></a><a name="onpagesupdatedflow"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="onPagesUpdatedFlow()">onPagesUpdatedFlow</h3>
+            <h3 id="onPagesUpdatedFlow">onPagesUpdatedFlow</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#onPagesUpdatedFlow()">onPagesUpdatedFlow</a>:&nbsp;<a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>&gt;</pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/paging/PagingDataAdapter.html#onPagesUpdatedFlow">onPagesUpdatedFlow</a>:&nbsp;<a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>&gt;</pre>
         <p>A hot <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-flow/index.html">Flow</a></code> that emits after the pages presented to the UI are updated, even if the actual items presented don't change.</p>
         <p>An update is triggered from one of the following:</p>
         <ul>

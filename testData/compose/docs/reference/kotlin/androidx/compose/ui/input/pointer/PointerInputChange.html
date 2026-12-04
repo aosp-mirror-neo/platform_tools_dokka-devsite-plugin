@@ -15,19 +15,19 @@
       <meta itemprop="property" content="copy(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,kotlin.collections.List,androidx.compose.ui.geometry.Offset)">
       <meta itemprop="property" content="copy(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,kotlin.collections.List,androidx.compose.ui.geometry.Offset)">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="consumed()">
-      <meta itemprop="property" content="historical()">
-      <meta itemprop="property" content="id()">
-      <meta itemprop="property" content="isConsumed()">
-      <meta itemprop="property" content="position()">
-      <meta itemprop="property" content="pressed()">
-      <meta itemprop="property" content="pressure()">
-      <meta itemprop="property" content="previousPosition()">
-      <meta itemprop="property" content="previousPressed()">
-      <meta itemprop="property" content="previousUptimeMillis()">
-      <meta itemprop="property" content="scrollDelta()">
-      <meta itemprop="property" content="type()">
-      <meta itemprop="property" content="uptimeMillis()">
+      <meta itemprop="property" content="consumed">
+      <meta itemprop="property" content="historical">
+      <meta itemprop="property" content="id">
+      <meta itemprop="property" content="isConsumed">
+      <meta itemprop="property" content="position">
+      <meta itemprop="property" content="pressed">
+      <meta itemprop="property" content="pressure">
+      <meta itemprop="property" content="previousPosition">
+      <meta itemprop="property" content="previousPressed">
+      <meta itemprop="property" content="previousUptimeMillis">
+      <meta itemprop="property" content="scrollDelta">
+      <meta itemprop="property" content="type">
+      <meta itemprop="property" content="uptimeMillis">
       <meta itemprop="property" content="(androidx.compose.ui.input.pointer.PointerInputChange).anyChangeConsumed()">
       <meta itemprop="property" content="(androidx.compose.ui.input.pointer.PointerInputChange).changedToDown()">
       <meta itemprop="property" content="(androidx.compose.ui.input.pointer.PointerInputChange).changedToDownIgnoreConsumed()">
@@ -73,7 +73,7 @@
     </devsite-filter >
     <hr>
     <p>Describes a change that has occurred for a particular pointer, as well as how much of the change has been consumed (meaning, used by a node in the UI).</p>
-    <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> represents the position of the pointer relative to the element that this <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code> is being dispatched to.</p>
+    <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> represents the position of the pointer relative to the element that this <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code> is being dispatched to.</p>
     <p>Note 1: A <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a></code>'s <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEventType.html">PointerEventType</a></code> is the cause of an event and the associated <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>'s properties reflecting that. Most of those are exclusive, in other words, a Press/Release <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEventType.html">PointerEventType</a></code> will not cause a scrollDelta change and a Scroll <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEventType.html">PointerEventType</a></code> will not cause a pressed or previousPressed change. However, either a a Scroll or a Press/Release may contain a position change in its <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>s. (You can imagine one finger moving while another is lifted up.)</p>
     <p>Examples of <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEventType.html">PointerEventType</a></code> and the associated <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code> property changes:</p>
     <ul>
@@ -90,9 +90,9 @@
         <p>Scroll -> scroll delta will change (position may change) but press will not.</p>
       </li>
     </ul>
-    <p>Note 2: The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> values can be outside the actual bounds of the element itself meaning the numbers can be negative or larger than the element bounds.</p>
+    <p>Note 2: The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> values can be outside the actual bounds of the element itself meaning the numbers can be negative or larger than the element bounds.</p>
     <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#PointerInputChange(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">previousPosition</a></code> represents the position of the pointer offset to the current position of the pointer relative to the screen.</p>
-    <p>This means that <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#PointerInputChange(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">previousPosition</a></code> can always be used to understand how much a pointer has moved relative to an element, even if that element is moving along with the changes to the pointer.  For example, if a pointer touches a 1x1 pixel box in the middle, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> will report a position of (0, 0) when dispatched to it.  If the next event moves x position 5 pixels, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> will report (5, 0) and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#PointerInputChange(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">previousPosition</a></code> will report (0, 0). If the box moves all 5 pixels, and the next event represents the pointer moving along the x axis for 5 more pixels, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> will again report (5, 0) and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#PointerInputChange(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">previousPosition</a></code> will report (0, 0).</p>
+    <p>This means that <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#PointerInputChange(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">previousPosition</a></code> can always be used to understand how much a pointer has moved relative to an element, even if that element is moving along with the changes to the pointer.  For example, if a pointer touches a 1x1 pixel box in the middle, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> will report a position of (0, 0) when dispatched to it.  If the next event moves x position 5 pixels, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> will report (5, 0) and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#PointerInputChange(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">previousPosition</a></code> will report (0, 0). If the box moves all 5 pixels, and the next event represents the pointer moving along the x axis for 5 more pixels, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> will again report (5, 0) and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#PointerInputChange(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">previousPosition</a></code> will report (0, 0).</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -231,7 +231,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/ConsumedData.html">ConsumedData</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consumed()">consumed</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consumed">consumed</a></code></div>
                 <p><strong>This property is deprecated.</strong> use isConsumed and consume() pair of methods instead</p>
               </td>
               <td>
@@ -241,7 +241,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/HistoricalChange.html">HistoricalChange</a>&gt;</code></td>
               <td>
-                <div><code>@<a href="/reference/kotlin/androidx/compose/ui/ExperimentalComposeUiApi.html">ExperimentalComposeUiApi</a><br><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#historical()">historical</a></code></div>
+                <div><code>@<a href="/reference/kotlin/androidx/compose/ui/ExperimentalComposeUiApi.html">ExperimentalComposeUiApi</a><br><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#historical">historical</a></code></div>
                 <p>Optional high-frequency pointer moves in between the last two dispatched events.</p>
               </td>
               <td>
@@ -251,7 +251,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerId.html">PointerId</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#id()">id</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#id">id</a></code></div>
                 <p>The unique id of the pointer associated with this <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>.</p>
               </td>
               <td>
@@ -261,7 +261,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed()">isConsumed</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed">isConsumed</a></code></div>
                 <p>Indicates whether the change was consumed or not.</p>
               </td>
               <td>
@@ -271,7 +271,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code></div>
                 <p>The <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> of the current pointer event, relative to the containing element (values can be negative or larger than the element bounds).</p>
               </td>
               <td>
@@ -281,8 +281,8 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed()">pressed</a></code></div>
-                <p><code>true</code> if the pointer event is considered &quot;pressed.&quot; For example, finger touching the screen or a mouse button is pressed <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed()">pressed</a></code> would be <code>true</code>.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed">pressed</a></code></div>
+                <p><code>true</code> if the pointer event is considered &quot;pressed.&quot; For example, finger touching the screen or a mouse button is pressed <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed">pressed</a></code> would be <code>true</code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -291,7 +291,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressure()">pressure</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressure">pressure</a></code></div>
                 <p>The pressure of the of the pointer event</p>
               </td>
               <td>
@@ -301,8 +301,8 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition()">previousPosition</a></code></div>
-                <p>The <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> of the previous pointer event, offset to the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> and relative to the containing element.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition">previousPosition</a></code></div>
+                <p>The <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> of the previous pointer event, offset to the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> and relative to the containing element.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -311,8 +311,8 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed()">previousPressed</a></code></div>
-                <p><code>true</code> if the pointer event was considered &quot;pressed.&quot; For example , if a finger was touching the screen or a mouse button was pressed, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed()">previousPressed</a></code> would be <code>true</code>.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed">previousPressed</a></code></div>
+                <p><code>true</code> if the pointer event was considered &quot;pressed.&quot; For example , if a finger was touching the screen or a mouse button was pressed, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed">previousPressed</a></code> would be <code>true</code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -321,8 +321,8 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousUptimeMillis()">previousUptimeMillis</a></code></div>
-                <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis()">uptimeMillis</a></code> of the previous pointer event</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousUptimeMillis">previousUptimeMillis</a></code></div>
+                <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis">uptimeMillis</a></code> of the previous pointer event</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -331,7 +331,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#scrollDelta()">scrollDelta</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#scrollDelta">scrollDelta</a></code></div>
                 <p>The amount of scroll wheel movement in the horizontal and vertical directions.</p>
               </td>
               <td>
@@ -341,8 +341,8 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html">PointerType</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#type()">type</a></code></div>
-                <p>The device type that produced the event, such as <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Mouse()">mouse</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Touch()">touch</a></code>.git</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#type">type</a></code></div>
+                <p>The device type that produced the event, such as <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Mouse">mouse</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Touch">touch</a></code>.git</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -351,7 +351,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis()">uptimeMillis</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis">uptimeMillis</a></code></div>
                 <p>The time of the current pointer event, in milliseconds.</p>
               </td>
               <td>
@@ -590,7 +590,7 @@
                 <tr>
                   <td><code>pressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                   <td>
-                    <p><code>true</code> if the pointer event is considered &quot;pressed.&quot; For example, finger touching the screen or a mouse button is pressed <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed()">pressed</a></code> would be <code>true</code>.</p>
+                    <p><code>true</code> if the pointer event is considered &quot;pressed.&quot; For example, finger touching the screen or a mouse button is pressed <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed">pressed</a></code> would be <code>true</code>.</p>
                   </td>
                 </tr>
                 <tr>
@@ -602,31 +602,31 @@
                 <tr>
                   <td><code>previousUptimeMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
                   <td>
-                    <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis()">uptimeMillis</a></code> of the previous pointer event</p>
+                    <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis">uptimeMillis</a></code> of the previous pointer event</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>previousPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code></td>
                   <td>
-                    <p>The <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> of the previous pointer event, offset to the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> and relative to the containing element.</p>
+                    <p>The <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> of the previous pointer event, offset to the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> and relative to the containing element.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>previousPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                   <td>
-                    <p><code>true</code> if the pointer event was considered &quot;pressed.&quot; For example , if a finger was touching the screen or a mouse button was pressed, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed()">previousPressed</a></code> would be <code>true</code>.</p>
+                    <p><code>true</code> if the pointer event was considered &quot;pressed.&quot; For example , if a finger was touching the screen or a mouse button was pressed, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed">previousPressed</a></code> would be <code>true</code>.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>isInitiallyConsumed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                   <td>
-                    <p>whether the change was consumed from the start or not. This value can change over time as change is propagated through the pointer handlers. To query the actual status of the change use <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed()">isConsumed</a></code></p>
+                    <p>whether the change was consumed from the start or not. This value can change over time as change is propagated through the pointer handlers. To query the actual status of the change use <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed">isConsumed</a></code></p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>type:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html">PointerType</a> = PointerType.Touch</code></td>
                   <td>
-                    <p>The device type that produced the event, such as <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Mouse()">mouse</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Touch()">touch</a></code>.git</p>
+                    <p>The device type that produced the event, such as <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Mouse">mouse</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Touch">touch</a></code>.git</p>
                   </td>
                 </tr>
                 <tr>
@@ -671,7 +671,7 @@
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#copy(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">copy</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;id:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerId.html">PointerId</a> = this.id,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentTime:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = this.uptimeMillis,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.position,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = this.pressed,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousTime:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = this.previousUptimeMillis,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.previousPosition,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = this.previousPressed,<br>&nbsp;&nbsp;&nbsp;&nbsp;type:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html">PointerType</a> = this.type,<br>&nbsp;&nbsp;&nbsp;&nbsp;scrollDelta:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.scrollDelta<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></pre>
           <p>Make a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code></p>
-          <p><b>NOTE:</b> Due to the need of the inner contract of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>, this method performs a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>. Any <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consume()">consume</a></code> call between any of the copies will consume any other copy automatically. Therefore, copy with the new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed()">isConsumed</a></code> is not possible. Consider creating a new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code></p>
+          <p><b>NOTE:</b> Due to the need of the inner contract of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>, this method performs a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>. Any <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consume()">consume</a></code> call between any of the copies will consume any other copy automatically. Therefore, copy with the new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed">isConsumed</a></code> is not possible. Consider creating a new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code></p>
         </div>
         <div class="api-item"><a name="copy(androidx.compose.ui.input.pointer.PointerId, kotlin.Long, androidx.compose.ui.geometry.Offset, kotlin.Boolean, kotlin.Float, kotlin.Long, androidx.compose.ui.geometry.Offset, kotlin.Boolean, androidx.compose.ui.input.pointer.PointerType, androidx.compose.ui.geometry.Offset)"></a><a name="copy-androidx.compose.ui.input.pointer.PointerId-kotlin.Long-androidx.compose.ui.geometry.Offset-kotlin.Boolean-kotlin.Float-kotlin.Long-androidx.compose.ui.geometry.Offset-kotlin.Boolean-androidx.compose.ui.input.pointer.PointerType-androidx.compose.ui.geometry.Offset-"></a><a name="copy"></a>
           <div class="api-name-block">
@@ -685,7 +685,7 @@
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#copy(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,androidx.compose.ui.geometry.Offset)">copy</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;id:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerId.html">PointerId</a> = this.id,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentTime:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = this.uptimeMillis,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.position,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = this.pressed,<br>&nbsp;&nbsp;&nbsp;&nbsp;pressure:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = this.pressure,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousTime:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = this.previousUptimeMillis,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.previousPosition,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = this.previousPressed,<br>&nbsp;&nbsp;&nbsp;&nbsp;type:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html">PointerType</a> = this.type,<br>&nbsp;&nbsp;&nbsp;&nbsp;scrollDelta:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.scrollDelta<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></pre>
           <p>Make a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code></p>
-          <p><b>NOTE:</b> Due to the need of the inner contract of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>, this method performs a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>. Any <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consume()">consume</a></code> call between any of the copies will consume any other copy automatically. Therefore, copy with the new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed()">isConsumed</a></code> is not possible. Consider creating a new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>.</p>
+          <p><b>NOTE:</b> Due to the need of the inner contract of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>, this method performs a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>. Any <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consume()">consume</a></code> call between any of the copies will consume any other copy automatically. Therefore, copy with the new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed">isConsumed</a></code> is not possible. Consider creating a new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>.</p>
         </div>
         <div class="api-item"><a name="copy(androidx.compose.ui.input.pointer.PointerId, kotlin.Long, androidx.compose.ui.geometry.Offset, kotlin.Boolean, kotlin.Long, androidx.compose.ui.geometry.Offset, kotlin.Boolean, androidx.compose.ui.input.pointer.ConsumedData, androidx.compose.ui.input.pointer.PointerType, androidx.compose.ui.geometry.Offset)"></a><a name="copy-androidx.compose.ui.input.pointer.PointerId-kotlin.Long-androidx.compose.ui.geometry.Offset-kotlin.Boolean-kotlin.Long-androidx.compose.ui.geometry.Offset-kotlin.Boolean-androidx.compose.ui.input.pointer.ConsumedData-androidx.compose.ui.input.pointer.PointerType-androidx.compose.ui.geometry.Offset-"></a><a name="copy"></a>
           <div class="api-name-block">
@@ -714,7 +714,7 @@
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/ExperimentalComposeUiApi.html">ExperimentalComposeUiApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#copy(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,kotlin.collections.List,androidx.compose.ui.geometry.Offset)">copy</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;id:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerId.html">PointerId</a> = this.id,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentTime:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = this.uptimeMillis,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.position,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = this.pressed,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousTime:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = this.previousUptimeMillis,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.previousPosition,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = this.previousPressed,<br>&nbsp;&nbsp;&nbsp;&nbsp;type:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html">PointerType</a> = this.type,<br>&nbsp;&nbsp;&nbsp;&nbsp;historical:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/HistoricalChange.html">HistoricalChange</a>&gt;,<br>&nbsp;&nbsp;&nbsp;&nbsp;scrollDelta:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.scrollDelta<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></pre>
           <p>Make a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code></p>
-          <p><b>NOTE:</b> Due to the need of the inner contract of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>, this method performs a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>. Any <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consume()">consume</a></code> call between any of the copies will consume any other copy automatically. Therefore, copy with the new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed()">isConsumed</a></code> is not possible. Consider creating a new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>.</p>
+          <p><b>NOTE:</b> Due to the need of the inner contract of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>, this method performs a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>. Any <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consume()">consume</a></code> call between any of the copies will consume any other copy automatically. Therefore, copy with the new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed">isConsumed</a></code> is not possible. Consider creating a new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>.</p>
         </div>
         <div class="api-item"><a name="copy(androidx.compose.ui.input.pointer.PointerId, kotlin.Long, androidx.compose.ui.geometry.Offset, kotlin.Boolean, kotlin.Float, kotlin.Long, androidx.compose.ui.geometry.Offset, kotlin.Boolean, androidx.compose.ui.input.pointer.PointerType, kotlin.collections.List, androidx.compose.ui.geometry.Offset)"></a><a name="copy-androidx.compose.ui.input.pointer.PointerId-kotlin.Long-androidx.compose.ui.geometry.Offset-kotlin.Boolean-kotlin.Float-kotlin.Long-androidx.compose.ui.geometry.Offset-kotlin.Boolean-androidx.compose.ui.input.pointer.PointerType-kotlin.collections.List-androidx.compose.ui.geometry.Offset-"></a><a name="copy"></a>
           <div class="api-name-block">
@@ -728,7 +728,7 @@
           </div>
           <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/ExperimentalComposeUiApi.html">ExperimentalComposeUiApi</a><br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#copy(androidx.compose.ui.input.pointer.PointerId,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,kotlin.Float,kotlin.Long,androidx.compose.ui.geometry.Offset,kotlin.Boolean,androidx.compose.ui.input.pointer.PointerType,kotlin.collections.List,androidx.compose.ui.geometry.Offset)">copy</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;id:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerId.html">PointerId</a> = this.id,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentTime:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = this.uptimeMillis,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.position,<br>&nbsp;&nbsp;&nbsp;&nbsp;currentPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = this.pressed,<br>&nbsp;&nbsp;&nbsp;&nbsp;pressure:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = this.pressure,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousTime:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a> = this.previousUptimeMillis,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousPosition:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.previousPosition,<br>&nbsp;&nbsp;&nbsp;&nbsp;previousPressed:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = this.previousPressed,<br>&nbsp;&nbsp;&nbsp;&nbsp;type:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html">PointerType</a> = this.type,<br>&nbsp;&nbsp;&nbsp;&nbsp;historical:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/HistoricalChange.html">HistoricalChange</a>&gt; = this.historical,<br>&nbsp;&nbsp;&nbsp;&nbsp;scrollDelta:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a> = this.scrollDelta<br>):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></pre>
           <p>Make a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code></p>
-          <p><b>NOTE:</b> Due to the need of the inner contract of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>, this method performs a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>. Any <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consume()">consume</a></code> call between any of the copies will consume any other copy automatically. Therefore, copy with the new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed()">isConsumed</a></code> is not possible. Consider creating a new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>.</p>
+          <p><b>NOTE:</b> Due to the need of the inner contract of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>, this method performs a shallow copy of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>. Any <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consume()">consume</a></code> call between any of the copies will consume any other copy automatically. Therefore, copy with the new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed">isConsumed</a></code> is not possible. Consider creating a new <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>.</p>
         </div>
         <div class="api-item"><a name="toString--"></a><a name="tostring"></a>
           <div class="api-name-block">
@@ -748,173 +748,173 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getConsumed()"></a><a name="setConsumed()"></a><a name="getConsumed--"></a><a name="setConsumed--"></a>
+        <div class="api-item"><a name="getConsumed()"></a><a name="setConsumed()"></a><a name="getConsumed--"></a><a name="setConsumed--"></a><a name="consumed()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="consumed()">consumed</h3>
+              <h3 id="consumed">consumed</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consumed()">consumed</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/ConsumedData.html">ConsumedData</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#consumed">consumed</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/ConsumedData.html">ConsumedData</a></pre>
           <aside class="caution"><strong>This property is deprecated.</strong><br>use isConsumed and consume() pair of methods instead</aside>
         </div>
-        <div class="api-item"><a name="getHistorical()"></a><a name="setHistorical()"></a><a name="getHistorical--"></a><a name="setHistorical--"></a>
+        <div class="api-item"><a name="getHistorical()"></a><a name="setHistorical()"></a><a name="getHistorical--"></a><a name="setHistorical--"></a><a name="historical()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="historical()">historical</h3>
+              <h3 id="historical">historical</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/ExperimentalComposeUiApi.html">ExperimentalComposeUiApi</a><br>val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#historical()">historical</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/HistoricalChange.html">HistoricalChange</a>&gt;</pre>
+          <pre class="api-signature no-pretty-print">@<a href="/reference/kotlin/androidx/compose/ui/ExperimentalComposeUiApi.html">ExperimentalComposeUiApi</a><br>val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#historical">historical</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/HistoricalChange.html">HistoricalChange</a>&gt;</pre>
           <p>Optional high-frequency pointer moves in between the last two dispatched events. Can be used for extra accuracy when touchscreen rate exceeds framerate.</p>
         </div>
-        <div class="api-item"><a name="getId()"></a><a name="setId()"></a><a name="getId--"></a><a name="setId--"></a>
+        <div class="api-item"><a name="getId()"></a><a name="setId()"></a><a name="getId--"></a><a name="setId--"></a><a name="id()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="id()">id</h3>
+              <h3 id="id">id</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#id()">id</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerId.html">PointerId</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#id">id</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerId.html">PointerId</a></pre>
           <p>The unique id of the pointer associated with this <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getIsConsumed()"></a><a name="setIsConsumed()"></a><a name="getIsConsumed--"></a><a name="setIsConsumed--"></a>
+        <div class="api-item"><a name="getIsConsumed()"></a><a name="setIsConsumed()"></a><a name="getIsConsumed--"></a><a name="setIsConsumed--"></a><a name="isConsumed()"></a><a name="isconsumed"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isConsumed()">isConsumed</h3>
+              <h3 id="isConsumed">isConsumed</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed()">isConsumed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#isConsumed">isConsumed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Indicates whether the change was consumed or not. Note that the change must be consumed in full as there's no partial consumption system provided.</p>
         </div>
-        <div class="api-item"><a name="getPosition()"></a><a name="setPosition()"></a><a name="getPosition--"></a><a name="setPosition--"></a>
+        <div class="api-item"><a name="getPosition()"></a><a name="setPosition()"></a><a name="getPosition--"></a><a name="setPosition--"></a><a name="position()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="position()">position</h3>
+              <h3 id="position">position</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
           <p>The <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> of the current pointer event, relative to the containing element (values can be negative or larger than the element bounds).</p>
         </div>
-        <div class="api-item"><a name="getPressed()"></a><a name="setPressed()"></a><a name="getPressed--"></a><a name="setPressed--"></a>
+        <div class="api-item"><a name="getPressed()"></a><a name="setPressed()"></a><a name="getPressed--"></a><a name="setPressed--"></a><a name="pressed()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="pressed()">pressed</h3>
+              <h3 id="pressed">pressed</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed()">pressed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p><code>true</code> if the pointer event is considered &quot;pressed.&quot; For example, finger touching the screen or a mouse button is pressed <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed()">pressed</a></code> would be <code>true</code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed">pressed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <p><code>true</code> if the pointer event is considered &quot;pressed.&quot; For example, finger touching the screen or a mouse button is pressed <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressed">pressed</a></code> would be <code>true</code>.</p>
         </div>
-        <div class="api-item"><a name="getPressure()"></a><a name="setPressure()"></a><a name="getPressure--"></a><a name="setPressure--"></a>
+        <div class="api-item"><a name="getPressure()"></a><a name="setPressure()"></a><a name="getPressure--"></a><a name="setPressure--"></a><a name="pressure()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="pressure()">pressure</h3>
+              <h3 id="pressure">pressure</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressure()">pressure</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#pressure">pressure</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>The pressure of the of the pointer event</p>
         </div>
-        <div class="api-item"><a name="getPreviousPosition()"></a><a name="setPreviousPosition()"></a><a name="getPreviousPosition--"></a><a name="setPreviousPosition--"></a>
+        <div class="api-item"><a name="getPreviousPosition()"></a><a name="setPreviousPosition()"></a><a name="getPreviousPosition--"></a><a name="setPreviousPosition--"></a><a name="previousPosition()"></a><a name="previousposition"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="previousPosition()">previousPosition</h3>
+              <h3 id="previousPosition">previousPosition</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition()">previousPosition</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
-          <p>The <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> of the previous pointer event, offset to the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">position</a></code> and relative to the containing element.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition">previousPosition</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
+          <p>The <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></code> of the previous pointer event, offset to the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">position</a></code> and relative to the containing element.</p>
         </div>
-        <div class="api-item"><a name="getPreviousPressed()"></a><a name="setPreviousPressed()"></a><a name="getPreviousPressed--"></a><a name="setPreviousPressed--"></a>
+        <div class="api-item"><a name="getPreviousPressed()"></a><a name="setPreviousPressed()"></a><a name="getPreviousPressed--"></a><a name="setPreviousPressed--"></a><a name="previousPressed()"></a><a name="previouspressed"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="previousPressed()">previousPressed</h3>
+              <h3 id="previousPressed">previousPressed</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed()">previousPressed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p><code>true</code> if the pointer event was considered &quot;pressed.&quot; For example , if a finger was touching the screen or a mouse button was pressed, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed()">previousPressed</a></code> would be <code>true</code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed">previousPressed</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <p><code>true</code> if the pointer event was considered &quot;pressed.&quot; For example , if a finger was touching the screen or a mouse button was pressed, <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPressed">previousPressed</a></code> would be <code>true</code>.</p>
         </div>
-        <div class="api-item"><a name="getPreviousUptimeMillis()"></a><a name="setPreviousUptimeMillis()"></a><a name="getPreviousUptimeMillis--"></a><a name="setPreviousUptimeMillis--"></a>
+        <div class="api-item"><a name="getPreviousUptimeMillis()"></a><a name="setPreviousUptimeMillis()"></a><a name="getPreviousUptimeMillis--"></a><a name="setPreviousUptimeMillis--"></a><a name="previousUptimeMillis()"></a><a name="previousuptimemillis"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="previousUptimeMillis()">previousUptimeMillis</h3>
+              <h3 id="previousUptimeMillis">previousUptimeMillis</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousUptimeMillis()">previousUptimeMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
-          <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis()">uptimeMillis</a></code> of the previous pointer event</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousUptimeMillis">previousUptimeMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
+          <p>The <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis">uptimeMillis</a></code> of the previous pointer event</p>
         </div>
-        <div class="api-item"><a name="getScrollDelta()"></a><a name="setScrollDelta()"></a><a name="getScrollDelta--"></a><a name="setScrollDelta--"></a>
+        <div class="api-item"><a name="getScrollDelta()"></a><a name="setScrollDelta()"></a><a name="getScrollDelta--"></a><a name="setScrollDelta--"></a><a name="scrollDelta()"></a><a name="scrolldelta"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="scrollDelta()">scrollDelta</h3>
+              <h3 id="scrollDelta">scrollDelta</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#scrollDelta()">scrollDelta</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#scrollDelta">scrollDelta</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
           <p>The amount of scroll wheel movement in the horizontal and vertical directions.</p>
         </div>
-        <div class="api-item"><a name="getType()"></a><a name="setType()"></a><a name="getType--"></a><a name="setType--"></a>
+        <div class="api-item"><a name="getType()"></a><a name="setType()"></a><a name="getType--"></a><a name="setType--"></a><a name="type()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="type()">type</h3>
+              <h3 id="type">type</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#type()">type</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html">PointerType</a></pre>
-          <p>The device type that produced the event, such as <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Mouse()">mouse</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Touch()">touch</a></code>.git</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#type">type</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html">PointerType</a></pre>
+          <p>The device type that produced the event, such as <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Mouse">mouse</a></code>, or <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerType.html#Touch">touch</a></code>.git</p>
         </div>
-        <div class="api-item"><a name="getUptimeMillis()"></a><a name="setUptimeMillis()"></a><a name="getUptimeMillis--"></a><a name="setUptimeMillis--"></a>
+        <div class="api-item"><a name="getUptimeMillis()"></a><a name="setUptimeMillis()"></a><a name="getUptimeMillis--"></a><a name="setUptimeMillis--"></a><a name="uptimeMillis()"></a><a name="uptimemillis"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="uptimeMillis()">uptimeMillis</h3>
+              <h3 id="uptimeMillis">uptimeMillis</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis()">uptimeMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#uptimeMillis">uptimeMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
           <p>The time of the current pointer event, in milliseconds. The start (<code>0</code>) time is platform-dependent</p>
         </div>
       </div>

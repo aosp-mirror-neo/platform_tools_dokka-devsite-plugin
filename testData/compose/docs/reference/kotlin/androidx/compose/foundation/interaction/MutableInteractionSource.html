@@ -41,7 +41,7 @@
     <hr>
     <p>MutableInteractionSource represents a stream of <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a></code>s corresponding to events emitted by a component. These <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a></code>s can be used to change how components appear in different states, such as when a component is pressed or dragged.</p>
     <p>Lower level interaction APIs such as <code><a href="/reference/kotlin/androidx/compose/foundation/clickable.modifier.html#(androidx.compose.ui.Modifier).clickable(kotlin.Boolean,kotlin.String,androidx.compose.ui.semantics.Role,kotlin.Function0)">androidx.compose.foundation.clickable</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/draggable.modifier.html#(androidx.compose.ui.Modifier).draggable(androidx.compose.foundation.gestures.DraggableState,androidx.compose.foundation.gestures.Orientation,kotlin.Boolean,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.Boolean,kotlin.coroutines.SuspendFunction2,kotlin.coroutines.SuspendFunction2,kotlin.Boolean)">androidx.compose.foundation.gestures.draggable</a></code> have an <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html">MutableInteractionSource</a></code> parameter, which allows you to hoist an <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html">MutableInteractionSource</a></code> and combine multiple interactions into one event stream.</p>
-    <p>MutableInteractionSource exposes <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#emit(androidx.compose.foundation.interaction.Interaction)">emit</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#tryEmit(androidx.compose.foundation.interaction.Interaction)">tryEmit</a></code> functions. These emit the provided <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a></code> to the underlying <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions()">interactions</a></code> Flow, allowing consumers to react to these new <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a></code>s.</p>
+    <p>MutableInteractionSource exposes <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#emit(androidx.compose.foundation.interaction.Interaction)">emit</a></code> and <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#tryEmit(androidx.compose.foundation.interaction.Interaction)">tryEmit</a></code> functions. These emit the provided <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a></code> to the underlying <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions">interactions</a></code> Flow, allowing consumers to react to these new <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a></code>s.</p>
     <p>An instance of MutableInteractionSource can be created by using the <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html">MutableInteractionSource</a></code> factory function. This instance should be <code><a href="/reference/kotlin/androidx/compose/runtime/remember.composable.html#remember(kotlin.Function0)">remember</a></code>ed before it is passed to other components that consume it.</p>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -85,7 +85,7 @@
               <td><code>suspend <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#emit(androidx.compose.foundation.interaction.Interaction)">emit</a>(interaction:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a>)</code></div>
-                <p>Emits <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#emit(androidx.compose.foundation.interaction.Interaction)">interaction</a></code> into <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions()">interactions</a></code>.</p>
+                <p>Emits <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#emit(androidx.compose.foundation.interaction.Interaction)">interaction</a></code> into <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions">interactions</a></code>.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -95,7 +95,7 @@
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#tryEmit(androidx.compose.foundation.interaction.Interaction)">tryEmit</a>(interaction:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a>)</code></div>
-                <p>Tries to emit <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#tryEmit(androidx.compose.foundation.interaction.Interaction)">interaction</a></code> into <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions()">interactions</a></code> without suspending.</p>
+                <p>Tries to emit <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#tryEmit(androidx.compose.foundation.interaction.Interaction)">interaction</a></code> into <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions">interactions</a></code> without suspending.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -127,7 +127,7 @@
                       <tr>
                         <td><code>Flow</code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions()">interactions</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions">interactions</a></code></div>
                           <p>Flow representing the stream of all <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a></code>s emitted through this <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html">InteractionSource</a></code>.</p>
                         </td>
                         <td>
@@ -158,7 +158,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#emit(androidx.compose.foundation.interaction.Interaction)">emit</a>(interaction:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Emits <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#emit(androidx.compose.foundation.interaction.Interaction)">interaction</a></code> into <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions()">interactions</a></code>. This method is not thread-safe and should not be invoked concurrently.</p>
+          <p>Emits <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#emit(androidx.compose.foundation.interaction.Interaction)">interaction</a></code> into <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions">interactions</a></code>. This method is not thread-safe and should not be invoked concurrently.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -190,7 +190,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#tryEmit(androidx.compose.foundation.interaction.Interaction)">tryEmit</a>(interaction:&nbsp;<a href="/reference/kotlin/androidx/compose/foundation/interaction/Interaction.html">Interaction</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p>Tries to emit <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#tryEmit(androidx.compose.foundation.interaction.Interaction)">interaction</a></code> into <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions()">interactions</a></code> without suspending. It returns <code>true</code> if the value was emitted successfully.</p>
+          <p>Tries to emit <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/MutableInteractionSource.html#tryEmit(androidx.compose.foundation.interaction.Interaction)">interaction</a></code> into <code><a href="/reference/kotlin/androidx/compose/foundation/interaction/InteractionSource.html#interactions">interactions</a></code> without suspending. It returns <code>true</code> if the value was emitted successfully.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>

@@ -9,9 +9,9 @@
       <meta itemprop="name" content="ScrollAxisRange">
       <meta itemprop="path" content="androidx.compose.ui.semantics">
       <meta itemprop="property" content="toString()">
-      <meta itemprop="property" content="maxValue()">
-      <meta itemprop="property" content="reverseScrolling()">
-      <meta itemprop="property" content="value()">
+      <meta itemprop="property" content="maxValue">
+      <meta itemprop="property" content="reverseScrolling">
+      <meta itemprop="property" content="value">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -112,8 +112,8 @@
             <tr>
               <td><code>() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#maxValue()">maxValue</a></code></div>
-                <p>maximum bound for <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code>, or <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/-companion/-p-o-s-i-t-i-v-e_-i-n-f-i-n-i-t-y.html">Float.POSITIVE_INFINITY</a></code> if still unknown</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#maxValue">maxValue</a></code></div>
+                <p>maximum bound for <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code>, or <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/-companion/-p-o-s-i-t-i-v-e_-i-n-f-i-n-i-t-y.html">Float.POSITIVE_INFINITY</a></code> if still unknown</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -122,8 +122,8 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#reverseScrolling()">reverseScrolling</a></code></div>
-                <p>for horizontal scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean right, when<code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean left.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#reverseScrolling">reverseScrolling</a></code></div>
+                <p>for horizontal scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean right, when<code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean left.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -132,7 +132,7 @@
             <tr>
               <td><code>() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code></div>
                 <p>current 0-based scroll position value (either in pixels, or lazy-item count)</p>
               </td>
               <td>
@@ -179,13 +179,13 @@
                 <tr>
                   <td><code>maxValue:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
                   <td>
-                    <p>maximum bound for <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code>, or <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/-companion/-p-o-s-i-t-i-v-e_-i-n-f-i-n-i-t-y.html">Float.POSITIVE_INFINITY</a></code> if still unknown</p>
+                    <p>maximum bound for <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code>, or <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/-companion/-p-o-s-i-t-i-v-e_-i-n-f-i-n-i-t-y.html">Float.POSITIVE_INFINITY</a></code> if still unknown</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>reverseScrolling:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = false</code></td>
                   <td>
-                    <p>for horizontal scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean right, when<code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean left. For vertical scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean bottom, when <code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean top</p>
+                    <p>for horizontal scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean right, when<code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean left. For vertical scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean bottom, when <code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean top</p>
                   </td>
                 </tr>
               </tbody>
@@ -216,43 +216,43 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getMaxValue()"></a><a name="setMaxValue()"></a><a name="getMaxValue--"></a><a name="setMaxValue--"></a>
+        <div class="api-item"><a name="getMaxValue()"></a><a name="setMaxValue()"></a><a name="getMaxValue--"></a><a name="setMaxValue--"></a><a name="maxValue()"></a><a name="maxvalue"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="maxValue()">maxValue</h3>
+              <h3 id="maxValue">maxValue</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#maxValue()">maxValue</a>:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
-          <p>maximum bound for <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code>, or <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/-companion/-p-o-s-i-t-i-v-e_-i-n-f-i-n-i-t-y.html">Float.POSITIVE_INFINITY</a></code> if still unknown</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#maxValue">maxValue</a>:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <p>maximum bound for <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code>, or <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/-companion/-p-o-s-i-t-i-v-e_-i-n-f-i-n-i-t-y.html">Float.POSITIVE_INFINITY</a></code> if still unknown</p>
         </div>
-        <div class="api-item"><a name="getReverseScrolling()"></a><a name="setReverseScrolling()"></a><a name="getReverseScrolling--"></a><a name="setReverseScrolling--"></a>
+        <div class="api-item"><a name="getReverseScrolling()"></a><a name="setReverseScrolling()"></a><a name="getReverseScrolling--"></a><a name="setReverseScrolling--"></a><a name="reverseScrolling()"></a><a name="reversescrolling"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="reverseScrolling()">reverseScrolling</h3>
+              <h3 id="reverseScrolling">reverseScrolling</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#reverseScrolling()">reverseScrolling</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p>for horizontal scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean right, when<code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean left. For vertical scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean bottom, when <code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a></code> will mean top</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#reverseScrolling">reverseScrolling</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <p>for horizontal scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean right, when<code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean left. For vertical scroll, when this is <code>true</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean bottom, when <code>false</code>, 0 <code><a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a></code> will mean top</p>
         </div>
-        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a>
+        <div class="api-item"><a name="getValue()"></a><a name="setValue()"></a><a name="getValue--"></a><a name="setValue--"></a><a name="value()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="value()">value</h3>
+              <h3 id="value">value</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value()">value</a>:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/semantics/ScrollAxisRange.html#value">value</a>:&nbsp;() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>current 0-based scroll position value (either in pixels, or lazy-item count)</p>
         </div>
       </div>

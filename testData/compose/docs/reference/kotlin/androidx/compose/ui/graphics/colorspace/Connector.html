@@ -10,9 +10,9 @@
       <meta itemprop="path" content="androidx.compose.ui.graphics.colorspace">
       <meta itemprop="property" content="transform(kotlin.FloatArray)">
       <meta itemprop="property" content="transform(kotlin.Float,kotlin.Float,kotlin.Float)">
-      <meta itemprop="property" content="destination()">
-      <meta itemprop="property" content="renderIntent()">
-      <meta itemprop="property" content="source()">
+      <meta itemprop="property" content="destination">
+      <meta itemprop="property" content="renderIntent">
+      <meta itemprop="property" content="source">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -45,8 +45,8 @@
     <p>A connector transforms colors from a source color space to a destination color space.</p>
     <p>A source color space is connected to a destination color space using the color transform <code>C</code> computed from their respective transforms noted <code>Tsrc</code> and <code>Tdst</code> in the following equation:</p>
     <p><a href="https://developer.android.com/reference/android/graphics/ColorSpace.Connector">See equation</a></p>
-    <p>The transform <code>C</code> shown above is only valid when the source and destination color spaces have the same profile connection space (PCS). We know that instances of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code> always use CIE XYZ as their PCS but their white points might differ. When they do, we must perform a chromatic adaptation of the color spaces' transforms. To do so, we use the von Kries method described in the documentation of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Adaptation.html">Adaptation</a></code>, using the CIE standard illuminant <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Illuminant.html#D50()">D50</a></code> as the target white point.</p>
-    <p>Example of conversion from <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#Srgb()">sRGB</a></code> to <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#DciP3()">DCI-P3</a></code>:</p>
+    <p>The transform <code>C</code> shown above is only valid when the source and destination color spaces have the same profile connection space (PCS). We know that instances of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code> always use CIE XYZ as their PCS but their white points might differ. When they do, we must perform a chromatic adaptation of the color spaces' transforms. To do so, we use the von Kries method described in the documentation of <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Adaptation.html">Adaptation</a></code>, using the CIE standard illuminant <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Illuminant.html#D50">D50</a></code> as the target white point.</p>
+    <p>Example of conversion from <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#Srgb">sRGB</a></code> to <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#DciP3">DCI-P3</a></code>:</p>
     <pre class="prettyprint">val connector = ColorSpaces.Srgb.connect(ColorSpaces.DciP3);
 val p3 = connector.transform(1.0f, 0.0f, 0.0f);
 // p3 contains { 0.9473, 0.2740, 0.2076 }</pre>
@@ -133,7 +133,7 @@ val p3 = connector.transform(1.0f, 0.0f, 0.0f);
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#destination()">destination</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#destination">destination</a></code></div>
                 <p>Returns the destination color space this connector will convert to.</p>
               </td>
               <td>
@@ -143,7 +143,7 @@ val p3 = connector.transform(1.0f, 0.0f, 0.0f);
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#renderIntent()">renderIntent</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#renderIntent">renderIntent</a></code></div>
                 <p>Returns the render intent this connector will use when mapping the source color space to the destination color space.</p>
               </td>
               <td>
@@ -153,7 +153,7 @@ val p3 = connector.transform(1.0f, 0.0f, 0.0f);
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#source()">source</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#source">source</a></code></div>
                 <p>Returns the source color space this connector will convert from.</p>
               </td>
               <td>
@@ -253,7 +253,7 @@ val p3 = connector.transform(1.0f, 0.0f, 0.0f);
             </div>
           </div>
           <pre class="api-signature no-pretty-print">@&lt;ERROR CLASS&gt;<br>fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#transform(kotlin.Float,kotlin.Float,kotlin.Float)">transform</a>(r:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;g:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;b:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float-array/index.html">FloatArray</a></pre>
-          <p>Transforms the specified color from the source color space to a color in the destination color space. This convenience method assumes a source color model with 3 components (typically RGB). To transform from color models with more than 3 components, such as <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Cmyk()">CMYK</a></code>, use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#transform(kotlin.Float,kotlin.Float,kotlin.Float)">transform</a></code> instead.</p>
+          <p>Transforms the specified color from the source color space to a color in the destination color space. This convenience method assumes a source color model with 3 components (typically RGB). To transform from color models with more than 3 components, such as <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorModel.html#Cmyk">CMYK</a></code>, use <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#transform(kotlin.Float,kotlin.Float,kotlin.Float)">transform</a></code> instead.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -334,17 +334,17 @@ val p3 = connector.transform(1.0f, 0.0f, 0.0f);
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getDestination()"></a><a name="setDestination()"></a><a name="getDestination--"></a><a name="setDestination--"></a>
+        <div class="api-item"><a name="getDestination()"></a><a name="setDestination()"></a><a name="getDestination--"></a><a name="setDestination--"></a><a name="destination()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="destination()">destination</h3>
+              <h3 id="destination">destination</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#destination()">destination</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#destination">destination</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
           <p>Returns the destination color space this connector will convert to.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -387,17 +387,17 @@ val p3 = connector.transform(1.0f, 0.0f, 0.0f);
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getRenderIntent()"></a><a name="setRenderIntent()"></a><a name="getRenderIntent--"></a><a name="setRenderIntent--"></a>
+        <div class="api-item"><a name="getRenderIntent()"></a><a name="setRenderIntent()"></a><a name="getRenderIntent--"></a><a name="setRenderIntent--"></a><a name="renderIntent()"></a><a name="renderintent"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="renderIntent()">renderIntent</h3>
+              <h3 id="renderIntent">renderIntent</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#renderIntent()">renderIntent</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#renderIntent">renderIntent</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/RenderIntent.html">RenderIntent</a></pre>
           <p>Returns the render intent this connector will use when mapping the source color space to the destination color space.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -440,17 +440,17 @@ val p3 = connector.transform(1.0f, 0.0f, 0.0f);
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getSource()"></a><a name="setSource()"></a><a name="getSource--"></a><a name="setSource--"></a>
+        <div class="api-item"><a name="getSource()"></a><a name="setSource()"></a><a name="getSource--"></a><a name="setSource--"></a><a name="source()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="source()">source</h3>
+              <h3 id="source">source</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#source()">source</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/Connector.html#source">source</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
           <p>Returns the source color space this connector will convert from.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">

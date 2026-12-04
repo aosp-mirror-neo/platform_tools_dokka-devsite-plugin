@@ -9,8 +9,8 @@
       <meta itemprop="name" content="SemanticsModifierNode">
       <meta itemprop="path" content="androidx.compose.ui.node">
       <meta itemprop="property" content="(androidx.compose.ui.semantics.SemanticsPropertyReceiver).applySemantics()">
-      <meta itemprop="property" content="shouldClearDescendantSemantics()">
-      <meta itemprop="property" content="shouldMergeDescendantSemantics()">
+      <meta itemprop="property" content="shouldClearDescendantSemantics">
+      <meta itemprop="property" content="shouldMergeDescendantSemantics">
       <meta itemprop="property" content="(androidx.compose.ui.node.SemanticsModifierNode).invalidateSemantics()">
       <meta itemprop="language" content="KOTLIN">
     </div>
@@ -89,7 +89,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldClearDescendantSemantics()">shouldClearDescendantSemantics</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldClearDescendantSemantics">shouldClearDescendantSemantics</a></code></div>
                 <p>Clears the semantics of all the descendant nodes and sets new semantics.</p>
               </td>
               <td>
@@ -99,7 +99,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldMergeDescendantSemantics()">shouldMergeDescendantSemantics</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldMergeDescendantSemantics">shouldMergeDescendantSemantics</a></code></div>
                 <p>Whether the semantic information provided by this node and its descendants should be treated as one logical entity.</p>
               </td>
               <td>
@@ -159,7 +159,7 @@
                       <tr>
                         <td><code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html#node()">node</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/ui/node/DelegatableNode.html#node">node</a></code></div>
                           <p>A reference of the <code><a href="/reference/kotlin/androidx/compose/ui/Modifier.Node.html">Modifier.Node</a></code> that holds this node's position in the node hierarchy.</p>
                         </td>
                         <td>
@@ -193,8 +193,8 @@
           <p>Add semantics key/value pairs to the layout node, for use in testing, accessibility, etc.</p>
           <p>The <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsPropertyReceiver.html">SemanticsPropertyReceiver</a></code> provides &quot;key = value&quot;-style setters for any <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsPropertyKey.html">SemanticsPropertyKey</a></code>. Additionally, chaining multiple semantics modifiers is also a supported style.</p>
           <p>The resulting semantics produce two <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html">SemanticsNode</a></code> trees:</p>
-          <p>The &quot;unmerged tree&quot; rooted at <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsOwner.html#unmergedRootSemanticsNode()">SemanticsOwner.unmergedRootSemanticsNode</a></code> has one <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html">SemanticsNode</a></code> per layout node which has any <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html">SemanticsModifierNode</a></code> on it.  This <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html">SemanticsNode</a></code> contains all the properties set in all the <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html">SemanticsModifierNode</a></code>s on that node.</p>
-          <p>The &quot;merged tree&quot; rooted at <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsOwner.html#rootSemanticsNode()">SemanticsOwner.rootSemanticsNode</a></code> has equal-or-fewer nodes: it simplifies the structure based on <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldMergeDescendantSemantics()">shouldMergeDescendantSemantics</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldClearDescendantSemantics()">shouldClearDescendantSemantics</a></code>.  For most purposes (especially accessibility, or the testing of accessibility), the merged semantics tree should be used.</p>
+          <p>The &quot;unmerged tree&quot; rooted at <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsOwner.html#unmergedRootSemanticsNode">SemanticsOwner.unmergedRootSemanticsNode</a></code> has one <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html">SemanticsNode</a></code> per layout node which has any <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html">SemanticsModifierNode</a></code> on it.  This <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsNode.html">SemanticsNode</a></code> contains all the properties set in all the <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html">SemanticsModifierNode</a></code>s on that node.</p>
+          <p>The &quot;merged tree&quot; rooted at <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsOwner.html#rootSemanticsNode">SemanticsOwner.rootSemanticsNode</a></code> has equal-or-fewer nodes: it simplifies the structure based on <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldMergeDescendantSemantics">shouldMergeDescendantSemantics</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldClearDescendantSemantics">shouldClearDescendantSemantics</a></code>.  For most purposes (especially accessibility, or the testing of accessibility), the merged semantics tree should be used.</p>
         </div>
       </div>
     </devsite-filter >
@@ -202,33 +202,33 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getShouldClearDescendantSemantics()"></a><a name="setShouldClearDescendantSemantics()"></a><a name="getShouldClearDescendantSemantics--"></a><a name="setShouldClearDescendantSemantics--"></a>
+        <div class="api-item"><a name="getShouldClearDescendantSemantics()"></a><a name="setShouldClearDescendantSemantics()"></a><a name="getShouldClearDescendantSemantics--"></a><a name="setShouldClearDescendantSemantics--"></a><a name="shouldClearDescendantSemantics()"></a><a name="shouldcleardescendantsemantics"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="shouldClearDescendantSemantics()">shouldClearDescendantSemantics</h3>
+              <h3 id="shouldClearDescendantSemantics">shouldClearDescendantSemantics</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldClearDescendantSemantics()">shouldClearDescendantSemantics</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldClearDescendantSemantics">shouldClearDescendantSemantics</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Clears the semantics of all the descendant nodes and sets new semantics.</p>
-          <p>In the merged semantics tree, this clears the semantic information provided by the node's descendants (but not those of the layout node itself, if any) In the unmerged tree, the semantics node is marked with &quot;<code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsConfiguration.html#isClearingSemantics()">SemanticsConfiguration.isClearingSemantics</a></code>&quot;, but nothing is actually cleared.</p>
+          <p>In the merged semantics tree, this clears the semantic information provided by the node's descendants (but not those of the layout node itself, if any) In the unmerged tree, the semantics node is marked with &quot;<code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsConfiguration.html#isClearingSemantics">SemanticsConfiguration.isClearingSemantics</a></code>&quot;, but nothing is actually cleared.</p>
           <p>Compose's default semantics provide baseline usability for screen-readers, but this can be used to provide a more polished screen-reader experience: for example, clearing the semantics of a group of tiny buttons, and setting equivalent actions on the card containing them.</p>
         </div>
-        <div class="api-item"><a name="getShouldMergeDescendantSemantics()"></a><a name="setShouldMergeDescendantSemantics()"></a><a name="getShouldMergeDescendantSemantics--"></a><a name="setShouldMergeDescendantSemantics--"></a>
+        <div class="api-item"><a name="getShouldMergeDescendantSemantics()"></a><a name="setShouldMergeDescendantSemantics()"></a><a name="getShouldMergeDescendantSemantics--"></a><a name="setShouldMergeDescendantSemantics--"></a><a name="shouldMergeDescendantSemantics()"></a><a name="shouldmergedescendantsemantics"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="shouldMergeDescendantSemantics()">shouldMergeDescendantSemantics</h3>
+              <h3 id="shouldMergeDescendantSemantics">shouldMergeDescendantSemantics</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldMergeDescendantSemantics()">shouldMergeDescendantSemantics</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
-          <p>Whether the semantic information provided by this node and its descendants should be treated as one logical entity. Most commonly set on screen-reader-focusable items such as buttons or form fields. In the merged semantics tree, all descendant nodes (except those themselves marked <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldMergeDescendantSemantics()">shouldMergeDescendantSemantics</a></code>) will disappear from the tree, and their properties will get merged into the parent's configuration (using a merging algorithm that varies based on the type of property -- for example, text properties will get concatenated, separated by commas). In the unmerged semantics tree, the node is simply marked with <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsConfiguration.html#isMergingSemanticsOfDescendants()">SemanticsConfiguration.isMergingSemanticsOfDescendants</a></code>.</p>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldMergeDescendantSemantics">shouldMergeDescendantSemantics</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <p>Whether the semantic information provided by this node and its descendants should be treated as one logical entity. Most commonly set on screen-reader-focusable items such as buttons or form fields. In the merged semantics tree, all descendant nodes (except those themselves marked <code><a href="/reference/kotlin/androidx/compose/ui/node/SemanticsModifierNode.html#shouldMergeDescendantSemantics">shouldMergeDescendantSemantics</a></code>) will disappear from the tree, and their properties will get merged into the parent's configuration (using a merging algorithm that varies based on the type of property -- for example, text properties will get concatenated, separated by commas). In the unmerged semantics tree, the node is simply marked with <code><a href="/reference/kotlin/androidx/compose/ui/semantics/SemanticsConfiguration.html#isMergingSemanticsOfDescendants">SemanticsConfiguration.isMergingSemanticsOfDescendants</a></code>.</p>
         </div>
       </div>
     </devsite-filter >

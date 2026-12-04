@@ -20,7 +20,7 @@
       <meta itemprop="property" content="setToSaturation(kotlin.Float)">
       <meta itemprop="property" content="setToScale(kotlin.Float,kotlin.Float,kotlin.Float,kotlin.Float)">
       <meta itemprop="property" content="timesAssign(androidx.compose.ui.graphics.ColorMatrix)">
-      <meta itemprop="property" content="values()">
+      <meta itemprop="property" content="values">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -57,7 +57,7 @@
     <p>That resulting color <code>[R', G', B', A']</code> then has each channel clamped to the <code>0</code> to <code>255</code> range.</p>
     <p>The sample ColorMatrix below inverts incoming colors by scaling each channel by <code>-1</code>, and then shifting the result up by <code>255</code> to remain in the standard color space.</p>
     <pre class="prettyprint">[ -1, 0, 0, 0, 255,<br>  0, -1, 0, 0, 255,<br>  0, 0, -1, 0, 255,<br>  0, 0, 0, 1, 0 ]</pre>
-    <p>This is often used as input for <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ColorFilter.html#colorMatrix(androidx.compose.ui.graphics.ColorMatrix)">ColorFilter.colorMatrix</a></code> and applied at draw time through <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#colorFilter()">Paint.colorFilter</a></code></p>
+    <p>This is often used as input for <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ColorFilter.html#colorMatrix(androidx.compose.ui.graphics.ColorMatrix)">ColorFilter.colorMatrix</a></code> and applied at draw time through <code><a href="/reference/kotlin/androidx/compose/ui/graphics/Paint.html#colorFilter">Paint.colorFilter</a></code></p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -239,7 +239,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float-array/index.html">FloatArray</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ColorMatrix.html#values()">values</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ColorMatrix.html#values">values</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -559,17 +559,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getValues()"></a><a name="setValues()"></a><a name="getValues--"></a><a name="setValues--"></a>
+        <div class="api-item"><a name="getValues()"></a><a name="setValues()"></a><a name="getValues--"></a><a name="setValues--"></a><a name="values()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="values()">values</h3>
+              <h3 id="values">values</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ColorMatrix.html#values()">values</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float-array/index.html">FloatArray</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ColorMatrix.html#values">values</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float-array/index.html">FloatArray</a></pre>
         </div>
       </div>
     </devsite-filter >

@@ -20,8 +20,8 @@
       <meta itemprop="property" content="waitUntilDoesNotExist(androidx.compose.ui.test.SemanticsMatcher,kotlin.Long)">
       <meta itemprop="property" content="waitUntilExactlyOneExists(androidx.compose.ui.test.SemanticsMatcher,kotlin.Long)">
       <meta itemprop="property" content="waitUntilNodeCount(androidx.compose.ui.test.SemanticsMatcher,kotlin.Int,kotlin.Long)">
-      <meta itemprop="property" content="density()">
-      <meta itemprop="property" content="mainClock()">
+      <meta itemprop="property" content="density">
+      <meta itemprop="property" content="mainClock">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -85,7 +85,7 @@
 </devsite-expandable>    </div>
     <hr>
     <p>A <code><a href="https://junit.org/junit4/javadoc/latest/org/junit/rules/TestRule.html">TestRule</a></code> that allows you to test and control composables and applications using Compose. Most of the functionality in this interface provides some form of test synchronization: the test will block until the app or composable is idle, to ensure the tests are deterministic.</p>
-    <p>For example, if you would perform a click on the center of the screen while a button is animation from left to right over the screen, without synchronization the test would sometimes click when the button is in the middle of the screen (button is clicked), and sometimes when the button is past the middle of the screen (button is not clicked). With synchronization, the app would not be idle until the animation is over, so the test will always click when the button is past the middle of the screen (and not click it). If you actually do want to click the button when it's in the middle of the animation, you can do so by controlling the <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#mainClock()">clock</a></code>. You'll have to disable <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">automatic advancing</a></code>, and manually advance the clock by the time necessary to position the button in the middle of the screen.</p>
+    <p>For example, if you would perform a click on the center of the screen while a button is animation from left to right over the screen, without synchronization the test would sometimes click when the button is in the middle of the screen (button is clicked), and sometimes when the button is past the middle of the screen (button is not clicked). With synchronization, the app would not be idle until the animation is over, so the test will always click when the button is past the middle of the screen (and not click it). If you actually do want to click the button when it's in the middle of the animation, you can do so by controlling the <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#mainClock">clock</a></code>. You'll have to disable <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">automatic advancing</a></code>, and manually advance the clock by the time necessary to position the button in the middle of the screen.</p>
     <p>An instance of <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html">ComposeTestRule</a></code> can be created with <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/package-summary.html#createComposeRule()">createComposeRule</a></code>, which will also create a host for the compose content for you (see <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeContentTestRule.html">ComposeContentTestRule</a></code>). If you need to specify which particular Activity is started on Android, you can use <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/package-summary.html#createAndroidComposeRule()">createAndroidComposeRule</a></code>.</p>
     <p>If you don't want any Activity to be started automatically by the test rule on Android, you can use <code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/package-summary.html#createEmptyComposeRule()">createEmptyComposeRule</a></code>. In such a case, you will have to set content using one of Compose UI's setters (like androidx.compose.ui.platform
 .setContent).</p>
@@ -204,14 +204,14 @@
           <tr>
             <td><code><a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#density()">density</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#density">density</a></code></div>
               <p>Current device screen's density.</p>
             </td>
           </tr>
           <tr>
             <td><code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html">MainTestClock</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#mainClock()">mainClock</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#mainClock">mainClock</a></code></div>
               <p>Clock that drives frames and recompositions in compose tests.</p>
             </td>
           </tr>
@@ -779,22 +779,22 @@
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getDensity()"></a><a name="setDensity()"></a><a name="getDensity--"></a><a name="setDensity--"></a>
+      <div class="api-item"><a name="getDensity()"></a><a name="setDensity()"></a><a name="getDensity--"></a><a name="setDensity--"></a><a name="density()"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="density()">density</h3>
+            <h3 id="density">density</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#density()">density</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#density">density</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/unit/Density.html">Density</a></pre>
         <p>Current device screen's density.</p>
       </div>
-      <div class="api-item"><a name="getMainClock()"></a><a name="setMainClock()"></a><a name="getMainClock--"></a><a name="setMainClock--"></a>
+      <div class="api-item"><a name="getMainClock()"></a><a name="setMainClock()"></a><a name="getMainClock--"></a><a name="setMainClock--"></a><a name="mainClock()"></a><a name="mainclock"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="mainClock()">mainClock</h3>
+            <h3 id="mainClock">mainClock</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#mainClock()">mainClock</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html">MainTestClock</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/junit4/ComposeTestRule.html#mainClock">mainClock</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html">MainTestClock</a></pre>
         <p>Clock that drives frames and recompositions in compose tests.</p>
       </div>
     </div>

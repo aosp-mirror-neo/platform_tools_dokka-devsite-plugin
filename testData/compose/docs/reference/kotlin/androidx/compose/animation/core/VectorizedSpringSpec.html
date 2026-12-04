@@ -8,8 +8,8 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="VectorizedSpringSpec">
       <meta itemprop="path" content="androidx.compose.animation.core">
-      <meta itemprop="property" content="dampingRatio()">
-      <meta itemprop="property" content="stiffness()">
+      <meta itemprop="property" content="dampingRatio">
+      <meta itemprop="property" content="stiffness">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -84,7 +84,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#dampingRatio()">dampingRatio</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#dampingRatio">dampingRatio</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -93,7 +93,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#stiffness()">stiffness</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#stiffness">stiffness</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -193,7 +193,7 @@
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedFiniteAnimationSpec.html#isInfinite()">isInfinite</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedFiniteAnimationSpec.html#isInfinite">isInfinite</a></code></div>
                           <p>Whether or not the <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedAnimationSpec.html">VectorizedAnimationSpec</a></code> specifies an infinite animation.</p>
                         </td>
                         <td>
@@ -224,7 +224,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">&lt;V&nbsp;:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/AnimationVector.html">AnimationVector</a>&gt; <a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#VectorizedSpringSpec(kotlin.Float,kotlin.Float,androidx.compose.animation.core.AnimationVector)">VectorizedSpringSpec</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;dampingRatio:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = Spring.DampingRatioNoBouncy,<br>&nbsp;&nbsp;&nbsp;&nbsp;stiffness:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = Spring.StiffnessMedium,<br>&nbsp;&nbsp;&nbsp;&nbsp;visibilityThreshold:&nbsp;V? = null<br>)</pre>
-          <p>Creates a <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html">VectorizedSpringSpec</a></code> that uses the same spring constants (i.e. <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#VectorizedSpringSpec(kotlin.Float,kotlin.Float,androidx.compose.animation.core.AnimationVector)">dampingRatio</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#VectorizedSpringSpec(kotlin.Float,kotlin.Float,androidx.compose.animation.core.AnimationVector)">stiffness</a></code> on all dimensions. The optional <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#VectorizedSpringSpec(kotlin.Float,kotlin.Float,androidx.compose.animation.core.AnimationVector)">visibilityThreshold</a></code> defines when the animation should be considered to be visually close enough to target to stop. By default, <code><a href="/reference/kotlin/androidx/compose/animation/core/Spring.html#DefaultDisplacementThreshold()">Spring.DefaultDisplacementThreshold</a></code> is used on all dimensions of the <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationVector.html">AnimationVector</a></code>.</p>
+          <p>Creates a <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html">VectorizedSpringSpec</a></code> that uses the same spring constants (i.e. <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#VectorizedSpringSpec(kotlin.Float,kotlin.Float,androidx.compose.animation.core.AnimationVector)">dampingRatio</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#VectorizedSpringSpec(kotlin.Float,kotlin.Float,androidx.compose.animation.core.AnimationVector)">stiffness</a></code> on all dimensions. The optional <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#VectorizedSpringSpec(kotlin.Float,kotlin.Float,androidx.compose.animation.core.AnimationVector)">visibilityThreshold</a></code> defines when the animation should be considered to be visually close enough to target to stop. By default, <code><a href="/reference/kotlin/androidx/compose/animation/core/Spring.html#DefaultDisplacementThreshold">Spring.DefaultDisplacementThreshold</a></code> is used on all dimensions of the <code><a href="/reference/kotlin/androidx/compose/animation/core/AnimationVector.html">AnimationVector</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -240,13 +240,13 @@
                 <tr>
                   <td><code>dampingRatio:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = Spring.DampingRatioNoBouncy</code></td>
                   <td>
-                    <p>damping ratio of the spring. <code><a href="/reference/kotlin/androidx/compose/animation/core/Spring.html#DampingRatioNoBouncy()">Spring.DampingRatioNoBouncy</a></code> by default.</p>
+                    <p>damping ratio of the spring. <code><a href="/reference/kotlin/androidx/compose/animation/core/Spring.html#DampingRatioNoBouncy">Spring.DampingRatioNoBouncy</a></code> by default.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>stiffness:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = Spring.StiffnessMedium</code></td>
                   <td>
-                    <p>stiffness of the spring. <code><a href="/reference/kotlin/androidx/compose/animation/core/Spring.html#StiffnessMedium()">Spring.StiffnessMedium</a></code> by default.</p>
+                    <p>stiffness of the spring. <code><a href="/reference/kotlin/androidx/compose/animation/core/Spring.html#StiffnessMedium">Spring.StiffnessMedium</a></code> by default.</p>
                   </td>
                 </tr>
                 <tr>
@@ -265,29 +265,29 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getDampingRatio()"></a><a name="setDampingRatio()"></a><a name="getDampingRatio--"></a><a name="setDampingRatio--"></a>
+        <div class="api-item"><a name="getDampingRatio()"></a><a name="setDampingRatio()"></a><a name="getDampingRatio--"></a><a name="setDampingRatio--"></a><a name="dampingRatio()"></a><a name="dampingratio"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="dampingRatio()">dampingRatio</h3>
+              <h3 id="dampingRatio">dampingRatio</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#dampingRatio()">dampingRatio</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#dampingRatio">dampingRatio</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
         </div>
-        <div class="api-item"><a name="getStiffness()"></a><a name="setStiffness()"></a><a name="getStiffness--"></a><a name="setStiffness--"></a>
+        <div class="api-item"><a name="getStiffness()"></a><a name="setStiffness()"></a><a name="getStiffness--"></a><a name="setStiffness--"></a><a name="stiffness()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="stiffness()">stiffness</h3>
+              <h3 id="stiffness">stiffness</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#stiffness()">stiffness</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/VectorizedSpringSpec.html#stiffness">stiffness</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
         </div>
       </div>
     </devsite-filter >

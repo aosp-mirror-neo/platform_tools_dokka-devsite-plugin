@@ -8,8 +8,8 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="StartOffset">
       <meta itemprop="path" content="androidx.compose.animation.core">
-      <meta itemprop="property" content="offsetMillis()">
-      <meta itemprop="property" content="offsetType()">
+      <meta itemprop="property" content="offsetMillis">
+      <meta itemprop="property" content="offsetType">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -39,7 +39,7 @@
       </div>
     </devsite-filter >
     <hr>
-    <p>This class defines a start offset for <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#repeatable(kotlin.Int,androidx.compose.animation.core.DurationBasedAnimationSpec,androidx.compose.animation.core.RepeatMode,androidx.compose.animation.core.StartOffset)">repeatable</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#infiniteRepeatable(androidx.compose.animation.core.DurationBasedAnimationSpec,androidx.compose.animation.core.RepeatMode,androidx.compose.animation.core.StartOffset)">infiniteRepeatable</a></code>. There are two types of start offsets: <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay()">StartOffsetType.Delay</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#FastForward()">StartOffsetType.FastForward</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay()">StartOffsetType.Delay</a></code> delays the start of the animation, whereas <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#FastForward()">StartOffsetType.FastForward</a></code> fast forwards the animation to a given play time and starts it right away.</p>
+    <p>This class defines a start offset for <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#repeatable(kotlin.Int,androidx.compose.animation.core.DurationBasedAnimationSpec,androidx.compose.animation.core.RepeatMode,androidx.compose.animation.core.StartOffset)">repeatable</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#infiniteRepeatable(androidx.compose.animation.core.DurationBasedAnimationSpec,androidx.compose.animation.core.RepeatMode,androidx.compose.animation.core.StartOffset)">infiniteRepeatable</a></code>. There are two types of start offsets: <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay">StartOffsetType.Delay</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#FastForward">StartOffsetType.FastForward</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay">StartOffsetType.Delay</a></code> delays the start of the animation, whereas <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#FastForward">StartOffsetType.FastForward</a></code> fast forwards the animation to a given play time and starts it right away.</p>
     <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.StartOffset
@@ -148,7 +148,7 @@ Row {
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#offsetMillis()">offsetMillis</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#offsetMillis">offsetMillis</a></code></div>
                 <p>Returns the number of milliseconds to offset the start of the animation.</p>
               </td>
               <td>
@@ -158,7 +158,7 @@ Row {
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html">StartOffsetType</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#offsetType()">offsetType</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#offsetType">offsetType</a></code></div>
                 <p>Returns the offset type of the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html">StartOffset</a></code>.</p>
               </td>
               <td>
@@ -184,8 +184,8 @@ Row {
             </div>
           </div>
           <pre class="api-signature no-pretty-print"><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">StartOffset</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;offsetMillis:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;offsetType:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html">StartOffsetType</a> = StartOffsetType.Delay<br>)</pre>
-          <p>This creates a start offset for <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#repeatable(kotlin.Int,androidx.compose.animation.core.DurationBasedAnimationSpec,androidx.compose.animation.core.RepeatMode,androidx.compose.animation.core.StartOffset)">repeatable</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#infiniteRepeatable(androidx.compose.animation.core.DurationBasedAnimationSpec,androidx.compose.animation.core.RepeatMode,androidx.compose.animation.core.StartOffset)">infiniteRepeatable</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">offsetType</a></code> can be either of the following: <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay()">StartOffsetType.Delay</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#FastForward()">StartOffsetType.FastForward</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">offsetType</a></code> defaults to <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay()">StartOffsetType.Delay</a></code>.</p>
-          <p><code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay()">StartOffsetType.Delay</a></code> delays the start of the animation by <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">offsetMillis</a></code>, whereas <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#FastForward()">StartOffsetType.FastForward</a></code> starts the animation right away from <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">offsetMillis</a></code> in the animation.</p>
+          <p>This creates a start offset for <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#repeatable(kotlin.Int,androidx.compose.animation.core.DurationBasedAnimationSpec,androidx.compose.animation.core.RepeatMode,androidx.compose.animation.core.StartOffset)">repeatable</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#infiniteRepeatable(androidx.compose.animation.core.DurationBasedAnimationSpec,androidx.compose.animation.core.RepeatMode,androidx.compose.animation.core.StartOffset)">infiniteRepeatable</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">offsetType</a></code> can be either of the following: <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay">StartOffsetType.Delay</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#FastForward">StartOffsetType.FastForward</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">offsetType</a></code> defaults to <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay">StartOffsetType.Delay</a></code>.</p>
+          <p><code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#Delay">StartOffsetType.Delay</a></code> delays the start of the animation by <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">offsetMillis</a></code>, whereas <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html#FastForward">StartOffsetType.FastForward</a></code> starts the animation right away from <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#StartOffset(kotlin.Int,androidx.compose.animation.core.StartOffsetType)">offsetMillis</a></code> in the animation.</p>
         </div>
       </div>
     </devsite-filter >
@@ -193,30 +193,30 @@ Row {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getOffsetMillis()"></a><a name="setOffsetMillis()"></a><a name="getOffsetMillis--"></a><a name="setOffsetMillis--"></a>
+        <div class="api-item"><a name="getOffsetMillis()"></a><a name="setOffsetMillis()"></a><a name="getOffsetMillis--"></a><a name="setOffsetMillis--"></a><a name="offsetMillis()"></a><a name="offsetmillis"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="offsetMillis()">offsetMillis</h3>
+              <h3 id="offsetMillis">offsetMillis</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#offsetMillis()">offsetMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#offsetMillis">offsetMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>Returns the number of milliseconds to offset the start of the animation.</p>
         </div>
-        <div class="api-item"><a name="getOffsetType()"></a><a name="setOffsetType()"></a><a name="getOffsetType--"></a><a name="setOffsetType--"></a>
+        <div class="api-item"><a name="getOffsetType()"></a><a name="setOffsetType()"></a><a name="getOffsetType--"></a><a name="setOffsetType--"></a><a name="offsetType()"></a><a name="offsettype"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="offsetType()">offsetType</h3>
+              <h3 id="offsetType">offsetType</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#offsetType()">offsetType</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html">StartOffsetType</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html#offsetType">offsetType</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/StartOffsetType.html">StartOffsetType</a></pre>
           <p>Returns the offset type of the provided <code><a href="/reference/kotlin/androidx/compose/animation/core/StartOffset.html">StartOffset</a></code>.</p>
         </div>
       </div>

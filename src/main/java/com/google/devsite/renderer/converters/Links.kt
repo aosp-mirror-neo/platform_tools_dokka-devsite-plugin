@@ -29,16 +29,34 @@ import org.jetbrains.dokka.links.Vararg
 /**
  * Returns the anchor for a symbol, without the leading #.
  *
- * The default format is in Java 12 style: `foo(Foo,Bar)`.
+ * The default format is in Java 12 style: `foo(Foo,Bar)` for functions and `foo` for properties.
+ *
+ * If [openOverride] and [closeOverride] are specified, they will be used to open and close both the
+ * receiver string (for extensions) and parameter string. If they are not specified, "(" and ")"
+ * will be used for the receiver string for all callables, and the parameter string for functions.
+ * There is no parameter string for properties if the open/close overrides are not specified.
  */
 internal fun Callable.anchor(
-    open: String = "(",
+    openOverride: String? = null,
     separator: String = ",",
-    close: String = ")",
+    closeOverride: String? = null,
 ): String {
+    if ((openOverride == null) != (closeOverride == null)) {
+        error("`openOverride` and `closeOverride` must be both null or both non-null")
+    }
+    val open = openOverride ?: "("
+    val close = closeOverride ?: ")"
+
     val receiverStr = if (receiver == null) "" else "$open${receiver!!.name()}$close."
-    val signature = params.joinToString(separator) { it.name() }
-    return "$receiverStr$name$open$signature$close"
+    val paramsString =
+        if (isProperty) {
+            // Properties don't have parameters, only include open/close if explicitly requested
+            openOverride?.let { open + close }.orEmpty()
+        } else {
+            // Function, generate parameter string
+            open + params.joinToString(separator) { it.name() } + close
+        }
+    return "$receiverStr$name$paramsString"
 }
 
 private fun TypeReference.name(): String =

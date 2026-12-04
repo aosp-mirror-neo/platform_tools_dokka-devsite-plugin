@@ -10,8 +10,8 @@
       <meta itemprop="path" content="androidx.compose.animation.core">
       <meta itemprop="property" content="getValueFromNanos(kotlin.Long,androidx.compose.animation.core.AnimationVector,androidx.compose.animation.core.AnimationVector,androidx.compose.animation.core.AnimationVector)">
       <meta itemprop="property" content="getVelocityFromNanos(kotlin.Long,androidx.compose.animation.core.AnimationVector,androidx.compose.animation.core.AnimationVector,androidx.compose.animation.core.AnimationVector)">
-      <meta itemprop="property" content="delayMillis()">
-      <meta itemprop="property" content="durationMillis()">
+      <meta itemprop="property" content="delayMillis">
+      <meta itemprop="property" content="durationMillis">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -41,8 +41,8 @@
       </div>
     </devsite-filter >
     <hr>
-    <p><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html">VectorizedKeyframesSpec</a></code> class manages the animation based on the values defined at different timestamps in the duration of the animation (i.e. different keyframes). Each keyframe can be provided via <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#keyframes()">keyframes</a></code> parameter. <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html">VectorizedKeyframesSpec</a></code> allows very specific animation definitions with a precision to millisecond.</p>
-    <p>Here's an example of creating a <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html">VectorizedKeyframesSpec</a></code> animation: (<code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#keyframes()">keyframes</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesSpec.KeyframesSpecConfig.html">KeyframesSpec.KeyframesSpecConfig</a></code> could make defining key frames much more readable.)</p>
+    <p><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html">VectorizedKeyframesSpec</a></code> class manages the animation based on the values defined at different timestamps in the duration of the animation (i.e. different keyframes). Each keyframe can be provided via <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#keyframes">keyframes</a></code> parameter. <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html">VectorizedKeyframesSpec</a></code> allows very specific animation definitions with a precision to millisecond.</p>
+    <p>Here's an example of creating a <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html">VectorizedKeyframesSpec</a></code> animation: (<code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#keyframes">keyframes</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/KeyframesSpec.KeyframesSpecConfig.html">KeyframesSpec.KeyframesSpecConfig</a></code> could make defining key frames much more readable.)</p>
     <pre class="prettyprint">val delay = 120
 val startValue = AnimationVector3D(100f, 200f, 300f)
 val endValue = AnimationVector3D(200f, 100f, 0f)
@@ -54,7 +54,7 @@ val keyframes = VectorizedKeyframesSpec<AnimationVector3D>(
      durationMillis = 200,
      delayMillis = delay
 )</pre>
-    <p>The interpolation between each value is dictated by <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframeSpecElementInfo.html#arcMode()">VectorizedKeyframeSpecElementInfo.arcMode</a></code> on each keyframe. If no keyframe information is provided, <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#initialArcMode()">initialArcMode</a></code> is used.</p>
+    <p>The interpolation between each value is dictated by <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframeSpecElementInfo.html#arcMode">VectorizedKeyframeSpecElementInfo.arcMode</a></code> on each keyframe. If no keyframe information is provided, <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#initialArcMode">initialArcMode</a></code> is used.</p>
     <div class="devsite-table-wrapper">
       <table class="responsive">
         <colgroup>
@@ -154,7 +154,7 @@ val keyframes = VectorizedKeyframesSpec<AnimationVector3D>(
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#delayMillis()">delayMillis</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#delayMillis">delayMillis</a></code></div>
                 <p>delay defines the amount of time that animation can be delayed.</p>
               </td>
               <td>
@@ -164,7 +164,7 @@ val keyframes = VectorizedKeyframesSpec<AnimationVector3D>(
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#durationMillis()">durationMillis</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#durationMillis">durationMillis</a></code></div>
                 <p>duration is the amount of time while animation is not yet finished.</p>
               </td>
               <td>
@@ -262,7 +262,7 @@ val keyframes = VectorizedKeyframesSpec<AnimationVector3D>(
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedFiniteAnimationSpec.html#isInfinite()">isInfinite</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedFiniteAnimationSpec.html#isInfinite">isInfinite</a></code></div>
                           <p>Whether or not the <code><a href="/reference/kotlin/androidx/compose/animation/core/VectorizedAnimationSpec.html">VectorizedAnimationSpec</a></code> specifies an infinite animation.</p>
                         </td>
                         <td>
@@ -424,30 +424,30 @@ val keyframes = VectorizedKeyframesSpec<AnimationVector3D>(
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getDelayMillis()"></a><a name="setDelayMillis()"></a><a name="getDelayMillis--"></a><a name="setDelayMillis--"></a>
+        <div class="api-item"><a name="getDelayMillis()"></a><a name="setDelayMillis()"></a><a name="getDelayMillis--"></a><a name="setDelayMillis--"></a><a name="delayMillis()"></a><a name="delaymillis"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="delayMillis()">delayMillis</h3>
+              <h3 id="delayMillis">delayMillis</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#delayMillis()">delayMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#delayMillis">delayMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>delay defines the amount of time that animation can be delayed.</p>
         </div>
-        <div class="api-item"><a name="getDurationMillis()"></a><a name="setDurationMillis()"></a><a name="getDurationMillis--"></a><a name="setDurationMillis--"></a>
+        <div class="api-item"><a name="getDurationMillis()"></a><a name="setDurationMillis()"></a><a name="getDurationMillis--"></a><a name="setDurationMillis--"></a><a name="durationMillis()"></a><a name="durationmillis"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="durationMillis()">durationMillis</h3>
+              <h3 id="durationMillis">durationMillis</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#durationMillis()">durationMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/VectorizedKeyframesSpec.html#durationMillis">durationMillis</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>duration is the amount of time while animation is not yet finished.</p>
         </div>
       </div>

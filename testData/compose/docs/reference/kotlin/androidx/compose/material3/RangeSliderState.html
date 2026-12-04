@@ -8,11 +8,11 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="RangeSliderState">
       <meta itemprop="path" content="androidx.compose.material3">
-      <meta itemprop="property" content="activeRangeEnd()">
-      <meta itemprop="property" content="activeRangeStart()">
-      <meta itemprop="property" content="onValueChangeFinished()">
-      <meta itemprop="property" content="steps()">
-      <meta itemprop="property" content="valueRange()">
+      <meta itemprop="property" content="activeRangeEnd">
+      <meta itemprop="property" content="activeRangeStart">
+      <meta itemprop="property" content="onValueChangeFinished">
+      <meta itemprop="property" content="steps">
+      <meta itemprop="property" content="valueRange">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -86,7 +86,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#activeRangeEnd()">activeRangeEnd</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#activeRangeEnd">activeRangeEnd</a></code></div>
                 <p><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code> that indicates the end of the current active range for the <code><a href="/reference/kotlin/androidx/compose/material3/RangeSlider.composable.html#RangeSlider(kotlin.ranges.ClosedFloatingPointRange,kotlin.Function1,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.ranges.ClosedFloatingPointRange,kotlin.Int,kotlin.Function0,androidx.compose.material3.SliderColors)">RangeSlider</a></code>.</p>
               </td>
               <td>
@@ -96,7 +96,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#activeRangeStart()">activeRangeStart</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#activeRangeStart">activeRangeStart</a></code></div>
                 <p><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code> that indicates the start of the current active range for the <code><a href="/reference/kotlin/androidx/compose/material3/RangeSlider.composable.html#RangeSlider(kotlin.ranges.ClosedFloatingPointRange,kotlin.Function1,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.ranges.ClosedFloatingPointRange,kotlin.Int,kotlin.Function0,androidx.compose.material3.SliderColors)">RangeSlider</a></code>.</p>
               </td>
               <td>
@@ -106,7 +106,7 @@
             <tr>
               <td><code>(() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#onValueChangeFinished()">onValueChangeFinished</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#onValueChangeFinished">onValueChangeFinished</a></code></div>
                 <p>lambda to be invoked when value change has ended.</p>
               </td>
               <td>
@@ -116,7 +116,7 @@
             <tr>
               <td><code>@<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-int-range/index.html">IntRange</a> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#steps()">steps</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#steps">steps</a></code></div>
                 <p>if positive, specifies the amount of discrete allowable values (in addition to the endpoints of the value range).</p>
               </td>
               <td>
@@ -126,7 +126,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-closed-floating-point-range/index.html">ClosedFloatingPointRange</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#valueRange()">valueRange</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#valueRange">valueRange</a></code></div>
                 <p>range of values that Range Slider values can take.</p>
               </td>
               <td>
@@ -167,13 +167,13 @@
                 <tr>
                   <td><code>activeRangeStart:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 0.0f</code></td>
                   <td>
-                    <p><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code> that indicates the initial start of the active range of the slider. If outside of <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#valueRange()">valueRange</a></code> provided, value will be coerced to this range.</p>
+                    <p><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code> that indicates the initial start of the active range of the slider. If outside of <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#valueRange">valueRange</a></code> provided, value will be coerced to this range.</p>
                   </td>
                 </tr>
                 <tr>
                   <td><code>activeRangeEnd:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a> = 1.0f</code></td>
                   <td>
-                    <p><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code> that indicates the initial end of the active range of the slider. If outside of <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#valueRange()">valueRange</a></code> provided, value will be coerced to this range.</p>
+                    <p><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code> that indicates the initial end of the active range of the slider. If outside of <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#valueRange">valueRange</a></code> provided, value will be coerced to this range.</p>
                   </td>
                 </tr>
                 <tr>
@@ -185,7 +185,7 @@
                 <tr>
                   <td><code>onValueChangeFinished:&nbsp;(() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)? = null</code></td>
                   <td>
-                    <p>lambda to be invoked when value change has ended. This callback shouldn't be used to update the range slider values (use <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#onValueChange()">onValueChange</a></code> for that), but rather to know when the user has completed selecting a new value by ending a drag or a click.</p>
+                    <p>lambda to be invoked when value change has ended. This callback shouldn't be used to update the range slider values (use <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#onValueChange">onValueChange</a></code> for that), but rather to know when the user has completed selecting a new value by ending a drag or a click.</p>
                   </td>
                 </tr>
                 <tr>
@@ -204,69 +204,69 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getActiveRangeEnd()"></a><a name="setActiveRangeEnd()"></a><a name="getActiveRangeEnd--"></a><a name="setActiveRangeEnd--"></a>
+        <div class="api-item"><a name="getActiveRangeEnd()"></a><a name="setActiveRangeEnd()"></a><a name="getActiveRangeEnd--"></a><a name="setActiveRangeEnd--"></a><a name="activeRangeEnd()"></a><a name="activerangeend"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="activeRangeEnd()">activeRangeEnd</h3>
+              <h3 id="activeRangeEnd">activeRangeEnd</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#activeRangeEnd()">activeRangeEnd</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#activeRangeEnd">activeRangeEnd</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code> that indicates the end of the current active range for the <code><a href="/reference/kotlin/androidx/compose/material3/RangeSlider.composable.html#RangeSlider(kotlin.ranges.ClosedFloatingPointRange,kotlin.Function1,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.ranges.ClosedFloatingPointRange,kotlin.Int,kotlin.Function0,androidx.compose.material3.SliderColors)">RangeSlider</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getActiveRangeStart()"></a><a name="setActiveRangeStart()"></a><a name="getActiveRangeStart--"></a><a name="setActiveRangeStart--"></a>
+        <div class="api-item"><a name="getActiveRangeStart()"></a><a name="setActiveRangeStart()"></a><a name="getActiveRangeStart--"></a><a name="setActiveRangeStart--"></a><a name="activeRangeStart()"></a><a name="activerangestart"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="activeRangeStart()">activeRangeStart</h3>
+              <h3 id="activeRangeStart">activeRangeStart</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#activeRangeStart()">activeRangeStart</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#activeRangeStart">activeRangeStart</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code> that indicates the start of the current active range for the <code><a href="/reference/kotlin/androidx/compose/material3/RangeSlider.composable.html#RangeSlider(kotlin.ranges.ClosedFloatingPointRange,kotlin.Function1,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.ranges.ClosedFloatingPointRange,kotlin.Int,kotlin.Function0,androidx.compose.material3.SliderColors)">RangeSlider</a></code>.</p>
         </div>
-        <div class="api-item"><a name="getOnValueChangeFinished()"></a><a name="setOnValueChangeFinished()"></a><a name="getOnValueChangeFinished--"></a><a name="setOnValueChangeFinished--"></a>
+        <div class="api-item"><a name="getOnValueChangeFinished()"></a><a name="setOnValueChangeFinished()"></a><a name="getOnValueChangeFinished--"></a><a name="setOnValueChangeFinished--"></a><a name="onValueChangeFinished()"></a><a name="onvaluechangefinished"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="onValueChangeFinished()">onValueChangeFinished</h3>
+              <h3 id="onValueChangeFinished">onValueChangeFinished</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#onValueChangeFinished()">onValueChangeFinished</a>:&nbsp;(() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</pre>
-          <p>lambda to be invoked when value change has ended. This callback shouldn't be used to update the range slider values (use <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#onValueChange()">onValueChange</a></code> for that), but rather to know when the user has completed selecting a new value by ending a drag or a click.</p>
+          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#onValueChangeFinished">onValueChangeFinished</a>:&nbsp;(() <span style="white-space: nowrap;">-&gt;</span> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a>)?</pre>
+          <p>lambda to be invoked when value change has ended. This callback shouldn't be used to update the range slider values (use <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#onValueChange">onValueChange</a></code> for that), but rather to know when the user has completed selecting a new value by ending a drag or a click.</p>
         </div>
-        <div class="api-item"><a name="getSteps()"></a><a name="setSteps()"></a><a name="getSteps--"></a><a name="setSteps--"></a>
+        <div class="api-item"><a name="getSteps()"></a><a name="setSteps()"></a><a name="getSteps--"></a><a name="setSteps--"></a><a name="steps()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="steps()">steps</h3>
+              <h3 id="steps">steps</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#steps()">steps</a>:&nbsp;@<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-int-range/index.html">IntRange</a> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#steps">steps</a>:&nbsp;@<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-int-range/index.html">IntRange</a> <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>if positive, specifies the amount of discrete allowable values (in addition to the endpoints of the value range). Step values are evenly distributed across the range. If 0, the range slider will behave continuously and allow any value from the range. Must not be negative.</p>
         </div>
-        <div class="api-item"><a name="getValueRange()"></a><a name="setValueRange()"></a><a name="getValueRange--"></a><a name="setValueRange--"></a>
+        <div class="api-item"><a name="getValueRange()"></a><a name="setValueRange()"></a><a name="getValueRange--"></a><a name="setValueRange--"></a><a name="valueRange()"></a><a name="valuerange"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="valueRange()">valueRange</h3>
+              <h3 id="valueRange">valueRange</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#valueRange()">valueRange</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-closed-floating-point-range/index.html">ClosedFloatingPointRange</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#valueRange">valueRange</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-closed-floating-point-range/index.html">ClosedFloatingPointRange</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>&gt;</pre>
           <p>range of values that Range Slider values can take. <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#RangeSliderState(kotlin.Float,kotlin.Float,kotlin.Int,kotlin.Function0,kotlin.ranges.ClosedFloatingPointRange)">activeRangeStart</a></code> and <code><a href="/reference/kotlin/androidx/compose/material3/RangeSliderState.html#RangeSliderState(kotlin.Float,kotlin.Float,kotlin.Int,kotlin.Function0,kotlin.ranges.ClosedFloatingPointRange)">activeRangeEnd</a></code> will be coerced to this range.</p>
         </div>
       </div>

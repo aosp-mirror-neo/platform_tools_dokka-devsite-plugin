@@ -10,10 +10,10 @@
       <meta itemprop="path" content="androidx.compose.ui.input.pointer">
       <meta itemprop="property" content="component1()">
       <meta itemprop="property" content="copy(kotlin.collections.List,android.view.MotionEvent)">
-      <meta itemprop="property" content="buttons()">
-      <meta itemprop="property" content="changes()">
-      <meta itemprop="property" content="keyboardModifiers()">
-      <meta itemprop="property" content="type()">
+      <meta itemprop="property" content="buttons">
+      <meta itemprop="property" content="changes">
+      <meta itemprop="property" content="keyboardModifiers">
+      <meta itemprop="property" content="type">
       <meta itemprop="property" content="(androidx.compose.ui.input.pointer.PointerEvent).calculateCentroid(kotlin.Boolean)">
       <meta itemprop="property" content="(androidx.compose.ui.input.pointer.PointerEvent).calculateCentroidSize(kotlin.Boolean)">
       <meta itemprop="property" content="(androidx.compose.ui.input.pointer.PointerEvent).calculatePan()">
@@ -130,7 +130,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerButtons.html">PointerButtons</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#buttons()">buttons</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#buttons">buttons</a></code></div>
                 <p>The state of buttons (e.g. mouse or stylus buttons) during this event.</p>
               </td>
               <td>
@@ -142,7 +142,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a>&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#changes()">changes</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#changes">changes</a></code></div>
                 <p>The changes.</p>
               </td>
               <td>
@@ -154,7 +154,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerKeyboardModifiers.html">PointerKeyboardModifiers</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#keyboardModifiers()">keyboardModifiers</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#keyboardModifiers">keyboardModifiers</a></code></div>
                 <p>The state of modifier keys during this event.</p>
               </td>
               <td>
@@ -166,7 +166,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEventType.html">PointerEventType</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#type()">type</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#type">type</a></code></div>
                 <p>The primary reason the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a></code> was sent.</p>
               </td>
               <td>
@@ -227,7 +227,7 @@
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a>.<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateRotation()">calculateRotation</a>()</code></div>
-                <p>Returns the rotation, in degrees, of the pointers between the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition()">PointerInputChange.previousPosition</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">PointerInputChange.position</a></code> states.</p>
+                <p>Returns the rotation, in degrees, of the pointers between the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition">PointerInputChange.previousPosition</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">PointerInputChange.position</a></code> states.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -237,7 +237,7 @@
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a>.<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateZoom()">calculateZoom</a>()</code></div>
-                <p>Uses the change of the centroid size between the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition()">PointerInputChange.previousPosition</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">PointerInputChange.position</a></code> to determine how much zoom was intended.</p>
+                <p>Uses the change of the centroid size between the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition">PointerInputChange.previousPosition</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">PointerInputChange.position</a></code> to determine how much zoom was intended.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -321,10 +321,10 @@
       <div class="list">
         <h2 data-title="platform-Common/All, platform-Android/JVM">Public properties
           <!--platform-Common/All, platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getButtons()"></a><a name="setButtons()"></a><a name="getButtons--"></a><a name="setButtons--"></a>
+        <div class="api-item"><a name="getButtons()"></a><a name="setButtons()"></a><a name="getButtons--"></a><a name="setButtons--"></a><a name="buttons()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="buttons()">buttons</h3>
+              <h3 id="buttons">buttons</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -332,13 +332,13 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#buttons()">buttons</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerButtons.html">PointerButtons</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#buttons">buttons</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerButtons.html">PointerButtons</a></pre>
           <p>The state of buttons (e.g. mouse or stylus buttons) during this event.</p>
         </div>
-        <div class="api-item"><a name="getChanges()"></a><a name="setChanges()"></a><a name="getChanges--"></a><a name="setChanges--"></a>
+        <div class="api-item"><a name="getChanges()"></a><a name="setChanges()"></a><a name="getChanges--"></a><a name="setChanges--"></a><a name="changes()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="changes()">changes</h3>
+              <h3 id="changes">changes</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -346,13 +346,13 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#changes()">changes</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a>&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#changes">changes</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html">PointerInputChange</a>&gt;</pre>
           <p>The changes.</p>
         </div>
-        <div class="api-item"><a name="getKeyboardModifiers()"></a><a name="setKeyboardModifiers()"></a><a name="getKeyboardModifiers--"></a><a name="setKeyboardModifiers--"></a>
+        <div class="api-item"><a name="getKeyboardModifiers()"></a><a name="setKeyboardModifiers()"></a><a name="getKeyboardModifiers--"></a><a name="setKeyboardModifiers--"></a><a name="keyboardModifiers()"></a><a name="keyboardmodifiers"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="keyboardModifiers()">keyboardModifiers</h3>
+              <h3 id="keyboardModifiers">keyboardModifiers</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -360,13 +360,13 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#keyboardModifiers()">keyboardModifiers</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerKeyboardModifiers.html">PointerKeyboardModifiers</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#keyboardModifiers">keyboardModifiers</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerKeyboardModifiers.html">PointerKeyboardModifiers</a></pre>
           <p>The state of modifier keys during this event.</p>
         </div>
-        <div class="api-item"><a name="getType()"></a><a name="setType()"></a><a name="getType--"></a><a name="setType--"></a>
+        <div class="api-item"><a name="getType()"></a><a name="setType()"></a><a name="getType--"></a><a name="setType--"></a><a name="type()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="type()">type</h3>
+              <h3 id="type">type</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
@@ -374,7 +374,7 @@
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#type()">type</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEventType.html">PointerEventType</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#type">type</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEventType.html">PointerEventType</a></pre>
           <p>The primary reason the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a></code> was sent.</p>
         </div>
       </div>
@@ -394,7 +394,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a>.<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateCentroid(kotlin.Boolean)">calculateCentroid</a>(useCurrent:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = true):&nbsp;<a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html">Offset</a></pre>
-          <p>Returns the centroid of all pointers that are down and were previously down. If no pointers are down, <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified()">Offset.Unspecified</a></code> is returned. If <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/package-summary.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateCentroid(kotlin.Boolean)">useCurrent</a></code> is <code>true</code>, the centroid of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">PointerInputChange.position</a></code> is returned and if <code>false</code>, the centroid of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition()">PointerInputChange.previousPosition</a></code> is returned. Only pointers that are down in both the previous and current state are used to calculate the centroid.</p>
+          <p>Returns the centroid of all pointers that are down and were previously down. If no pointers are down, <code><a href="/reference/kotlin/androidx/compose/ui/geometry/Offset.html#Unspecified">Offset.Unspecified</a></code> is returned. If <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/package-summary.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateCentroid(kotlin.Boolean)">useCurrent</a></code> is <code>true</code>, the centroid of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">PointerInputChange.position</a></code> is returned and if <code>false</code>, the centroid of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition">PointerInputChange.previousPosition</a></code> is returned. Only pointers that are down in both the previous and current state are used to calculate the centroid.</p>
           <p>Example Usage:</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.foundation.gestures.awaitEachGesture
@@ -451,7 +451,7 @@ Box(
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a>.<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateCentroidSize(kotlin.Boolean)">calculateCentroidSize</a>(useCurrent:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = true):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
-          <p>Returns the average distance from the centroid for all pointers that are currently and were previously down. If no pointers are down, <code>0</code> is returned. If <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/package-summary.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateCentroidSize(kotlin.Boolean)">useCurrent</a></code> is <code>true</code>, the size of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">PointerInputChange.position</a></code> is returned and if <code>false</code>, the size of <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition()">PointerInputChange.previousPosition</a></code> is returned. Only pointers that are down in both the previous and current state are used to calculate the centroid size.</p>
+          <p>Returns the average distance from the centroid for all pointers that are currently and were previously down. If no pointers are down, <code>0</code> is returned. If <code><a href="/reference/kotlin/androidx/compose/foundation/gestures/package-summary.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateCentroidSize(kotlin.Boolean)">useCurrent</a></code> is <code>true</code>, the size of the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">PointerInputChange.position</a></code> is returned and if <code>false</code>, the size of <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition">PointerInputChange.previousPosition</a></code> is returned. Only pointers that are down in both the previous and current state are used to calculate the centroid size.</p>
           <p>Example Usage:</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.foundation.gestures.awaitEachGesture
@@ -559,7 +559,7 @@ Box(
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a>.<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateRotation()">calculateRotation</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
-          <p>Returns the rotation, in degrees, of the pointers between the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition()">PointerInputChange.previousPosition</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">PointerInputChange.position</a></code> states. Only the pointers that are down in both previous and current states are considered.</p>
+          <p>Returns the rotation, in degrees, of the pointers between the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition">PointerInputChange.previousPosition</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">PointerInputChange.position</a></code> states. Only the pointers that are down in both previous and current states are considered.</p>
           <p>Example Usage:</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.foundation.background
@@ -604,7 +604,7 @@ Box(
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html">PointerEvent</a>.<a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerEvent.html#(androidx.compose.ui.input.pointer.PointerEvent).calculateZoom()">calculateZoom</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
-          <p>Uses the change of the centroid size between the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition()">PointerInputChange.previousPosition</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position()">PointerInputChange.position</a></code> to determine how much zoom was intended.</p>
+          <p>Uses the change of the centroid size between the <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#previousPosition">PointerInputChange.previousPosition</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/input/pointer/PointerInputChange.html#position">PointerInputChange.position</a></code> to determine how much zoom was intended.</p>
           <p>Example Usage:</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.foundation.background

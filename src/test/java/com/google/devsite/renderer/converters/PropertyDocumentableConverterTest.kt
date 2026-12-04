@@ -159,7 +159,7 @@ internal class PropertyDocumentableConverterTest(displayLanguage: Language) :
 
         assertPath(
             signature.data.name.data.url,
-            "androidx/example/package-summary.html#(kotlin.collections.List).foo()",
+            "androidx/example/package-summary.html#(kotlin.collections.List).foo",
         )
     }
 
@@ -261,19 +261,22 @@ internal class PropertyDocumentableConverterTest(displayLanguage: Language) :
     fun `Property detail component has correct anchors`() {
         val detail =
             """
-            |val <T : Number> List<T>.foo
+            |val <T : Number> List<T>.fooBar
         """
                 .render()
                 .detail()
 
         assertThat(detail.data.anchors)
             .containsExactly(
-                "(kotlin.collections.List).foo()",
-                "(kotlin.collections.List).getFoo()",
-                "(kotlin.collections.List).setFoo()",
-                "-kotlin.collections.List-.getFoo--",
-                "-kotlin.collections.List-.setFoo--",
+                "(kotlin.collections.List).fooBar",
+                "(kotlin.collections.List).getFooBar()",
+                "(kotlin.collections.List).setFooBar()",
+                "-kotlin.collections.List-.getFooBar--",
+                "-kotlin.collections.List-.setFooBar--",
+                "(kotlin.collections.List).fooBar()",
+                "foobar",
             )
+            .inOrder()
     }
 
     @Test

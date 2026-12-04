@@ -11,7 +11,7 @@
       <meta itemprop="property" content="pause()">
       <meta itemprop="property" content="resume()">
       <meta itemprop="property" content="withFrameNanos(kotlin.Function1)">
-      <meta itemprop="property" content="isPaused()">
+      <meta itemprop="property" content="isPaused">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -42,8 +42,8 @@
     </devsite-filter >
     <hr>
     <p>A <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code> wrapper that can be <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#pause()">pause</a></code>d and <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#resume()">resume</a></code>d.</p>
-    <p>A paused clock will not dispatch <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> events until it is resumed. Pausing a clock does <b>not</b> stop or change the frame times reported to <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> calls; the clock times reported will always remain consistent with <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#frameClock()">frameClock</a></code>.</p>
-    <p><code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html">PausableMonotonicFrameClock</a></code> should be used in cases where frames should not be produced under some conditions, such as when a window hosting a UI is not currently visible. As clock times are not altered from the source <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#frameClock()">frameClock</a></code>, animations in progress may be fully complete by the time the clock is resumed and a new frame is produced.</p>
+    <p>A paused clock will not dispatch <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> events until it is resumed. Pausing a clock does <b>not</b> stop or change the frame times reported to <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> calls; the clock times reported will always remain consistent with <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#frameClock">frameClock</a></code>.</p>
+    <p><code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html">PausableMonotonicFrameClock</a></code> should be used in cases where frames should not be produced under some conditions, such as when a window hosting a UI is not currently visible. As clock times are not altered from the source <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#frameClock">frameClock</a></code>, animations in progress may be fully complete by the time the clock is resumed and a new frame is produced.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <devsite-filter  select-el-container-id="platform">
@@ -135,7 +135,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#isPaused()">isPaused</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#isPaused">isPaused</a></code></div>
                 <p><code>true</code> if this clock is currently <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#pause()">paused</a></code> or <code>false</code> if this clock is currently <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#resume()">resumed</a></code>.</p>
               </td>
               <td>
@@ -249,7 +249,7 @@
                       <tr>
                         <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.coroutines/-coroutine-context/-key/index.html">CoroutineContext.Key</a>&lt;*&gt;</code></td>
                         <td>
-                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html#key()">key</a></code></div>
+                          <div><code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html#key">key</a></code></div>
                         </td>
                         <td>
                           <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -297,7 +297,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#pause()">pause</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Pause the generation of frames. Pausing a clock that is already paused has no effect. While the clock is paused any calls to <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> will suspend until the clock is resumed before delegating to the wrapped <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#frameClock()">frameClock</a></code>'s <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> method. Call <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#resume()">resume</a></code> to resume generating frames.</p>
+          <p>Pause the generation of frames. Pausing a clock that is already paused has no effect. While the clock is paused any calls to <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> will suspend until the clock is resumed before delegating to the wrapped <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#frameClock">frameClock</a></code>'s <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> method. Call <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#resume()">resume</a></code> to resume generating frames.</p>
         </div>
         <div class="api-item"><a name="resume--"></a><a name="resume"></a>
           <div class="api-name-block">
@@ -310,7 +310,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#resume()">resume</a>():&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Resume the generation of frames. Any queued calls to <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> will resume and delegate to the wrapped <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#frameClock()">frameClock</a></code>'s <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> method.</p>
+          <p>Resume the generation of frames. Any queued calls to <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> will resume and delegate to the wrapped <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#frameClock">frameClock</a></code>'s <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> method.</p>
         </div>
         <div class="api-item"><a name="withFrameNanos-kotlin.Function1-"></a><a name="withframenanos"></a>
           <div class="api-name-block">
@@ -333,17 +333,17 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getIsPaused()"></a><a name="setIsPaused()"></a><a name="getIsPaused--"></a><a name="setIsPaused--"></a>
+        <div class="api-item"><a name="getIsPaused()"></a><a name="setIsPaused()"></a><a name="getIsPaused--"></a><a name="setIsPaused--"></a><a name="isPaused()"></a><a name="ispaused"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="isPaused()">isPaused</h3>
+              <h3 id="isPaused">isPaused</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#isPaused()">isPaused</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#isPaused">isPaused</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p><code>true</code> if this clock is currently <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#pause()">paused</a></code> or <code>false</code> if this clock is currently <code><a href="/reference/kotlin/androidx/compose/runtime/PausableMonotonicFrameClock.html#resume()">resumed</a></code>. A PausableMonotonicFrameClock is not paused at construction time.</p>
         </div>
       </div>

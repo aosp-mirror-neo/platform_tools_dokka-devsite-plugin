@@ -8,10 +8,10 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="ContentTransform">
       <meta itemprop="path" content="androidx.compose.animation">
-      <meta itemprop="property" content="initialContentExit()">
-      <meta itemprop="property" content="sizeTransform()">
-      <meta itemprop="property" content="targetContentEnter()">
-      <meta itemprop="property" content="targetContentZIndex()">
+      <meta itemprop="property" content="initialContentExit">
+      <meta itemprop="property" content="sizeTransform">
+      <meta itemprop="property" content="targetContentEnter">
+      <meta itemprop="property" content="targetContentZIndex">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -42,7 +42,7 @@
     </devsite-filter >
     <hr>
     <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html">ContentTransform</a></code> defines how the target content (i.e. content associated with target state) enters <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> and how the initial content disappears.</p>
-    <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentEnter()">targetContentEnter</a></code> defines the enter transition for the content associated with the new target state. It can be a combination of <code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#fadeIn(androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Float)">fadeIn</a></code>, <code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#slideIn(androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">slideIn</a></code>/<code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#slideInHorizontally(androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">slideInHorizontally</a></code> /<code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#slideInVertically(androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">slideInVertically</a></code>/<code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContentTransitionScope.html#slideIntoContainer(androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection,androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">AnimatedContentTransitionScope.slideIntoContainer</a></code>, and expand. Similarly, <code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#initialContentExit()">initialContentExit</a></code> supports a combination of <code><a href="/reference/kotlin/androidx/compose/animation/ExitTransition.html">ExitTransition</a></code> for animating out the initial content (i.e. outgoing content). If the initial content and target content are of different size, the <code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#ContentTransform(androidx.compose.animation.EnterTransition,androidx.compose.animation.ExitTransition,kotlin.Float,androidx.compose.animation.SizeTransform)">sizeTransform</a></code> will be triggered unless it's explicitly set to <code>null</code>. <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContentTransitionScope.html#slideIntoContainer(androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection,androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">AnimatedContentTransitionScope.slideIntoContainer</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContentTransitionScope.html#slideOutOfContainer(androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection,androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">AnimatedContentTransitionScope.slideOutOfContainer</a></code> can provide container-size-aware sliding in from the edge of the container, or sliding out to the edge of the container.</p>
+    <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentEnter">targetContentEnter</a></code> defines the enter transition for the content associated with the new target state. It can be a combination of <code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#fadeIn(androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Float)">fadeIn</a></code>, <code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#slideIn(androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">slideIn</a></code>/<code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#slideInHorizontally(androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">slideInHorizontally</a></code> /<code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#slideInVertically(androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">slideInVertically</a></code>/<code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContentTransitionScope.html#slideIntoContainer(androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection,androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">AnimatedContentTransitionScope.slideIntoContainer</a></code>, and expand. Similarly, <code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#initialContentExit">initialContentExit</a></code> supports a combination of <code><a href="/reference/kotlin/androidx/compose/animation/ExitTransition.html">ExitTransition</a></code> for animating out the initial content (i.e. outgoing content). If the initial content and target content are of different size, the <code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#ContentTransform(androidx.compose.animation.EnterTransition,androidx.compose.animation.ExitTransition,kotlin.Float,androidx.compose.animation.SizeTransform)">sizeTransform</a></code> will be triggered unless it's explicitly set to <code>null</code>. <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContentTransitionScope.html#slideIntoContainer(androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection,androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">AnimatedContentTransitionScope.slideIntoContainer</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContentTransitionScope.html#slideOutOfContainer(androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection,androidx.compose.animation.core.FiniteAnimationSpec,kotlin.Function1)">AnimatedContentTransitionScope.slideOutOfContainer</a></code> can provide container-size-aware sliding in from the edge of the container, or sliding out to the edge of the container.</p>
     <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html">ContentTransform</a></code> supports the zIndex definition when the content enters the <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> container via <code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#ContentTransform(androidx.compose.animation.EnterTransition,androidx.compose.animation.ExitTransition,kotlin.Float,androidx.compose.animation.SizeTransform)">targetContentZIndex</a></code>. By default, all content has a <code>0f</code> zIndex. Among content with the same zIndex, the incoming target content will be on top, as it will be placed last. However, this may not always be desired. zIndex can be specified to change that order. The content with higher zIndex guarantee to be placed on top of content with lower zIndex.</p>
     <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#ContentTransform(androidx.compose.animation.EnterTransition,androidx.compose.animation.ExitTransition,kotlin.Float,androidx.compose.animation.SizeTransform)">sizeTransform</a></code> manages the expanding and shrinking of the container if there is any size change as new content enters the <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> and old content leaves. Unlike <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedVisibility.composable.html#AnimatedVisibility(kotlin.Boolean,androidx.compose.ui.Modifier,androidx.compose.animation.EnterTransition,androidx.compose.animation.ExitTransition,kotlin.String,kotlin.Function1)">AnimatedVisibility</a></code>, for <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> it is generally more predictable to manage the size of the container using <code><a href="/reference/kotlin/androidx/compose/animation/SizeTransform.html">SizeTransform</a></code> than influencing the size using <code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#expandIn(androidx.compose.animation.core.FiniteAnimationSpec,androidx.compose.ui.Alignment,kotlin.Boolean,kotlin.Function1)">expandIn</a></code>/<code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#expandHorizontally(androidx.compose.animation.core.FiniteAnimationSpec,androidx.compose.ui.Alignment.Horizontal,kotlin.Boolean,kotlin.Function1)">expandHorizontally</a></code>/<code><a href="/reference/kotlin/androidx/compose/animation/package-summary.html#shrinkOut(androidx.compose.animation.core.FiniteAnimationSpec,androidx.compose.ui.Alignment,kotlin.Boolean,kotlin.Function1)">shrinkOut</a></code>, etc for each content. By default, <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#spring(kotlin.Float,kotlin.Float,kotlin.Any)">spring</a></code> will be used to animate any size change, and <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> will be clipped to the animated size. Both can be customized by supplying a different <code><a href="/reference/kotlin/androidx/compose/animation/SizeTransform.html">SizeTransform</a></code>. If no size animation is desired, <code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#ContentTransform(androidx.compose.animation.EnterTransition,androidx.compose.animation.ExitTransition,kotlin.Float,androidx.compose.animation.SizeTransform)">sizeTransform</a></code> can be set to <code>null</code>.</p>
     <pre class="prettyprint lang-kotlin">
@@ -161,7 +161,7 @@ val transitionSpec: AnimatedContentTransitionScope&lt;CartState&gt;.() -&gt; Con
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/animation/ExitTransition.html">ExitTransition</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#initialContentExit()">initialContentExit</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#initialContentExit">initialContentExit</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -170,8 +170,8 @@ val transitionSpec: AnimatedContentTransitionScope&lt;CartState&gt;.() -&gt; Con
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/animation/SizeTransform.html">SizeTransform</a>?</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform()">sizeTransform</a></code></div>
-                <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform()">sizeTransform</a></code> manages the expanding and shrinking of the container if there is any size change as new content enters the <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> and old content leaves.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform">sizeTransform</a></code></div>
+                <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform">sizeTransform</a></code> manages the expanding and shrinking of the container if there is any size change as new content enters the <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> and old content leaves.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -180,7 +180,7 @@ val transitionSpec: AnimatedContentTransitionScope&lt;CartState&gt;.() -&gt; Con
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/animation/EnterTransition.html">EnterTransition</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentEnter()">targetContentEnter</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentEnter">targetContentEnter</a></code></div>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -189,7 +189,7 @@ val transitionSpec: AnimatedContentTransitionScope&lt;CartState&gt;.() -&gt; Con
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentZIndex()">targetContentZIndex</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentZIndex">targetContentZIndex</a></code></div>
                 <p>This describes the zIndex of the new target content as it enters the container.</p>
               </td>
               <td>
@@ -222,54 +222,54 @@ val transitionSpec: AnimatedContentTransitionScope&lt;CartState&gt;.() -&gt; Con
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getInitialContentExit()"></a><a name="setInitialContentExit()"></a><a name="getInitialContentExit--"></a><a name="setInitialContentExit--"></a>
+        <div class="api-item"><a name="getInitialContentExit()"></a><a name="setInitialContentExit()"></a><a name="getInitialContentExit--"></a><a name="setInitialContentExit--"></a><a name="initialContentExit()"></a><a name="initialcontentexit"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="initialContentExit()">initialContentExit</h3>
+              <h3 id="initialContentExit">initialContentExit</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#initialContentExit()">initialContentExit</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ExitTransition.html">ExitTransition</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#initialContentExit">initialContentExit</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ExitTransition.html">ExitTransition</a></pre>
         </div>
-        <div class="api-item"><a name="getSizeTransform()"></a><a name="setSizeTransform()"></a><a name="getSizeTransform--"></a><a name="setSizeTransform--"></a>
+        <div class="api-item"><a name="getSizeTransform()"></a><a name="setSizeTransform()"></a><a name="getSizeTransform--"></a><a name="setSizeTransform--"></a><a name="sizeTransform()"></a><a name="sizetransform"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="sizeTransform()">sizeTransform</h3>
+              <h3 id="sizeTransform">sizeTransform</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform()">sizeTransform</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/SizeTransform.html">SizeTransform</a>?</pre>
-          <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform()">sizeTransform</a></code> manages the expanding and shrinking of the container if there is any size change as new content enters the <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> and old content leaves. By default, <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#spring(kotlin.Float,kotlin.Float,kotlin.Any)">spring</a></code> will be used to animate any size change, and <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> will be clipped to the animated size. Both can be customized by supplying a different <code><a href="/reference/kotlin/androidx/compose/animation/SizeTransform.html">SizeTransform</a></code>. If no size animation is desired, <code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform()">sizeTransform</a></code> can be set to <code>null</code>.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform">sizeTransform</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/SizeTransform.html">SizeTransform</a>?</pre>
+          <p><code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform">sizeTransform</a></code> manages the expanding and shrinking of the container if there is any size change as new content enters the <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> and old content leaves. By default, <code><a href="/reference/kotlin/androidx/compose/animation/core/package-summary.html#spring(kotlin.Float,kotlin.Float,kotlin.Any)">spring</a></code> will be used to animate any size change, and <code><a href="/reference/kotlin/androidx/compose/animation/AnimatedContent.composable.html#AnimatedContent(kotlin.Any,androidx.compose.ui.Modifier,kotlin.Function1,androidx.compose.ui.Alignment,kotlin.String,kotlin.Function1,kotlin.Function2)">AnimatedContent</a></code> will be clipped to the animated size. Both can be customized by supplying a different <code><a href="/reference/kotlin/androidx/compose/animation/SizeTransform.html">SizeTransform</a></code>. If no size animation is desired, <code><a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#sizeTransform">sizeTransform</a></code> can be set to <code>null</code>.</p>
         </div>
-        <div class="api-item"><a name="getTargetContentEnter()"></a><a name="setTargetContentEnter()"></a><a name="getTargetContentEnter--"></a><a name="setTargetContentEnter--"></a>
+        <div class="api-item"><a name="getTargetContentEnter()"></a><a name="setTargetContentEnter()"></a><a name="getTargetContentEnter--"></a><a name="setTargetContentEnter--"></a><a name="targetContentEnter()"></a><a name="targetcontententer"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="targetContentEnter()">targetContentEnter</h3>
+              <h3 id="targetContentEnter">targetContentEnter</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentEnter()">targetContentEnter</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/EnterTransition.html">EnterTransition</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentEnter">targetContentEnter</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/EnterTransition.html">EnterTransition</a></pre>
         </div>
-        <div class="api-item"><a name="getTargetContentZIndex()"></a><a name="setTargetContentZIndex()"></a><a name="getTargetContentZIndex--"></a><a name="setTargetContentZIndex--"></a>
+        <div class="api-item"><a name="getTargetContentZIndex()"></a><a name="setTargetContentZIndex()"></a><a name="getTargetContentZIndex--"></a><a name="setTargetContentZIndex--"></a><a name="targetContentZIndex()"></a><a name="targetcontentzindex"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="targetContentZIndex()">targetContentZIndex</h3>
+              <h3 id="targetContentZIndex">targetContentZIndex</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentZIndex()">targetContentZIndex</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/animation/ContentTransform.html#targetContentZIndex">targetContentZIndex</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>This describes the zIndex of the new target content as it enters the container. It defaults to 0f. Content with higher zIndex will be drawn over lower <code>zIndex</code>ed content. Among content with the same index, the target content will be placed on top.</p>
         </div>
       </div>

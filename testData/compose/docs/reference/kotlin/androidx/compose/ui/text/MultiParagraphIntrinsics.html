@@ -8,11 +8,11 @@
     <div itemscope="" itemtype="http://developers.google.com/ReferenceObject">
       <meta itemprop="name" content="MultiParagraphIntrinsics">
       <meta itemprop="path" content="androidx.compose.ui.text">
-      <meta itemprop="property" content="annotatedString()">
-      <meta itemprop="property" content="hasStaleResolvedFonts()">
-      <meta itemprop="property" content="maxIntrinsicWidth()">
-      <meta itemprop="property" content="minIntrinsicWidth()">
-      <meta itemprop="property" content="placeholders()">
+      <meta itemprop="property" content="annotatedString">
+      <meta itemprop="property" content="hasStaleResolvedFonts">
+      <meta itemprop="property" content="maxIntrinsicWidth">
+      <meta itemprop="property" content="minIntrinsicWidth">
+      <meta itemprop="property" content="placeholders">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -58,7 +58,7 @@
           <tr>
             <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-argument-exception/index.html">IllegalArgumentException</a></code></td>
             <td>
-              <p>if <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphStyle.html#textDirection()">ParagraphStyle.textDirection</a></code> is not set, or any of the <code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#placeholders()">placeholders</a></code> crosses paragraph boundary.</p>
+              <p>if <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphStyle.html#textDirection">ParagraphStyle.textDirection</a></code> is not set, or any of the <code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#placeholders">placeholders</a></code> crosses paragraph boundary.</p>
             </td>
           </tr>
         </tbody>
@@ -139,7 +139,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/text/AnnotatedString.html">AnnotatedString</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#annotatedString()">annotatedString</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#annotatedString">annotatedString</a></code></div>
                 <p>the text to be laid out</p>
               </td>
               <td>
@@ -149,7 +149,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#hasStaleResolvedFonts()">hasStaleResolvedFonts</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#hasStaleResolvedFonts">hasStaleResolvedFonts</a></code></div>
                 <p>Any <code><a href="/reference/kotlin/androidx/compose/ui/text/Paragraph.html">Paragraph</a></code> rendered using this <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphIntrinsics.html">ParagraphIntrinsics</a></code> will be measured and drawn using stale resolved fonts.</p>
               </td>
               <td>
@@ -159,7 +159,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#maxIntrinsicWidth()">maxIntrinsicWidth</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#maxIntrinsicWidth">maxIntrinsicWidth</a></code></div>
                 <p>Returns the smallest width beyond which increasing the width never decreases the height.</p>
               </td>
               <td>
@@ -169,7 +169,7 @@
             <tr>
               <td><code>open <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#minIntrinsicWidth()">minIntrinsicWidth</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#minIntrinsicWidth">minIntrinsicWidth</a></code></div>
                 <p>The width for text if all soft wrap opportunities were taken.</p>
               </td>
               <td>
@@ -179,7 +179,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/text/AnnotatedString.Range.html">AnnotatedString.Range</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a>&gt;&gt;</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#placeholders()">placeholders</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#placeholders">placeholders</a></code></div>
                 <p>a list of <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></code>s that specify ranges of text which will be skipped during layout and replaced with <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></code>.</p>
               </td>
               <td>
@@ -272,73 +272,73 @@
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getAnnotatedString()"></a><a name="setAnnotatedString()"></a><a name="getAnnotatedString--"></a><a name="setAnnotatedString--"></a>
+        <div class="api-item"><a name="getAnnotatedString()"></a><a name="setAnnotatedString()"></a><a name="getAnnotatedString--"></a><a name="setAnnotatedString--"></a><a name="annotatedString()"></a><a name="annotatedstring"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="annotatedString()">annotatedString</h3>
+              <h3 id="annotatedString">annotatedString</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#annotatedString()">annotatedString</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/AnnotatedString.html">AnnotatedString</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#annotatedString">annotatedString</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/AnnotatedString.html">AnnotatedString</a></pre>
           <p>the text to be laid out</p>
         </div>
-        <div class="api-item"><a name="getHasStaleResolvedFonts()"></a><a name="setHasStaleResolvedFonts()"></a><a name="getHasStaleResolvedFonts--"></a><a name="setHasStaleResolvedFonts--"></a>
+        <div class="api-item"><a name="getHasStaleResolvedFonts()"></a><a name="setHasStaleResolvedFonts()"></a><a name="getHasStaleResolvedFonts--"></a><a name="setHasStaleResolvedFonts--"></a><a name="hasStaleResolvedFonts()"></a><a name="hasstaleresolvedfonts"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="hasStaleResolvedFonts()">hasStaleResolvedFonts</h3>
+              <h3 id="hasStaleResolvedFonts">hasStaleResolvedFonts</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#hasStaleResolvedFonts()">hasStaleResolvedFonts</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#hasStaleResolvedFonts">hasStaleResolvedFonts</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Any <code><a href="/reference/kotlin/androidx/compose/ui/text/Paragraph.html">Paragraph</a></code> rendered using this <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphIntrinsics.html">ParagraphIntrinsics</a></code> will be measured and drawn using stale resolved fonts.</p>
           <p>If this is false, this <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphIntrinsics.html">ParagraphIntrinsics</a></code> is using the most current font resolution from <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.Resolver.html">FontFamily.Resolver</a></code>.</p>
           <p>If this is true, recreating this <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphIntrinsics.html">ParagraphIntrinsics</a></code> will use new fonts from <code><a href="/reference/kotlin/androidx/compose/ui/text/font/FontFamily.Resolver.html">FontFamily.Resolver</a></code> for both display and measurement. Recreating this <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphIntrinsics.html">ParagraphIntrinsics</a></code> and displaying the resulting <code><a href="/reference/kotlin/androidx/compose/ui/text/Paragraph.html">Paragraph</a></code> causes user-visible reflow of the displayed text.</p>
           <p>Once true, this will never become false without recreating this <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphIntrinsics.html">ParagraphIntrinsics</a></code>.</p>
-          <p>It is discouraged, but safe, to continue to use this object after this becomes true. The only impact of using this object after <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphIntrinsics.html#hasStaleResolvedFonts()">hasStaleResolvedFonts</a></code> becomes true is stale resolutions of async fonts for measurement and display.</p>
+          <p>It is discouraged, but safe, to continue to use this object after this becomes true. The only impact of using this object after <code><a href="/reference/kotlin/androidx/compose/ui/text/ParagraphIntrinsics.html#hasStaleResolvedFonts">hasStaleResolvedFonts</a></code> becomes true is stale resolutions of async fonts for measurement and display.</p>
         </div>
-        <div class="api-item"><a name="getMaxIntrinsicWidth()"></a><a name="setMaxIntrinsicWidth()"></a><a name="getMaxIntrinsicWidth--"></a><a name="setMaxIntrinsicWidth--"></a>
+        <div class="api-item"><a name="getMaxIntrinsicWidth()"></a><a name="setMaxIntrinsicWidth()"></a><a name="getMaxIntrinsicWidth--"></a><a name="setMaxIntrinsicWidth--"></a><a name="maxIntrinsicWidth()"></a><a name="maxintrinsicwidth"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="maxIntrinsicWidth()">maxIntrinsicWidth</h3>
+              <h3 id="maxIntrinsicWidth">maxIntrinsicWidth</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#maxIntrinsicWidth()">maxIntrinsicWidth</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#maxIntrinsicWidth">maxIntrinsicWidth</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>Returns the smallest width beyond which increasing the width never decreases the height.</p>
         </div>
-        <div class="api-item"><a name="getMinIntrinsicWidth()"></a><a name="setMinIntrinsicWidth()"></a><a name="getMinIntrinsicWidth--"></a><a name="setMinIntrinsicWidth--"></a>
+        <div class="api-item"><a name="getMinIntrinsicWidth()"></a><a name="setMinIntrinsicWidth()"></a><a name="getMinIntrinsicWidth--"></a><a name="setMinIntrinsicWidth--"></a><a name="minIntrinsicWidth()"></a><a name="minintrinsicwidth"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="minIntrinsicWidth()">minIntrinsicWidth</h3>
+              <h3 id="minIntrinsicWidth">minIntrinsicWidth</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#minIntrinsicWidth()">minIntrinsicWidth</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#minIntrinsicWidth">minIntrinsicWidth</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
           <p>The width for text if all soft wrap opportunities were taken.</p>
         </div>
-        <div class="api-item"><a name="getPlaceholders()"></a><a name="setPlaceholders()"></a><a name="getPlaceholders--"></a><a name="setPlaceholders--"></a>
+        <div class="api-item"><a name="getPlaceholders()"></a><a name="setPlaceholders()"></a><a name="getPlaceholders--"></a><a name="setPlaceholders--"></a><a name="placeholders()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="placeholders()">placeholders</h3>
+              <h3 id="placeholders">placeholders</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#placeholders()">placeholders</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/text/AnnotatedString.Range.html">AnnotatedString.Range</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a>&gt;&gt;</pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/text/MultiParagraphIntrinsics.html#placeholders">placeholders</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/text/AnnotatedString.Range.html">AnnotatedString.Range</a>&lt;<a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a>&gt;&gt;</pre>
           <p>a list of <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></code>s that specify ranges of text which will be skipped during layout and replaced with <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></code>. It's required that the range of each <code><a href="/reference/kotlin/androidx/compose/ui/text/Placeholder.html">Placeholder</a></code> doesn't cross paragraph boundary, otherwise <code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-illegal-argument-exception/index.html">IllegalArgumentException</a></code> is thrown.</p>
         </div>
       </div>

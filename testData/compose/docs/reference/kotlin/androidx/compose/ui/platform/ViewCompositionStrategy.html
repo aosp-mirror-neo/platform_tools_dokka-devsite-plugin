@@ -9,7 +9,7 @@
       <meta itemprop="name" content="ViewCompositionStrategy">
       <meta itemprop="path" content="androidx.compose.ui.platform">
       <meta itemprop="property" content="installFor(androidx.compose.ui.platform.AbstractComposeView)">
-      <meta itemprop="property" content="Default()">
+      <meta itemprop="property" content="Default">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -64,7 +64,7 @@
               <tr>
                 <td><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.DisposeOnLifecycleDestroyed.html">ViewCompositionStrategy.DisposeOnLifecycleDestroyed</a></code></td>
                 <td>
-                  <p><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></code> that disposes the composition when <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.DisposeOnLifecycleDestroyed.html#lifecycle()">lifecycle</a></code> is <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.Event.html#ON_DESTROY">destroyed</a></code>.</p>
+                  <p><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></code> that disposes the composition when <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.DisposeOnLifecycleDestroyed.html#lifecycle">lifecycle</a></code> is <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.Event.html#ON_DESTROY">destroyed</a></code>.</p>
                 </td>
               </tr>
               <tr>
@@ -81,7 +81,7 @@
     <hr>
     <p>A strategy for managing the underlying Composition of Compose UI <code><a href="https://developer.android.com/reference/android/view/View.html">View</a></code>s such as <code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html">ComposeView</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html">AbstractComposeView</a></code>. See <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#setViewCompositionStrategy(androidx.compose.ui.platform.ViewCompositionStrategy)">AbstractComposeView.setViewCompositionStrategy</a></code>.</p>
     <p>Compose views involve ongoing work and registering the composition with external event sources. These registrations can cause the composition to remain live and ineligible for garbage collection for long after the host View may have been abandoned. These resources and registrations can be released manually at any time by calling <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html#disposeComposition()">AbstractComposeView.disposeComposition</a></code> and a new composition will be created automatically when needed. A <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></code> defines a strategy for disposing the composition automatically at an appropriate time.</p>
-    <p>By default, Compose UI views are configured to <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default()">Default</a></code>.</p>
+    <p>By default, Compose UI views are configured to <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default">Default</a></code>.</p>
     <h2>Summary</h2>
     <div class="devsite-table-wrapper">
       <table class="responsive">
@@ -110,7 +110,7 @@
           <tr>
             <td>
               <div><code>class <a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.DisposeOnLifecycleDestroyed.html">ViewCompositionStrategy.DisposeOnLifecycleDestroyed</a> : <a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></code></div>
-              <p><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></code> that disposes the composition when <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.DisposeOnLifecycleDestroyed.html#lifecycle()">lifecycle</a></code> is <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.Event.html#ON_DESTROY">destroyed</a></code>.</p>
+              <p><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></code> that disposes the composition when <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.DisposeOnLifecycleDestroyed.html#lifecycle">lifecycle</a></code> is <code><a href="https://developer.android.com/reference/androidx/lifecycle/Lifecycle.Event.html#ON_DESTROY">destroyed</a></code>.</p>
             </td>
           </tr>
           <tr>
@@ -139,7 +139,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default()">Default</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default">Default</a></code></div>
                 <p>The default strategy for <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html">AbstractComposeView</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html">ComposeView</a></code>.</p>
               </td>
               <td>
@@ -182,17 +182,17 @@
       <div class="list">
         <h2 data-title="platform-Android/JVM">Public companion properties
           <!--platform-Android/JVM--></h2>
-        <div class="api-item"><a name="getDefault()"></a><a name="setDefault()"></a><a name="getDefault--"></a><a name="setDefault--"></a>
+        <div class="api-item"><a name="getDefault()"></a><a name="setDefault()"></a><a name="getDefault--"></a><a name="setDefault--"></a><a name="Default()"></a><a name="default"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="Default()">Default</h3>
+              <h3 id="Default">Default</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Android/JVM"><span class="material-symbols-outlined">android</span></span>
                 <!--platform-Android/JVM--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default()">Default</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html#Default">Default</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.html">ViewCompositionStrategy</a></pre>
           <p>The default strategy for <code><a href="/reference/kotlin/androidx/compose/ui/platform/AbstractComposeView.html">AbstractComposeView</a></code> and <code><a href="/reference/kotlin/androidx/compose/ui/platform/ComposeView.html">ComposeView</a></code>.</p>
           <p>Currently, this is <code><a href="/reference/kotlin/androidx/compose/ui/platform/ViewCompositionStrategy.DisposeOnDetachedFromWindowOrReleasedFromPool.html">DisposeOnDetachedFromWindowOrReleasedFromPool</a></code>, though this implementation detail may change.</p>
         </div>

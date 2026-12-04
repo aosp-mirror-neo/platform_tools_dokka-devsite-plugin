@@ -11,8 +11,8 @@
       <meta itemprop="property" content="advanceTimeBy(kotlin.Long,kotlin.Boolean)">
       <meta itemprop="property" content="advanceTimeByFrame()">
       <meta itemprop="property" content="advanceTimeUntil(kotlin.Long,kotlin.Function0)">
-      <meta itemprop="property" content="autoAdvance()">
-      <meta itemprop="property" content="currentTime()">
+      <meta itemprop="property" content="autoAdvance">
+      <meta itemprop="property" content="currentTime">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -44,7 +44,7 @@
     <hr>
     <p>The clock that drives <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">frames</a></code>, <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">recompositions</a></code> and <code><a href="/reference/kotlin/androidx/compose/runtime/LaunchedEffect.composable.html#LaunchedEffect(kotlin.coroutines.SuspendFunction1)">launched effects</a></code> in compose tests.</p>
     <p>This clock is ultimately responsible for driving all recompositions, all subscribers to <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html#withFrameNanos(kotlin.Function1)">withFrameNanos</a></code> (all compose animations) and all coroutines launched with <code><a href="/reference/kotlin/androidx/compose/runtime/LaunchedEffect.composable.html#LaunchedEffect(kotlin.coroutines.SuspendFunction1)">LaunchedEffect</a></code> (for example gesture detection). It is important to realize that if this clock does not tick, recomposition will not happen and animations are frozen. Equally important to realize is that measure, layout and draw passes are <em>not</em> driven by this clock. Instead, they are driven by the event loop of the platform, for example the Choreographer on Android. That means that forwarding this clock will <em>not</em> perform a measure, layout or draw pass, and vice versa, when this clock is paused measure, layout and draw passes can still occur.</p>
-    <p>Therefore, when setting <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">autoAdvance</a></code> to <code>false</code> and taking control over this clock, there are several things to realize:</p>
+    <p>Therefore, when setting <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">autoAdvance</a></code> to <code>false</code> and taking control over this clock, there are several things to realize:</p>
     <ul>
       <li>
         <p>Recomposition can only happen when a frame is produced by this clock, with one exception: the initial composition when calling setContent happens immediately.</p>
@@ -233,7 +233,7 @@ fun testControlClock() {
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">autoAdvance</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">autoAdvance</a></code></div>
                 <p>Whether the clock should be advanced by the testing framework while awaiting idleness in order to process any pending work that is driven by this clock.</p>
               </td>
               <td>
@@ -243,7 +243,7 @@ fun testControlClock() {
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#currentTime()">currentTime</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#currentTime">currentTime</a></code></div>
                 <p>The current time of this clock in milliseconds.</p>
               </td>
               <td>
@@ -271,7 +271,7 @@ fun testControlClock() {
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#advanceTimeBy(kotlin.Long,kotlin.Boolean)">advanceTimeBy</a>(milliseconds:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a>,&nbsp;ignoreFrameDuration:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a> = false):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
           <p>Advances the clock by the given <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#advanceTimeBy(kotlin.Long,kotlin.Boolean)">duration</a></code>. The duration is rounded up to the nearest multiple of the frame duration by default to always produce the same number of frames regardless of the current time of the clock. Use <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#advanceTimeBy(kotlin.Long,kotlin.Boolean)">ignoreFrameDuration</a></code> to disable this behavior. The frame duration is platform dependent. For example, on a JVM (Android and Desktop) it is 16ms. Note that if <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#advanceTimeBy(kotlin.Long,kotlin.Boolean)">ignoreFrameDuration</a></code> is true, the last few milliseconds that are advanced might not be observed by anyone, since most processes are only triggered when a frame is produced.</p>
           <p>When using this method to advance the time by several frames in one invocation, measure, layout and draw passes will not happen in between the produced frames. Multiple frames are in general only produced when an animation is running. See <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html">MainTestClock</a></code> for a more in depth explanation of the behavior of your test when controlling the clock.</p>
-          <p>It is recommended to set <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">autoAdvance</a></code> to false when using this method, but it is not strictly necessary. When <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">autoAdvance</a></code> is true, using this method may or may not speed up your test.</p>
+          <p>It is recommended to set <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">autoAdvance</a></code> to false when using this method, but it is not strictly necessary. When <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">autoAdvance</a></code> is true, using this method may or may not speed up your test.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -376,32 +376,32 @@ fun testControlClock() {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getAutoAdvance()"></a><a name="setAutoAdvance()"></a><a name="getAutoAdvance--"></a><a name="setAutoAdvance--"></a>
+        <div class="api-item"><a name="getAutoAdvance()"></a><a name="setAutoAdvance()"></a><a name="getAutoAdvance--"></a><a name="setAutoAdvance--"></a><a name="autoAdvance()"></a><a name="autoadvance"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="autoAdvance()">autoAdvance</h3>
+              <h3 id="autoAdvance">autoAdvance</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">autoAdvance</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">var&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">autoAdvance</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Whether the clock should be advanced by the testing framework while awaiting idleness in order to process any pending work that is driven by this clock. This ensures that when the app is androidx.compose.ui.test.junit4.ComposeTestRule.waitForIdle, there are no more pending recompositions or ongoing animations.</p>
-          <p>If <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">autoAdvance</a></code> is false, the clock is not advanced while awaiting idleness. Moreover, having pending recompositions or animations is not taken as a sign of pending work (non-idleness) when awaiting idleness, as waiting for a longer time will not make them happen. Note that pending measure, layout or draw passes will still be awaited when awaiting idleness and having <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance()">autoAdvance</a></code> set to false, as those passes are not driven by this clock.</p>
+          <p>If <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">autoAdvance</a></code> is false, the clock is not advanced while awaiting idleness. Moreover, having pending recompositions or animations is not taken as a sign of pending work (non-idleness) when awaiting idleness, as waiting for a longer time will not make them happen. Note that pending measure, layout or draw passes will still be awaited when awaiting idleness and having <code><a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#autoAdvance">autoAdvance</a></code> set to false, as those passes are not driven by this clock.</p>
           <p>By default this is true.</p>
         </div>
-        <div class="api-item"><a name="getCurrentTime()"></a><a name="setCurrentTime()"></a><a name="getCurrentTime--"></a><a name="setCurrentTime--"></a>
+        <div class="api-item"><a name="getCurrentTime()"></a><a name="setCurrentTime()"></a><a name="getCurrentTime--"></a><a name="setCurrentTime--"></a><a name="currentTime()"></a><a name="currenttime"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="currentTime()">currentTime</h3>
+              <h3 id="currentTime">currentTime</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#currentTime()">currentTime</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/test/MainTestClock.html#currentTime">currentTime</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></pre>
           <p>The current time of this clock in milliseconds.</p>
         </div>
       </div>

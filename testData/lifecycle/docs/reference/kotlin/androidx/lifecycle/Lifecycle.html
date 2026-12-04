@@ -10,7 +10,7 @@
       <meta itemprop="path" content="androidx.lifecycle">
       <meta itemprop="property" content="addObserver(androidx.lifecycle.LifecycleObserver)">
       <meta itemprop="property" content="removeObserver(androidx.lifecycle.LifecycleObserver)">
-      <meta itemprop="property" content="currentState()">
+      <meta itemprop="property" content="currentState">
       <meta itemprop="property" content="(androidx.lifecycle.Lifecycle).whenCreated(kotlin.coroutines.SuspendFunction1)">
       <meta itemprop="property" content="(androidx.lifecycle.Lifecycle).whenResumed(kotlin.coroutines.SuspendFunction1)">
       <meta itemprop="property" content="(androidx.lifecycle.Lifecycle).whenStarted(kotlin.coroutines.SuspendFunction1)">
@@ -20,7 +20,7 @@
       <meta itemprop="property" content="(androidx.lifecycle.Lifecycle).withResumed(kotlin.Function0)">
       <meta itemprop="property" content="(androidx.lifecycle.Lifecycle).withStarted(kotlin.Function0)">
       <meta itemprop="property" content="(androidx.lifecycle.Lifecycle).withStateAtLeast(androidx.lifecycle.Lifecycle.State,kotlin.Function0)">
-      <meta itemprop="property" content="(androidx.lifecycle.Lifecycle).coroutineScope()">
+      <meta itemprop="property" content="(androidx.lifecycle.Lifecycle).coroutineScope">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -157,7 +157,7 @@
           <tr>
             <td><code>abstract <a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html#currentState()">currentState</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html#currentState">currentState</a></code></div>
               <p>Returns the current state of the Lifecycle.</p>
             </td>
           </tr>
@@ -257,7 +257,7 @@
           <tr>
             <td><code><a href="/reference/kotlin/androidx/lifecycle/LifecycleCoroutineScope.html">LifecycleCoroutineScope</a></code></td>
             <td>
-              <div><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a>.<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html#(androidx.lifecycle.Lifecycle).coroutineScope()">coroutineScope</a></code></div>
+              <div><code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a>.<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html#(androidx.lifecycle.Lifecycle).coroutineScope">coroutineScope</a></code></div>
               <p><code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-coroutine-scope/index.html">CoroutineScope</a></code> tied to this <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code>.</p>
             </td>
           </tr>
@@ -350,13 +350,13 @@
     </div>
     <div class="list">
       <h2>Public properties</h2>
-      <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a>
+      <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a><a name="currentState()"></a><a name="currentstate"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="currentState()">currentState</h3>
+            <h3 id="currentState">currentState</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html#currentState()">currentState</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></pre>
+        <pre class="api-signature no-pretty-print">abstract&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html#currentState">currentState</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.State.html">Lifecycle.State</a></pre>
         <p>Returns the current state of the Lifecycle.</p>
         <div class="devsite-table-wrapper">
           <table class="responsive">
@@ -619,13 +619,13 @@
     </div>
     <div class="list">
       <h2>Extension properties</h2>
-      <div class="api-item"><a name="(androidx.lifecycle.Lifecycle).getCoroutineScope()"></a><a name="(androidx.lifecycle.Lifecycle).setCoroutineScope()"></a><a name="-androidx.lifecycle.Lifecycle-.getCoroutineScope--"></a><a name="-androidx.lifecycle.Lifecycle-.setCoroutineScope--"></a>
+      <div class="api-item"><a name="(androidx.lifecycle.Lifecycle).getCoroutineScope()"></a><a name="(androidx.lifecycle.Lifecycle).setCoroutineScope()"></a><a name="-androidx.lifecycle.Lifecycle-.getCoroutineScope--"></a><a name="-androidx.lifecycle.Lifecycle-.setCoroutineScope--"></a><a name="(androidx.lifecycle.Lifecycle).coroutineScope()"></a><a name="coroutinescope"></a>
         <div class="api-name-block">
           <div>
-            <h3 id="(androidx.lifecycle.Lifecycle).coroutineScope()">Lifecycle.coroutineScope</h3>
+            <h3 id="(androidx.lifecycle.Lifecycle).coroutineScope">Lifecycle.coroutineScope</h3>
           </div>
         </div>
-        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a>.<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html#(androidx.lifecycle.Lifecycle).coroutineScope()">coroutineScope</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/LifecycleCoroutineScope.html">LifecycleCoroutineScope</a></pre>
+        <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a>.<a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html#(androidx.lifecycle.Lifecycle).coroutineScope">coroutineScope</a>:&nbsp;<a href="/reference/kotlin/androidx/lifecycle/LifecycleCoroutineScope.html">LifecycleCoroutineScope</a></pre>
         <p><code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-coroutine-scope/index.html">CoroutineScope</a></code> tied to this <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code>.</p>
         <p>This scope will be cancelled when the <code><a href="/reference/kotlin/androidx/lifecycle/Lifecycle.html">Lifecycle</a></code> is destroyed.</p>
         <p>This scope is bound to <code><a href="https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-main-coroutine-dispatcher/immediate.html">Dispatchers.Main.immediate</a></code></p>

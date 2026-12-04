@@ -10,11 +10,11 @@
       <meta itemprop="path" content="androidx.compose.ui.graphics">
       <meta itemprop="property" content="prepareToDraw()">
       <meta itemprop="property" content="readPixels(kotlin.IntArray,kotlin.Int,kotlin.Int,kotlin.Int,kotlin.Int,kotlin.Int,kotlin.Int)">
-      <meta itemprop="property" content="colorSpace()">
-      <meta itemprop="property" content="config()">
-      <meta itemprop="property" content="hasAlpha()">
-      <meta itemprop="property" content="height()">
-      <meta itemprop="property" content="width()">
+      <meta itemprop="property" content="colorSpace">
+      <meta itemprop="property" content="config">
+      <meta itemprop="property" content="hasAlpha">
+      <meta itemprop="property" content="height">
+      <meta itemprop="property" content="width">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.ImageBitmap).asAndroidBitmap()">
       <meta itemprop="property" content="(androidx.compose.ui.graphics.ImageBitmap).toPixelMap(kotlin.Int,kotlin.Int,kotlin.Int,kotlin.Int,kotlin.IntArray,kotlin.Int,kotlin.Int)">
       <meta itemprop="language" content="KOTLIN">
@@ -124,7 +124,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#colorSpace()">colorSpace</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#colorSpace">colorSpace</a></code></div>
                 <p>ColorSpace the Image renders in</p>
               </td>
               <td>
@@ -134,7 +134,7 @@
             <tr>
               <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html">ImageBitmapConfig</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#config()">config</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#config">config</a></code></div>
                 <p>Returns the current configuration of this Image, either:</p>
               </td>
               <td>
@@ -144,7 +144,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#hasAlpha()">hasAlpha</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#hasAlpha">hasAlpha</a></code></div>
                 <p>Determines whether or not the ImageBitmap contains an alpha channel</p>
               </td>
               <td>
@@ -154,7 +154,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#height()">height</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#height">height</a></code></div>
                 <p>The number of image pixels along the ImageBitmap's vertical axis.</p>
               </td>
               <td>
@@ -164,7 +164,7 @@
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#width()">width</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#width">width</a></code></div>
                 <p>The number of image pixels along the ImageBitmap's horizontal axis.</p>
               </td>
               <td>
@@ -240,7 +240,7 @@
             </div>
           </div>
           <pre class="api-signature no-pretty-print">fun&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#readPixels(kotlin.IntArray,kotlin.Int,kotlin.Int,kotlin.Int,kotlin.Int,kotlin.Int,kotlin.Int)">readPixels</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;buffer:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int-array/index.html">IntArray</a>,<br>&nbsp;&nbsp;&nbsp;&nbsp;startX:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = 0,<br>&nbsp;&nbsp;&nbsp;&nbsp;startY:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = 0,<br>&nbsp;&nbsp;&nbsp;&nbsp;width:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = this.width,<br>&nbsp;&nbsp;&nbsp;&nbsp;height:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = this.height,<br>&nbsp;&nbsp;&nbsp;&nbsp;bufferOffset:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = 0,<br>&nbsp;&nbsp;&nbsp;&nbsp;stride:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a> = width<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Copies the pixel data within the ImageBitmap into the given array. Each value is represented as ARGB values packed into an Int. The stride parameter allows the caller to allow for gaps in the returned pixels array between rows. For normal packed, results, the stride value is equivalent to the width of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html">ImageBitmap</a></code>. The returned colors are non-premultiplied ARGB values in the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#Srgb()">ColorSpaces.Srgb</a></code> color space.</p>
+          <p>Copies the pixel data within the ImageBitmap into the given array. Each value is represented as ARGB values packed into an Int. The stride parameter allows the caller to allow for gaps in the returned pixels array between rows. For normal packed, results, the stride value is equivalent to the width of the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html">ImageBitmap</a></code>. The returned colors are non-premultiplied ARGB values in the <code><a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpaces.html#Srgb">ColorSpaces.Srgb</a></code> color space.</p>
           <p>Note this method can block so it is recommended to not invoke this method in performance critical code paths</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.ui.graphics.Color
@@ -340,30 +340,30 @@ for (x in 0 until pixelmap.width) {
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getColorSpace()"></a><a name="setColorSpace()"></a><a name="getColorSpace--"></a><a name="setColorSpace--"></a>
+        <div class="api-item"><a name="getColorSpace()"></a><a name="setColorSpace()"></a><a name="getColorSpace--"></a><a name="setColorSpace--"></a><a name="colorSpace()"></a><a name="colorspace"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="colorSpace()">colorSpace</h3>
+              <h3 id="colorSpace">colorSpace</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#colorSpace()">colorSpace</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#colorSpace">colorSpace</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/colorspace/ColorSpace.html">ColorSpace</a></pre>
           <p>ColorSpace the Image renders in</p>
         </div>
-        <div class="api-item"><a name="getConfig()"></a><a name="setConfig()"></a><a name="getConfig--"></a><a name="setConfig--"></a>
+        <div class="api-item"><a name="getConfig()"></a><a name="setConfig()"></a><a name="getConfig--"></a><a name="setConfig--"></a><a name="config()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="config()">config</h3>
+              <h3 id="config">config</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#config()">config</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html">ImageBitmapConfig</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#config">config</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html">ImageBitmapConfig</a></pre>
           <p>Returns the current configuration of this Image, either:</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
@@ -378,62 +378,62 @@ for (x in 0 until pixelmap.width) {
               </thead>
               <tbody class="list">
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html#Argb8888()">Argb8888</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html#Argb8888">Argb8888</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html#Rgb565()">Rgb565</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html#Rgb565">Rgb565</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html#Alpha8()">Alpha8</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html#Alpha8">Alpha8</a></code></td>
                   <td></td>
                 </tr>
                 <tr>
-                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html#Gpu()">Gpu</a></code></td>
+                  <td><code><a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmapConfig.html#Gpu">Gpu</a></code></td>
                   <td></td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
-        <div class="api-item"><a name="getHasAlpha()"></a><a name="setHasAlpha()"></a><a name="getHasAlpha--"></a><a name="setHasAlpha--"></a>
+        <div class="api-item"><a name="getHasAlpha()"></a><a name="setHasAlpha()"></a><a name="getHasAlpha--"></a><a name="setHasAlpha--"></a><a name="hasAlpha()"></a><a name="hasalpha"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="hasAlpha()">hasAlpha</h3>
+              <h3 id="hasAlpha">hasAlpha</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#hasAlpha()">hasAlpha</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#hasAlpha">hasAlpha</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></pre>
           <p>Determines whether or not the ImageBitmap contains an alpha channel</p>
         </div>
-        <div class="api-item"><a name="getHeight()"></a><a name="setHeight()"></a><a name="getHeight--"></a><a name="setHeight--"></a>
+        <div class="api-item"><a name="getHeight()"></a><a name="setHeight()"></a><a name="getHeight--"></a><a name="setHeight--"></a><a name="height()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="height()">height</h3>
+              <h3 id="height">height</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#height()">height</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#height">height</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>The number of image pixels along the ImageBitmap's vertical axis.</p>
         </div>
-        <div class="api-item"><a name="getWidth()"></a><a name="setWidth()"></a><a name="getWidth--"></a><a name="setWidth--"></a>
+        <div class="api-item"><a name="getWidth()"></a><a name="setWidth()"></a><a name="getWidth--"></a><a name="setWidth--"></a><a name="width()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="width()">width</h3>
+              <h3 id="width">width</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#width()">width</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/ui/graphics/ImageBitmap.html#width">width</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></pre>
           <p>The number of image pixels along the ImageBitmap's horizontal axis.</p>
         </div>
       </div>

@@ -11,9 +11,9 @@
       <meta itemprop="property" content="animateTo(kotlin.Any,androidx.compose.animation.core.FiniteAnimationSpec)">
       <meta itemprop="property" content="seekTo(kotlin.Float,kotlin.Any)">
       <meta itemprop="property" content="snapTo(kotlin.Any)">
-      <meta itemprop="property" content="currentState()">
-      <meta itemprop="property" content="fraction()">
-      <meta itemprop="property" content="targetState()">
+      <meta itemprop="property" content="currentState">
+      <meta itemprop="property" content="fraction">
+      <meta itemprop="property" content="targetState">
       <meta itemprop="language" content="KOTLIN">
     </div>
     <div id="header-block">
@@ -253,7 +253,7 @@ Column {
               <td><code>suspend <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></code></td>
               <td>
                 <div><code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">snapTo</a>(targetState:&nbsp;S)</code></div>
-                <p>Sets <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code> to <code>targetState</code> and snaps all values to those at that state.</p>
+                <p>Sets <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code> to <code>targetState</code> and snaps all values to those at that state.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -280,7 +280,7 @@ Column {
             <tr>
               <td><code>open S</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code></div>
                 <p>Current state of the transition.</p>
               </td>
               <td>
@@ -290,8 +290,8 @@ Column {
             <tr>
               <td><code><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#fraction()">fraction</a></code></div>
-                <p>The progress of the transition from <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState()">targetState</a></code> as a fraction of the entire duration.</p>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#fraction">fraction</a></code></div>
+                <p>The progress of the transition from <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState">targetState</a></code> as a fraction of the entire duration.</p>
               </td>
               <td>
                 <div class="kotlin-platform" data-title="Common/All">Cmn</div>
@@ -300,7 +300,7 @@ Column {
             <tr>
               <td><code>open S</code></td>
               <td>
-                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState()">targetState</a></code></div>
+                <div><code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState">targetState</a></code></div>
                 <p>Target state of the transition.</p>
               </td>
               <td>
@@ -344,8 +344,8 @@ Column {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#animateTo(kotlin.Any,androidx.compose.animation.core.FiniteAnimationSpec)">animateTo</a>(<br>&nbsp;&nbsp;&nbsp;&nbsp;targetState:&nbsp;S = this.targetState,<br>&nbsp;&nbsp;&nbsp;&nbsp;animationSpec:&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/FiniteAnimationSpec.html">FiniteAnimationSpec</a>&lt;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>&gt;? = null<br>):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Updates the current <code>targetState</code> to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#animateTo(kotlin.Any,androidx.compose.animation.core.FiniteAnimationSpec)">targetState</a></code> and begins an animation to the new state. If the current <code>targetState</code> is the same as <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#animateTo(kotlin.Any,androidx.compose.animation.core.FiniteAnimationSpec)">targetState</a></code> then the current transition animation is continued. If a previous transition was interrupted, <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> is changed to the former <code>targetState</code> and the start values are animated toward the former <code>targetState</code>.</p>
-          <p>Upon completion of the animation, <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> will be changed to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#animateTo(kotlin.Any,androidx.compose.animation.core.FiniteAnimationSpec)">targetState</a></code>.</p>
+          <p>Updates the current <code>targetState</code> to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#animateTo(kotlin.Any,androidx.compose.animation.core.FiniteAnimationSpec)">targetState</a></code> and begins an animation to the new state. If the current <code>targetState</code> is the same as <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#animateTo(kotlin.Any,androidx.compose.animation.core.FiniteAnimationSpec)">targetState</a></code> then the current transition animation is continued. If a previous transition was interrupted, <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> is changed to the former <code>targetState</code> and the start values are animated toward the former <code>targetState</code>.</p>
+          <p>Upon completion of the animation, <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> will be changed to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#animateTo(kotlin.Any,androidx.compose.animation.core.FiniteAnimationSpec)">targetState</a></code>.</p>
           <div class="devsite-table-wrapper">
             <table class="responsive">
               <colgroup>
@@ -385,7 +385,7 @@ Column {
             </div>
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a>(@&lt;ERROR CLASS&gt; fraction:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a>,&nbsp;targetState:&nbsp;S = this.targetState):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Starts seeking the transition to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code> with <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">fraction</a></code> used to indicate the progress towards <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code>. If the previous <code>targetState</code> was already <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code> then <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a></code> only stops any current animation towards that state and snaps the fraction to the new value. Otherwise, the <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> is changed to the former <code>targetState</code> and <code>targetState</code> is changed to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code> and an animation is started, moving the start values towards the former <code>targetState</code>. This will return when the initial values have reached <code>currentState</code> and the <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">fraction</a></code> has been reached.</p>
+          <p>Starts seeking the transition to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code> with <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">fraction</a></code> used to indicate the progress towards <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code>. If the previous <code>targetState</code> was already <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code> then <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a></code> only stops any current animation towards that state and snaps the fraction to the new value. Otherwise, the <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> is changed to the former <code>targetState</code> and <code>targetState</code> is changed to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code> and an animation is started, moving the start values towards the former <code>targetState</code>. This will return when the initial values have reached <code>currentState</code> and the <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">fraction</a></code> has been reached.</p>
           <p><code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">snapTo</a></code> also allows the developer to change the state, but does not animate any values. Instead, it instantly moves all values to those at the new <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">targetState</a></code>.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.SeekableTransitionState
@@ -448,8 +448,8 @@ val transition = rememberTransition(seekingState)
             </div>
           </div>
           <pre class="api-signature no-pretty-print">suspend&nbsp;fun&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">snapTo</a>(targetState:&nbsp;S):&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></pre>
-          <p>Sets <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code> to <code>targetState</code> and snaps all values to those at that state. The transition will not have any animations running after running <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">snapTo</a></code>.</p>
-          <p>This can have a similar effect as <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a></code>. However, <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a></code> moves the <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> to the former <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code> and animates the initial values of the animations from the current values to those at <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a></code> also allows the developer to move the state between any fraction between <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code>, while <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">snapTo</a></code> moves all state to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code> without any further seeking allowed.</p>
+          <p>Sets <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code> to <code>targetState</code> and snaps all values to those at that state. The transition will not have any animations running after running <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">snapTo</a></code>.</p>
+          <p>This can have a similar effect as <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a></code>. However, <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a></code> moves the <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> to the former <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code> and animates the initial values of the animations from the current values to those at <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code>. <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#seekTo(kotlin.Float,kotlin.Any)">seekTo</a></code> also allows the developer to move the state between any fraction between <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code>, while <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">snapTo</a></code> moves all state to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#snapTo(kotlin.Any)">targetState</a></code> without any further seeking allowed.</p>
           <pre class="prettyprint lang-kotlin">
 import androidx.compose.animation.core.SeekableTransitionState
 import androidx.compose.animation.core.Transition
@@ -496,45 +496,45 @@ val transition = rememberTransition(seekingState)
       <div class="list">
         <h2 data-title="platform-Common/All">Public properties
           <!--platform-Common/All--></h2>
-        <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a>
+        <div class="api-item"><a name="getCurrentState()"></a><a name="setCurrentState()"></a><a name="getCurrentState--"></a><a name="setCurrentState--"></a><a name="currentState()"></a><a name="currentstate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="currentState()">currentState</h3>
+              <h3 id="currentState">currentState</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a>:&nbsp;S</pre>
-          <p>Current state of the transition. If there is an active transition, <code><a href="/reference/kotlin/androidx/compose/animation/core/TransitionState.html#currentState()">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/TransitionState.html#targetState()">targetState</a></code> are different.</p>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a>:&nbsp;S</pre>
+          <p>Current state of the transition. If there is an active transition, <code><a href="/reference/kotlin/androidx/compose/animation/core/TransitionState.html#currentState">currentState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/TransitionState.html#targetState">targetState</a></code> are different.</p>
         </div>
-        <div class="api-item"><a name="getFraction()"></a><a name="setFraction()"></a><a name="getFraction--"></a><a name="setFraction--"></a>
+        <div class="api-item"><a name="getFraction()"></a><a name="setFraction()"></a><a name="getFraction--"></a><a name="setFraction--"></a><a name="fraction()"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="fraction()">fraction</h3>
+              <h3 id="fraction">fraction</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#fraction()">fraction</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
-          <p>The progress of the transition from <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState()">targetState</a></code> as a fraction of the entire duration.</p>
-          <p>If <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState()">targetState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState()">currentState</a></code> are the same, <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#fraction()">fraction</a></code> will be 0.</p>
+          <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#fraction">fraction</a>:&nbsp;<a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-float/index.html">Float</a></pre>
+          <p>The progress of the transition from <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> to <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState">targetState</a></code> as a fraction of the entire duration.</p>
+          <p>If <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState">targetState</a></code> and <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#currentState">currentState</a></code> are the same, <code><a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#fraction">fraction</a></code> will be 0.</p>
         </div>
-        <div class="api-item"><a name="getTargetState()"></a><a name="setTargetState()"></a><a name="getTargetState--"></a><a name="setTargetState--"></a>
+        <div class="api-item"><a name="getTargetState()"></a><a name="setTargetState()"></a><a name="getTargetState--"></a><a name="setTargetState--"></a><a name="targetState()"></a><a name="targetstate"></a>
           <div class="api-name-block">
             <div>
-              <h3 id="targetState()">targetState</h3>
+              <h3 id="targetState">targetState</h3>
             </div>
             <div class="api-name-platform-and-metadata">
               <div class="api-name-platform-icons"><span class="kotlin-platform" data-title="Common/All">Cmn</span>
                 <!--platform-Common/All--></div>
             </div>
           </div>
-          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState()">targetState</a>:&nbsp;S</pre>
-          <p>Target state of the transition. If this is the same as <code><a href="/reference/kotlin/androidx/compose/animation/core/TransitionState.html#currentState()">currentState</a></code>, no transition is active.</p>
+          <pre class="api-signature no-pretty-print">open&nbsp;val&nbsp;<a href="/reference/kotlin/androidx/compose/animation/core/SeekableTransitionState.html#targetState">targetState</a>:&nbsp;S</pre>
+          <p>Target state of the transition. If this is the same as <code><a href="/reference/kotlin/androidx/compose/animation/core/TransitionState.html#currentState">currentState</a></code>, no transition is active.</p>
         </div>
       </div>
     </devsite-filter >
