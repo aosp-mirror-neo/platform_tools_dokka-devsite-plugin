@@ -163,7 +163,7 @@
     </div>
     <div class="list">
       <h2>Enum Values</h2>
-      <div class="api-item">
+      <div class="api-item"><a name="group_id"></a>
         <div class="api-name-block">
           <div>
             <h3 id="GROUP_ID">GROUP_ID</h3>
@@ -173,7 +173,7 @@
         <p>Restrict usage to code within the same group ID (based on gradle group ID). This is an alias for <code><a href="/reference/androidx/annotation/RestrictTo.Scope.html#LIBRARY_GROUP_PREFIX">LIBRARY_GROUP_PREFIX</a></code>.</p>
         <p>Use <code><a href="/reference/androidx/annotation/RestrictTo.Scope.html#LIBRARY_GROUP_PREFIX">LIBRARY_GROUP_PREFIX</a></code> instead</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="library"></a>
         <div class="api-name-block">
           <div>
             <h3 id="LIBRARY">LIBRARY</h3>
@@ -182,7 +182,7 @@
         <pre class="api-signature no-pretty-print"><a href="/reference/androidx/annotation/RestrictTo.Scope.html">RestrictTo.Scope</a>&nbsp;<a href="/reference/androidx/annotation/RestrictTo.Scope.html#LIBRARY">RestrictTo.Scope.LIBRARY</a></pre>
         <p>Restrict usage to code within the same library (e.g. the same gradle group ID and artifact ID).</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="library_group"></a>
         <div class="api-name-block">
           <div>
             <h3 id="LIBRARY_GROUP">LIBRARY_GROUP</h3>
@@ -191,7 +191,7 @@
         <pre class="api-signature no-pretty-print"><a href="/reference/androidx/annotation/RestrictTo.Scope.html">RestrictTo.Scope</a>&nbsp;<a href="/reference/androidx/annotation/RestrictTo.Scope.html#LIBRARY_GROUP">RestrictTo.Scope.LIBRARY_GROUP</a></pre>
         <p>Restrict usage to code within the same group of libraries. This corresponds to the gradle group ID.</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="library_group_prefix"></a>
         <div class="api-name-block">
           <div>
             <h3 id="LIBRARY_GROUP_PREFIX">LIBRARY_GROUP_PREFIX</h3>
@@ -200,7 +200,7 @@
         <pre class="api-signature no-pretty-print"><a href="/reference/androidx/annotation/RestrictTo.Scope.html">RestrictTo.Scope</a>&nbsp;<a href="/reference/androidx/annotation/RestrictTo.Scope.html#LIBRARY_GROUP_PREFIX">RestrictTo.Scope.LIBRARY_GROUP_PREFIX</a></pre>
         <p>Restrict usage to code within packages whose groups share the same library group prefix up to the last &quot;.&quot;, so for example libraries foo.bar:lib1 and foo.baz:lib2 share the prefix &quot;foo.&quot; and so they can use each other's apis that are restricted to this scope. Similarly for com.foo.bar:lib1 and com.foo.baz:lib2 where they share &quot;com.foo.&quot;. Library com.bar.qux:lib3 however will not be able to use the restricted api because it only shares the prefix &quot;com.&quot; and not all the way until the last &quot;.&quot;.</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="subclasses"></a>
         <div class="api-name-block">
           <div>
             <h3 id="SUBCLASSES">SUBCLASSES</h3>
@@ -210,7 +210,7 @@
         <p>Restrict usage to subclasses of the enclosing class.</p>
         <p><b>Note:</b> This scope should not be used to annotate packages.</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="tests"></a>
         <div class="api-name-block">
           <div>
             <h3 id="TESTS">TESTS</h3>

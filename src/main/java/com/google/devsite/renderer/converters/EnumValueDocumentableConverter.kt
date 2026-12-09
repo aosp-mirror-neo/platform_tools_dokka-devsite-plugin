@@ -26,6 +26,7 @@ import com.google.devsite.components.symbols.SymbolDetail
 import com.google.devsite.components.table.TableRowSummaryItem
 import com.google.devsite.renderer.Language
 import com.google.devsite.renderer.impl.paths.FilePathProvider
+import java.util.Locale
 import org.jetbrains.dokka.model.DEnum
 import org.jetbrains.dokka.model.DEnumEntry
 import org.jetbrains.dokka.model.GenericTypeConstructor
@@ -111,6 +112,11 @@ internal class EnumValueDocumentableConverter(
 
     /** Returns anchors for this enum value. */
     private fun DEnumEntry.generateAnchors(): LinkedHashSet<String> {
-        return linkedSetOf(name)
+        return linkedSetOf(
+            name,
+            // An all-lowercase anchor is used in android platform docs generated with legacy dokka.
+            // Include for consistency with dokka's `ExternalDocumentationLink.androidX()`.
+            name.lowercase(Locale.getDefault()),
+        )
     }
 }

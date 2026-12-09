@@ -179,7 +179,7 @@
     </div>
     <div class="list">
       <h2>Enum Values</h2>
-      <div class="api-item">
+      <div class="api-item"><a name="idle"></a>
         <div class="api-name-block">
           <div>
             <h3 id="Idle">Idle</h3>
@@ -188,7 +188,7 @@
         <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html#Idle">Recomposer.State.Idle</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html">Recomposer.State</a></pre>
         <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> is tracking composition and snapshot invalidations but there is currently no work to do.</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="inactive"></a>
         <div class="api-name-block">
           <div>
             <h3 id="Inactive">Inactive</h3>
@@ -197,7 +197,7 @@
         <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html#Inactive">Recomposer.State.Inactive</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html">Recomposer.State</a></pre>
         <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> is not tracking invalidations for known composers and it will not recompose them in response to changes. Call <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runRecomposeAndApplyChanges()">runRecomposeAndApplyChanges</a></code> to await and perform work. This is the initial state of a newly constructed <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code>.</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="inactivependingwork"></a>
         <div class="api-name-block">
           <div>
             <h3 id="InactivePendingWork">InactivePendingWork</h3>
@@ -206,7 +206,7 @@
         <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html#InactivePendingWork">Recomposer.State.InactivePendingWork</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html">Recomposer.State</a></pre>
         <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> is <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html#Inactive">Inactive</a></code> but at least one effect associated with a managed composition is awaiting a frame. This frame will not be produced until the <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> is <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#runRecomposeAndApplyChanges()">running</a></code>.</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="pendingwork"></a>
         <div class="api-name-block">
           <div>
             <h3 id="PendingWork">PendingWork</h3>
@@ -215,7 +215,7 @@
         <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html#PendingWork">Recomposer.State.PendingWork</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html">Recomposer.State</a></pre>
         <p>The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> has been notified of pending work it must perform and is either actively performing it or awaiting the appropriate opportunity to perform it. This work may include invalidated composers that must be recomposed, snapshot state changes that must be presented to known composers to check for invalidated compositions, or coroutines awaiting a frame using the Recomposer's <code><a href="/reference/kotlin/androidx/compose/runtime/MonotonicFrameClock.html">MonotonicFrameClock</a></code>.</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="shutdown"></a>
         <div class="api-name-block">
           <div>
             <h3 id="ShutDown">ShutDown</h3>
@@ -224,7 +224,7 @@
         <pre class="api-signature no-pretty-print">val&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html#ShutDown">Recomposer.State.ShutDown</a>:&nbsp;<a href="/reference/kotlin/androidx/compose/runtime/Recomposer.State.html">Recomposer.State</a></pre>
         <p><code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html#cancel()">cancel</a></code> was called on the <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> and all cleanup work has completed. The <code><a href="/reference/kotlin/androidx/compose/runtime/Recomposer.html">Recomposer</a></code> is no longer available for use.</p>
       </div>
-      <div class="api-item">
+      <div class="api-item"><a name="shuttingdown"></a>
         <div class="api-name-block">
           <div>
             <h3 id="ShuttingDown">ShuttingDown</h3>

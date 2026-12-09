@@ -782,6 +782,7 @@ internal class ClasslikeDocumentableConverterTest(private val displayLanguage: L
             val enumName = enumDetails.symbols[0]
             val returnType = enumName.data.returnType.link()
             assertThat(returnType.name).endsWith("AnEnumType")
+            assertThat(enumName.data.anchors).containsExactly("APPEND", "append").inOrder()
         }
     }
 
